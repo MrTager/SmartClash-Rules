@@ -1,0 +1,10 @@
+payload:
+  # SmartClash 定制补充：上游国内直连列表中缺失、但实测应当直连的域名
+  # 上游列表来源见 README.md，欢迎提 PR 补充
+  - '+.jihulab.com'
+  - '+.gitlab.cn'
+  - '+.coding.net'
+  - '+.tencentcs.com'
+  - '+.myqcloud.com'
+  - '+.qbox.me'
+  - '+.clouddn.com'
