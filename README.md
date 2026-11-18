@@ -10,8 +10,8 @@ SmartClash 早期版本生成的配置只有 `MATCH,SMART` 兜底规则，国内
 
 | 文件 | behavior | 内容 | 条目数（约） |
 |---|---|---|---|
-| `rules/direct.yaml` | domain | 国内域名直连 | 110,000 |
-| `rules/cncidr.yaml` | ipcidr | 国内 IPv4 段直连 | 9,600 |
+| `rules/direct.yaml` | domain | 国内域名直连 | 110,243 |
+| `rules/cncidr.yaml` | ipcidr | 国内 IP 段直连（IPv4/IPv6） | 9,640 |
 | `rules/custom-direct.yaml` | domain | SmartClash 定制补充（上游缺失的域名） | 持续补充 |
 
 ## 用法
