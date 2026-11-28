@@ -1,0 +1,43 @@
+payload:
+  # Overseas AI services: route browser pages and API endpoints through proxy.
+  # Keep this provider before the China-direct providers in the final rules list.
+  # OpenAI / ChatGPT
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - '+.chat.openai.com'
+  - '+.oaistatic.com'
+  - '+.oaiusercontent.com'
+  # Anthropic / Claude
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.claude.com'
+  # Google Gemini / AI Studio
+  - '+.gemini.google.com'
+  - '+.aistudio.google.com'
+  - '+.generativelanguage.googleapis.com'
+  - '+.ai.google.dev'
+  - '+.makersuite.google.com'
+  # Microsoft Copilot / GitHub Copilot
+  - '+.copilot.microsoft.com'
+  - '+.githubcopilot.com'
+  # Perplexity
+  - '+.perplexity.ai'
+  - '+.pplx.ai'
+  # Hugging Face / Cohere
+  - '+.huggingface.co'
+  - '+.hf.co'
+  - '+.cohere.com'
+  # Poe / Character.AI
+  - '+.poe.com'
+  - '+.character.ai'
+  - '+.characterai.io'
+  # Midjourney / Stability AI / Replicate
+  - '+.midjourney.com'
+  - '+.stability.ai'
+  - '+.replicate.com'
+  # Groq / Together AI / Mistral / xAI
+  - '+.groq.com'
+  - '+.together.ai'
+  - '+.mistral.ai'
+  - '+.x.ai'
+  - '+.grok.com'

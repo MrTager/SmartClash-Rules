@@ -13,6 +13,7 @@ SmartClash 早期版本生成的配置只有 `MATCH,SMART` 兜底规则，国内
 | `rules/direct.yaml` | domain | 国内域名直连 | 110,243 |
 | `rules/cncidr.yaml` | ipcidr | 国内 IP 段直连（IPv4/IPv6） | 9,640 |
 | `rules/custom-direct.yaml` | domain | SmartClash 定制补充（上游缺失的域名） | 持续补充 |
+| `rules/foreign-ai.yaml` | domain | 国外 AI 网页与 API 域名走代理 | 持续补充 |
 
 ## 用法
 
@@ -41,8 +42,17 @@ rule-providers:
     url: https://raw.githubusercontent.com/MrTager/SmartClash-Rules/main/rules/custom-direct.yaml
     path: ./rules/cn-custom.yaml
     interval: 604800
+  foreign-ai:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://raw.githubusercontent.com/MrTager/SmartClash-Rules/main/rules/foreign-ai.yaml
+    path: ./rules/foreign-ai.yaml
+    interval: 604800
 
 rules:
+  # Put overseas AI before China-direct rules: a domain can be present in both lists.
+  - RULE-SET,foreign-ai,你的代理组
   - RULE-SET,cn-domains,DIRECT
   - RULE-SET,cn-custom,DIRECT
   - RULE-SET,cn-ips,DIRECT
