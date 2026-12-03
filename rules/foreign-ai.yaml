@@ -31,6 +31,21 @@ payload:
   - '+.poe.com'
   - '+.character.ai'
   - '+.characterai.io'
+  # Cursor (AI code editor)
+  # cursor.sh: API (api/api2/api3/api4/api5, *.gcpp.cursor.sh), codebase indexing (repo42), auth
+  - '+.cursor.sh'
+  # cursor.com: main site, downloads (downloads.cursor.com)
+  - '+.cursor.com'
+  # cursorapi.com: extension marketplace
+  - '+.cursorapi.com'
+  # cursor-cdn.com: static assets
+  - '+.cursor-cdn.com'
+  # cursorvm.com: hosted Cloud Agents (nested subdomains)
+  - '+.cursorvm.com'
+  # todesktop.com: update check & installer download
+  - '+.todesktop.com'
+  # Cursor login (migrated from authenticator.cursor.sh; accounts.x.ai is covered by +.x.ai)
+  - '+.accounts.spacex.ai'
   # Midjourney / Stability AI / Replicate
   - '+.midjourney.com'
   - '+.stability.ai'
