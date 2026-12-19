@@ -77,6 +77,8 @@ payload:
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
+  # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
+  - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
   - 'cloud.leonardo.ai'
   # Krea generation API (https://www.krea.ai/app/api/quickstart)
