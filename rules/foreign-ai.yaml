@@ -81,6 +81,8 @@ payload:
   - 'api.deepinfra.com'
   # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
   - 'api.sambanova.ai'
+  # Nscale Serverless Inference (https://www.nscale.com/blog/integrating-nscale-inference-api-with-cursor-ide)
+  - 'inference.api.nscale.com'
   # OVHcloud AI Endpoints (https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-responses-api)
   - 'oai.endpoints.kepler.ai.cloud.ovh.net'
   # IONOS AI Model Hub (https://docs.ionos.com/cloud/ai/ai-model-hub/how-tos/tool-integration)
