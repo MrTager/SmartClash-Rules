@@ -104,6 +104,8 @@ payload:
   # Soniox speech-to-text REST and WebSocket (https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription ; https://docs.soniox.com/integrations/livekit/stt)
   - 'api.soniox.com'
   - 'stt-rt.soniox.com'
+  # Pruna hosted generation API (https://docs.api.pruna.ai/guides/quickstart)
+  - 'api.pruna.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
