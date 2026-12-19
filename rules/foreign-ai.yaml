@@ -101,6 +101,8 @@ payload:
   - '+.grok.com'
   # Descript AI web editor (https://help.descript.com/getting-started/descript-for-web)
   - 'web.descript.com'
+  # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
+  - 'api.cartesia.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
   # Suno music creation and support (https://suno.com/create)
