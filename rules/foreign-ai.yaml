@@ -91,6 +91,8 @@ payload:
   - 'api.voyageai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
+  # Exa search API (https://github.com/exa-labs/openapi-spec)
+  - 'api.exa.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
