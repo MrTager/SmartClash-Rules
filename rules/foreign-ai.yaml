@@ -66,6 +66,8 @@ payload:
   - '+.fireworks.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
+  # Cerebras Inference (https://inference-docs.cerebras.ai/quickstart)
+  - '+.cerebras.ai'
   # Groq / Together AI / Mistral / xAI
   - '+.groq.com'
   - '+.together.ai'
