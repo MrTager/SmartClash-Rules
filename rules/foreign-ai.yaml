@@ -93,6 +93,8 @@ payload:
   - 'api.tavily.com'
   # Exa search API (https://github.com/exa-labs/openapi-spec)
   - 'api.exa.ai'
+  # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
+  - 'api.edenai.run'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
