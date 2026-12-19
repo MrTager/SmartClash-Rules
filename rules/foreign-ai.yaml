@@ -98,6 +98,9 @@ payload:
   - 'api.mirelo.dev'
   # Bria Fibo image generation API (https://docs.bria.ai/image-generation)
   - 'engine.prod.bria-api.com'
+  # DeepL translation API Pro and Free (https://developers.deepl.com/docs/getting-started/auth)
+  - 'api.deepl.com'
+  - 'api-free.deepl.com'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
