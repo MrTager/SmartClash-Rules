@@ -60,6 +60,8 @@ payload:
   - '+.fal.media'
   # Ideogram web, docs and API (https://developer.ideogram.ai/)
   - '+.ideogram.ai'
+  # Luma web and generation API (https://docs.agents.lumalabs.ai/guides/quickstart/)
+  - '+.lumalabs.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Groq / Together AI / Mistral / xAI
