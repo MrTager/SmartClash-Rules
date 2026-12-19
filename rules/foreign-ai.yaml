@@ -123,6 +123,9 @@ payload:
   - 'llm.chutes.ai'
   # Upstage Solar hosted API (https://console.upstage.ai/docs/capabilities/generate/chat)
   - 'api.upstage.ai'
+  # MiniMax international model APIs (https://platform.minimax.io/docs/api-reference/text-openai-api)
+  - 'api.minimax.io'
+  - 'api-us.minimax.io'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
