@@ -102,6 +102,8 @@ payload:
   - 'ydc-index.io'
   # Modular Cloud hosted inference (https://docs.modular.com/inference/text)
   - 'api.modular.com'
+  # Hyperbolic Flux inference (https://www.hyperbolic.ai/inference)
+  - 'api.hyperbolic.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
