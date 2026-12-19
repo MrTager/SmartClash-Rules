@@ -4,7 +4,6 @@ payload:
   # OpenAI / ChatGPT
   - '+.openai.com'
   - '+.chatgpt.com'
-  - '+.chat.openai.com'
   - '+.oaistatic.com'
   - '+.oaiusercontent.com'
   # Anthropic / Claude
