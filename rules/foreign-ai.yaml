@@ -121,6 +121,8 @@ payload:
   - 'api.arcee.ai'
   # Chutes hosted language model API (https://chutes.ai/docs/api-reference/overview/)
   - 'llm.chutes.ai'
+  # Upstage Solar hosted API (https://console.upstage.ai/docs/capabilities/generate/chat)
+  - 'api.upstage.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
