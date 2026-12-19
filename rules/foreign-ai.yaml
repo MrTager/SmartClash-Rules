@@ -89,6 +89,8 @@ payload:
   - 'api.clarifai.com'
   # Voyage AI text embeddings (https://docs.voyageai.com/reference/embeddings-api)
   - 'api.voyageai.com'
+  # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
+  - 'api.tavily.com'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
