@@ -117,6 +117,8 @@ payload:
   - 'api.freepik.com'
   # NVIDIA hosted NIM (https://docs.api.nvidia.com/nim/reference/llm-apis)
   - 'integrate.api.nvidia.com'
+  # Arcee AI hosted inference (https://docs.arcee.ai/api-reference/your-first-api-call)
+  - 'api.arcee.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
