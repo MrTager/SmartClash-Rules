@@ -108,6 +108,8 @@ payload:
   - 'api.ai21.com'
   # Lamini hosted inference (https://docs.lamini.ai/inference/quick_start/)
   - 'api.lamini.ai'
+  # Portkey hosted AI gateway (https://portkey.ai/docs/product/ai-gateway/universal-api)
+  - 'api.portkey.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
