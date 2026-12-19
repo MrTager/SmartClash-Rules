@@ -108,6 +108,8 @@ payload:
   - 'api.pruna.ai'
   # WaveSpeed hosted generation API (https://wavespeed.ai/docs/rest-api)
   - 'api.wavespeed.ai'
+  # AI/ML API OpenAI-compatible endpoint (https://docs.aimlapi.com/glossary/concepts)
+  - 'api.aimlapi.com'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
