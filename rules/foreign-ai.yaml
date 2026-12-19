@@ -119,6 +119,8 @@ payload:
   - 'integrate.api.nvidia.com'
   # Arcee AI hosted inference (https://docs.arcee.ai/api-reference/your-first-api-call)
   - 'api.arcee.ai'
+  # Chutes hosted language model API (https://chutes.ai/docs/api-reference/overview/)
+  - 'llm.chutes.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
