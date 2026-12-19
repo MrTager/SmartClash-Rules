@@ -66,6 +66,9 @@ payload:
   - '+.fireworks.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
+  # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
+  - 'replit.com'
+  - 'docs.replit.com'
   # Lovable AI app builder and documentation (https://lovable.dev/)
   - 'lovable.dev'
   - 'docs.lovable.dev'
