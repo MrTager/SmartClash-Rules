@@ -66,6 +66,8 @@ payload:
   - '+.fireworks.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
+  # Recraft web and image generation API (https://www.recraft.ai/docs)
+  - '+.recraft.ai'
   # Cerebras Inference (https://inference-docs.cerebras.ai/quickstart)
   - '+.cerebras.ai'
   # Groq / Together AI / Mistral / xAI
