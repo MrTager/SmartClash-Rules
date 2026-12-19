@@ -85,6 +85,8 @@ payload:
   - 'api.krea.ai'
   # HeyGen avatar and inference API (https://developers.heygen.com/docs/create-avatar)
   - 'api.heygen.com'
+  # Runpod Serverless inference (https://docs.runpod.io/runpodctl/overview)
+  - 'api.runpod.ai'
   # Segmind inference API (https://docs.segmind.com/docs/serverless-api)
   - 'api.segmind.com'
   # Lightricks LTX API (https://github.com/Lightricks/LTX-Desktop/blob/main/backend/ltx2_server.py)
@@ -103,6 +105,8 @@ payload:
   - '+.grok.com'
   # Descript AI web editor (https://help.descript.com/getting-started/descript-for-web)
   - 'web.descript.com'
+  # Rime speech synthesis API (https://docs.rime.ai/docs/changelog)
+  - 'users.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
   - 'api.cartesia.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
