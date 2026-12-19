@@ -86,6 +86,9 @@ payload:
   - '+.mistral.ai'
   - '+.x.ai'
   - '+.grok.com'
+  # Suno music creation and support (https://suno.com/create)
+  - 'suno.com'
+  - 'help.suno.com'
   # ElevenLabs / Runway
   - '+.elevenlabs.io'
   - 'app.runway.com'
