@@ -62,6 +62,8 @@ payload:
   - '+.ideogram.ai'
   # Luma web and generation API (https://docs.agents.lumalabs.ai/guides/quickstart/)
   - '+.lumalabs.ai'
+  # Fireworks web and inference API (https://docs.fireworks.ai/getting-started/quickstart)
+  - '+.fireworks.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Groq / Together AI / Mistral / xAI
