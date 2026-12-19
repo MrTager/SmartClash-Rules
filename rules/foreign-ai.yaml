@@ -74,6 +74,8 @@ payload:
   - 'docs.lovable.dev'
   # Photoroom image editing API (https://docs.photoroom.com/getting-started/changelog)
   - 'image-api.photoroom.com'
+  # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
+  - 'cloud.leonardo.ai'
   # Krea generation API (https://www.krea.ai/app/api/quickstart)
   - 'api.krea.ai'
   # HeyGen avatar and inference API (https://developers.heygen.com/docs/create-avatar)
