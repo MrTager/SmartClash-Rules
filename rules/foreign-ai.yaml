@@ -115,6 +115,8 @@ payload:
   # Magnific AI API and still supported Freepik host (https://www.magnific.com/ai/docs/freepik-is-now-magnific/)
   - 'api.magnific.com'
   - 'api.freepik.com'
+  # NVIDIA hosted NIM (https://docs.api.nvidia.com/nim/reference/llm-apis)
+  - 'integrate.api.nvidia.com'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
