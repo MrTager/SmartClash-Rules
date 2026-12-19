@@ -73,6 +73,8 @@ payload:
   - '+.lumalabs.ai'
   # Fireworks web and inference API (https://docs.fireworks.ai/getting-started/quickstart)
   - '+.fireworks.ai'
+  # Baseten managed Model APIs (https://docs.baseten.co/reference/inference-api/chat-completions)
+  - 'inference.baseten.co'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
