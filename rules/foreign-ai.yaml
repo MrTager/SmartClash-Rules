@@ -94,6 +94,8 @@ payload:
   - '+.mistral.ai'
   - '+.x.ai'
   - '+.grok.com'
+  # Descript AI web editor (https://help.descript.com/getting-started/descript-for-web)
+  - 'web.descript.com'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
   # Suno music creation and support (https://suno.com/create)
