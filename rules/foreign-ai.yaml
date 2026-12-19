@@ -49,6 +49,8 @@ payload:
   - '+.midjourney.com'
   - '+.stability.ai'
   - '+.replicate.com'
+  # OpenRouter (https://openrouter.ai/developers)
+  - '+.openrouter.ai'
   # Groq / Together AI / Mistral / xAI
   - '+.groq.com'
   - '+.together.ai'
