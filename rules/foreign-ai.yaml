@@ -56,6 +56,13 @@ payload:
   - '+.stability.ai'
   - '+.replicate.com'
   - '+.replicate.delivery'
+  # Comfy Cloud first-party hosts (https://docs.comfy.org/get_started/cloud#network-requirements)
+  - 'cloud.comfy.org'
+  - 'api.comfy.org'
+  - 'cdn.comfy.org'
+  - 'comfy-hub-assets.comfy.org'
+  - 'registry.comfy.org'
+  - 'media.comfy.org'
   # fal inference and generated media (fal official API and CDN docs)
   - '+.fal.ai'
   - '+.fal.run'
