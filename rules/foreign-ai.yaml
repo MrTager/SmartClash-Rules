@@ -92,6 +92,8 @@ payload:
   - '+.mistral.ai'
   - '+.x.ai'
   - '+.grok.com'
+  # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
+  - 'api.murf.ai'
   # Suno music creation and support (https://suno.com/create)
   - 'suno.com'
   - 'help.suno.com'
