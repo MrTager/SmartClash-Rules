@@ -62,3 +62,8 @@ payload:
   - '+.mistral.ai'
   - '+.x.ai'
   - '+.grok.com'
+  # ElevenLabs / Runway
+  - '+.elevenlabs.io'
+  - 'app.runway.com'
+  - 'dev.runway.com'
+  - 'api.dev.runwayml.com'
