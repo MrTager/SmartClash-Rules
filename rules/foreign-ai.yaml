@@ -81,6 +81,9 @@ payload:
   - 'api.deepinfra.com'
   # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
   - 'api.sambanova.ai'
+  # Amazon Bedrock Mantle (https://docs.aws.amazon.com/bedrock/latest/userguide/endpoints-region-availability.html)
+  - 'bedrock-mantle.us-east-1.api.aws'
+  - 'bedrock-mantle.us-west-2.api.aws'
   # Amazon Bedrock Runtime (https://docs.aws.amazon.com/general/latest/gr/bedrock.html)
   - 'bedrock-runtime.us-east-1.amazonaws.com'
   - 'bedrock-runtime.us-west-2.amazonaws.com'
