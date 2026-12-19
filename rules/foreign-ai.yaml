@@ -155,6 +155,9 @@ payload:
   - 'web.descript.com'
   # Deepgram voice API (https://developers.deepgram.com/reference/speech-to-text/listen-streaming)
   - 'api.deepgram.com'
+  # Deepgram dedicated US and EU endpoints (https://developers.deepgram.com/trust-security/your-data)
+  - 'api.eu.deepgram.com'
+  - 'api.us.deepgram.com'
   # AssemblyAI transcription API (https://www.assemblyai.com/docs/pre-recorded-audio/select-the-region)
   - 'api.assemblyai.com'
   - 'api.eu.assemblyai.com'
