@@ -54,6 +54,10 @@ payload:
   - '+.stability.ai'
   - '+.replicate.com'
   - '+.replicate.delivery'
+  # fal inference and generated media (fal official API and CDN docs)
+  - '+.fal.ai'
+  - '+.fal.run'
+  - '+.fal.media'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Groq / Together AI / Mistral / xAI
