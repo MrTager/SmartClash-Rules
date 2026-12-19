@@ -112,6 +112,10 @@ payload:
   # AssemblyAI transcription API (https://www.assemblyai.com/docs/pre-recorded-audio/select-the-region)
   - 'api.assemblyai.com'
   - 'api.eu.assemblyai.com'
+  # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
+  - 'eu1.asr.api.speechmatics.com'
+  - 'us1.asr.api.speechmatics.com'
+  - 'au1.asr.api.speechmatics.com'
   # Sarvam speech synthesis API (https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/rest-api)
   - 'api.sarvam.ai'
   # Resemble synthesis host (https://docs.resemble.ai/libraries/node)
