@@ -81,6 +81,8 @@ payload:
   - 'api.deepinfra.com'
   # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
   - 'api.sambanova.ai'
+  # Inference.net API (https://docs.inference.net/api/function-calling)
+  - 'api.inference.net'
   # FriendliAI inference API (https://friendli.ai/docs/guides/model-apis/quickstart)
   - 'api.friendli.ai'
   # Featherless inference (https://featherless.ai/docs/api-overview-and-common-options)
