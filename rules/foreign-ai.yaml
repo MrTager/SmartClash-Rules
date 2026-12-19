@@ -81,6 +81,10 @@ payload:
   - 'api.deepinfra.com'
   # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
   - 'api.sambanova.ai'
+  # OVHcloud AI Endpoints (https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-responses-api)
+  - 'oai.endpoints.kepler.ai.cloud.ovh.net'
+  # IONOS AI Model Hub (https://docs.ionos.com/cloud/ai/ai-model-hub/how-tos/tool-integration)
+  - 'openai.inference.de-txl.ionos.com'
   # Scaleway Generative APIs (https://www.scaleway.com/en/docs/generative-apis/quickstart/)
   - 'api.scaleway.ai'
   # W&B Serverless Inference (https://docs.coreweave.com/products/wandb/weave/guides/integrations/inference)
