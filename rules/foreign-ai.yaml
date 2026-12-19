@@ -87,6 +87,9 @@ payload:
   - 'api.novita.ai'
   # Clarifai hosted inference (https://docs.clarifai.com/compute/inference/)
   - 'api.clarifai.com'
+  # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
+  - 'api.runware.ai'
+  - 'ws-api.runware.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
