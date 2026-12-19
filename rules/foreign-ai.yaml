@@ -19,6 +19,8 @@ payload:
   - '+.generativelanguage.googleapis.com'
   - '+.ai.google.dev'
   - '+.makersuite.google.com'
+  # Google NotebookLM (https://codelabs.developers.google.com/gemini-for-developers)
+  - 'notebooklm.google.com'
   # Microsoft Copilot / GitHub Copilot
   - '+.copilot.microsoft.com'
   - '+.githubcopilot.com'
