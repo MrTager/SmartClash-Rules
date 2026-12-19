@@ -66,6 +66,8 @@ payload:
   - '+.fireworks.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
+  # Lightricks LTX API (https://github.com/Lightricks/LTX-Desktop/blob/main/backend/ltx2_server.py)
+  - 'api.ltx.video'
   # Black Forest Labs FLUX API (https://docs.us.bfl.ai/api_integration/integration_guidelines)
   - '+.bfl.ai'
   # Recraft web and image generation API (https://www.recraft.ai/docs)
