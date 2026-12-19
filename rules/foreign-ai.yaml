@@ -75,6 +75,10 @@ payload:
   - '+.fireworks.ai'
   # Baseten managed Model APIs (https://docs.baseten.co/reference/inference-api/chat-completions)
   - 'inference.baseten.co'
+  # Nebius Token Factory (https://nebius.com/services/token-factory/inference-service)
+  - 'api.tokenfactory.nebius.com'
+  # DeepInfra managed inference (https://docs.deepinfra.com/chat/overview)
+  - 'api.deepinfra.com'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
