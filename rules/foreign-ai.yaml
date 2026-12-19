@@ -112,6 +112,9 @@ payload:
   - 'api.portkey.ai'
   # Cloudflare AI Gateway (https://developers.cloudflare.com/ai-gateway/get-started/)
   - 'gateway.ai.cloudflare.com'
+  # Magnific AI API and still supported Freepik host (https://www.magnific.com/ai/docs/freepik-is-now-magnific/)
+  - 'api.magnific.com'
+  - 'api.freepik.com'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
