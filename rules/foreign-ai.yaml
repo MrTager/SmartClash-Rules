@@ -110,6 +110,10 @@ payload:
   # AssemblyAI transcription API (https://www.assemblyai.com/docs/pre-recorded-audio/select-the-region)
   - 'api.assemblyai.com'
   - 'api.eu.assemblyai.com'
+  # Sarvam speech synthesis API (https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/rest-api)
+  - 'api.sarvam.ai'
+  # Resemble synthesis host (https://docs.resemble.ai/libraries/node)
+  - 'f.cluster.resemble.ai'
   # Rime speech synthesis API (https://docs.rime.ai/docs/changelog)
   - 'users.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
