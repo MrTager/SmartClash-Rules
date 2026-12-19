@@ -97,6 +97,9 @@ payload:
   - 'api.edenai.run'
   # WRITER chat API (https://dev.writer.com/home/external-models)
   - 'api.writer.com'
+  # You.com inference, answer and search (https://you.com/docs/choose-the-right-api)
+  - 'api.you.com'
+  - 'ydc-index.io'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
