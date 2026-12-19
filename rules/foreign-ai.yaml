@@ -94,6 +94,10 @@ payload:
   - 'api.meshy.ai'
   # Sync Labs video generation API (https://sync.so/docs/api-reference/api/generate-api/create)
   - 'api.sync.so'
+  # Mirelo audio generation API (https://mirelo.dev/api-docs)
+  - 'api.mirelo.dev'
+  # Bria Fibo image generation API (https://docs.bria.ai/image-generation)
+  - 'engine.prod.bria-api.com'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
