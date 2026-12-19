@@ -106,6 +106,8 @@ payload:
   - 'api.hyperbolic.ai'
   # AI21 Studio Jamba API (https://docs.ai21.com/docs/jamba-foundation-models)
   - 'api.ai21.com'
+  # Lamini hosted inference (https://docs.lamini.ai/inference/quick_start/)
+  - 'api.lamini.ai'
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
