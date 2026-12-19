@@ -85,6 +85,9 @@ payload:
   - 'bedrock-runtime.us-east-1.amazonaws.com'
   - 'bedrock-runtime.us-west-2.amazonaws.com'
   - 'bedrock-runtime.ap-southeast-1.amazonaws.com'
+  - 'bedrock-runtime.eu-west-1.amazonaws.com'
+  - 'bedrock-runtime.eu-central-1.amazonaws.com'
+  - 'bedrock-runtime.ap-northeast-1.amazonaws.com'
   # Nscale Serverless Inference (https://www.nscale.com/blog/integrating-nscale-inference-api-with-cursor-ide)
   - 'inference.api.nscale.com'
   # OVHcloud AI Endpoints (https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-responses-api)
