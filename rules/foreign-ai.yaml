@@ -161,6 +161,9 @@ payload:
   # AssemblyAI transcription API (https://www.assemblyai.com/docs/pre-recorded-audio/select-the-region)
   - 'api.assemblyai.com'
   - 'api.eu.assemblyai.com'
+  # AssemblyAI regional streaming WebSockets (https://www.assemblyai.com/docs/coding-agent-prompts)
+  - 'streaming.us.assemblyai.com'
+  - 'streaming.eu.assemblyai.com'
   # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
   - 'eu1.asr.api.speechmatics.com'
   - 'us1.asr.api.speechmatics.com'
