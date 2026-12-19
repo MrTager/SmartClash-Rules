@@ -187,6 +187,8 @@ payload:
   - 'global.api.murf.ai'
   - 'us-east.api.murf.ai'
   - 'in.api.murf.ai'
+  # Fish Audio speech API (https://fish.audio/developers/)
+  - 'api.fish.audio'
   # Speechify Build API (https://docs.speechify.ai/build/api-reference/overview)
   - 'api.speechify.ai'
   - 'eu.api.speechify.ai'
