@@ -168,6 +168,11 @@ payload:
   - 'eu1.asr.api.speechmatics.com'
   - 'us1.asr.api.speechmatics.com'
   - 'au1.asr.api.speechmatics.com'
+  # Speechmatics realtime transcription (https://docs.speechmatics.com/api-ref/realtime-transcription-websocket)
+  - 'global.rt.speechmatics.com'
+  - 'eu.rt.speechmatics.com'
+  - 'us.rt.speechmatics.com'
+  - 'au.rt.speechmatics.com'
   # Sarvam speech synthesis API (https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/rest-api)
   - 'api.sarvam.ai'
   # Resemble synthesis host (https://docs.resemble.ai/libraries/node)
