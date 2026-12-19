@@ -126,6 +126,10 @@ payload:
   - 'api.cartesia.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
+  # Speechify Build API (https://docs.speechify.ai/build/api-reference/overview)
+  - 'api.speechify.ai'
+  - 'eu.api.speechify.ai'
+  - 'us.api.speechify.ai'
   # Suno music creation and support (https://suno.com/create)
   - 'suno.com'
   - 'help.suno.com'
