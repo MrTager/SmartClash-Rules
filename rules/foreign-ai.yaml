@@ -83,6 +83,10 @@ payload:
   - 'api.sambanova.ai'
   # Featherless inference (https://featherless.ai/docs/api-overview-and-common-options)
   - 'api.featherless.ai'
+  # Novita AI inference (https://novita.ai/models)
+  - 'api.novita.ai'
+  # Clarifai hosted inference (https://docs.clarifai.com/compute/inference/)
+  - 'api.clarifai.com'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
