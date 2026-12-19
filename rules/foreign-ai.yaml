@@ -29,6 +29,7 @@ payload:
   - '+.huggingface.co'
   - '+.hf.co'
   - '+.cohere.com'
+  - 'api.cohere.ai'
   # Poe / Character.AI
   - '+.poe.com'
   - '+.character.ai'
@@ -52,6 +53,7 @@ payload:
   - '+.midjourney.com'
   - '+.stability.ai'
   - '+.replicate.com'
+  - '+.replicate.delivery'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Groq / Together AI / Mistral / xAI
