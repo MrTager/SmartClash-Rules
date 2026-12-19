@@ -105,6 +105,11 @@ payload:
   - '+.grok.com'
   # Descript AI web editor (https://help.descript.com/getting-started/descript-for-web)
   - 'web.descript.com'
+  # Deepgram voice API (https://developers.deepgram.com/reference/speech-to-text/listen-streaming)
+  - 'api.deepgram.com'
+  # AssemblyAI transcription API (https://www.assemblyai.com/docs/pre-recorded-audio/select-the-region)
+  - 'api.assemblyai.com'
+  - 'api.eu.assemblyai.com'
   # Rime speech synthesis API (https://docs.rime.ai/docs/changelog)
   - 'users.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
