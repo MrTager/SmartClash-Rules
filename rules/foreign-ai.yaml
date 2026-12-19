@@ -215,6 +215,8 @@ payload:
   - 'app.resemble.ai'
   # Rime speech synthesis API (https://docs.rime.ai/docs/changelog)
   - 'users.rime.ai'
+  - 'users-east.rime.ai'
+  - 'users-west.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
   - 'api.cartesia.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
