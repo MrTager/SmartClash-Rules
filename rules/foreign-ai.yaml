@@ -183,6 +183,10 @@ payload:
   - 'api.cartesia.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
+  # Murf public-plan streaming WebSockets (https://murf.ai/api/docs/text-to-speech/web-sockets)
+  - 'global.api.murf.ai'
+  - 'us-east.api.murf.ai'
+  - 'in.api.murf.ai'
   # Speechify Build API (https://docs.speechify.ai/build/api-reference/overview)
   - 'api.speechify.ai'
   - 'eu.api.speechify.ai'
