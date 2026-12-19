@@ -6,6 +6,9 @@ payload:
   - '+.chatgpt.com'
   - '+.oaistatic.com'
   - '+.oaiusercontent.com'
+  # OpenAI support endpoints (official network recommendations)
+  - '+.oaistatsig.com'
+  - 'cdn.openaimerge.com'
   # Anthropic / Claude
   - '+.anthropic.com'
   - '+.claude.ai'
