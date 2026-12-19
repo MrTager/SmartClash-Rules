@@ -79,6 +79,10 @@ payload:
   - 'api.tokenfactory.nebius.com'
   # DeepInfra managed inference (https://docs.deepinfra.com/chat/overview)
   - 'api.deepinfra.com'
+  # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
+  - 'api.sambanova.ai'
+  # Featherless inference (https://featherless.ai/docs/api-overview-and-common-options)
+  - 'api.featherless.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
