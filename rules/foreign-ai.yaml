@@ -58,6 +58,8 @@ payload:
   - '+.fal.ai'
   - '+.fal.run'
   - '+.fal.media'
+  # Ideogram web, docs and API (https://developer.ideogram.ai/)
+  - '+.ideogram.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Groq / Together AI / Mistral / xAI
