@@ -130,6 +130,10 @@ payload:
   - 'api.speechify.ai'
   - 'eu.api.speechify.ai'
   - 'us.api.speechify.ai'
+  # Inworld TTS API (https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech)
+  - 'api.inworld.ai'
+  # Tavus video API (https://docs.tavus.io/api-reference/video-request/create-video)
+  - 'tavusapi.com'
   # Suno music creation and support (https://suno.com/create)
   - 'suno.com'
   - 'help.suno.com'
