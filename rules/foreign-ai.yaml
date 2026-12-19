@@ -66,6 +66,8 @@ payload:
   - '+.fireworks.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
+  # HeyGen avatar and inference API (https://developers.heygen.com/docs/create-avatar)
+  - 'api.heygen.com'
   # Segmind inference API (https://docs.segmind.com/docs/serverless-api)
   - 'api.segmind.com'
   # Lightricks LTX API (https://github.com/Lightricks/LTX-Desktop/blob/main/backend/ltx2_server.py)
