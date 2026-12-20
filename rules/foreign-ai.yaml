@@ -325,6 +325,9 @@ payload:
   - 'f.cluster.resemble.ai'
   # Resemble detection and management API (https://docs.resemble.ai/getting-started/authentication)
   - 'app.resemble.ai'
+  # Smallest AI streaming text to speech (https://docs.smallest.ai/models/text-to-speech/streaming)
+  - 'api.smallest.ai'
+
   # Rime speech synthesis API (https://docs.rime.ai/docs/changelog)
   - 'users.rime.ai'
   - 'users-east.rime.ai'
