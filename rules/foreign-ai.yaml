@@ -395,3 +395,5 @@ payload:
   - 'api.dev.runwayml.com'
   # Nomic Atlas production embedding API (https://github.com/nomic-ai/nomic/blob/main/nomic/cli.py)
   - 'api-atlas.nomic.ai'
+  # Marqo ecommerce AI search API (https://docs.marqo.ai/home/ai-search/)
+  - 'ecom.marqo-ep.ai'
