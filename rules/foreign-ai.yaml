@@ -463,6 +463,14 @@ payload:
   - 'transcribe.eu-north-1.api.aws'
   - 'transcribe.eu-central-2.api.aws'
 
+  # AWS Transcribe Africa, Middle East and South America batch (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
+  - 'transcribe.af-south-1.amazonaws.com'
+  - 'transcribe.af-south-1.api.aws'
+  - 'transcribe.me-south-1.amazonaws.com'
+  - 'transcribe.me-south-1.api.aws'
+  - 'transcribe.sa-east-1.amazonaws.com'
+  - 'transcribe.sa-east-1.api.aws'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
