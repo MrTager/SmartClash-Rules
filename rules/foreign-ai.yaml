@@ -328,6 +328,9 @@ payload:
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
+  # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
+  - 'api.twelvelabs.io'
+
   # CAMB.AI speech API (https://help.camb.ai/en/articles/10346136-getting-started-with-the-camb-ai-api)
   - 'client.camb.ai'
 
