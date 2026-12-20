@@ -331,6 +331,10 @@ payload:
   - 'vision.googleapis.com'
   - 'us-vision.googleapis.com'
   - 'eu-vision.googleapis.com'
+  - 'translate.googleapis.com'
+  - 'translate-eu.googleapis.com'
+  - 'translate-us.googleapis.com'
+  - 'translation.googleapis.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
