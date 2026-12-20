@@ -633,6 +633,11 @@ payload:
   - 'streaming-rekognition.ap-northeast-1.amazonaws.com'
   - 'streaming-rekognition.eu-west-1.amazonaws.com'
   - 'streaming-rekognition.sa-east-1.amazonaws.com'
+  # AWS Rekognition standard streaming endpoints in Virginia, Oregon, Malaysia, and Thailand
+  - 'streaming-rekognition.us-east-1.amazonaws.com'
+  - 'streaming-rekognition.us-west-2.amazonaws.com'
+  - 'streaming-rekognition.ap-southeast-5.amazonaws.com'
+  - 'streaming-rekognition.ap-southeast-7.amazonaws.com'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
