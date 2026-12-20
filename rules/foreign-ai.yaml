@@ -271,6 +271,8 @@ payload:
   - 'deep-image.ai'
   # Fotor production image generation API (https://docs.fotor.com/384299001e0)
   - 'api-b.fotor.com'
+  # Imagga visual recognition API (https://demo.imagga.com/tagging-v2)
+  - 'api.imagga.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
