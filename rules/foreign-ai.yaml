@@ -194,6 +194,8 @@ payload:
   - 'api.mirelo.dev'
   # Bria Fibo image generation API (https://docs.bria.ai/image-generation)
   - 'engine.prod.bria-api.com'
+  # Bria streaming background removal (https://docs.bria.ai/streaming-rmbg)
+  - 'streaming.prod.bria-api.com'
   # DeepL translation API Pro and Free (https://developers.deepl.com/docs/getting-started/auth)
   - 'api.deepl.com'
   - 'api-free.deepl.com'
