@@ -328,6 +328,10 @@ payload:
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
+  # Parallel hosted APIs (https://docs.parallel.ai/api-reference/tasks/retrieve-task-run ; https://docs.parallel.ai/integrations/aws-marketplace)
+  - 'api.parallel.ai'
+  - 'api-aws.parallel.ai'
+
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
 
