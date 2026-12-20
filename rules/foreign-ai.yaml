@@ -275,6 +275,8 @@ payload:
   - 'api.imagga.com'
   # Sightengine production image moderation API (https://sightengine.com/docs/reference)
   - 'api.sightengine.com'
+  # OCR.space public cloud OCR API (https://ocr.space/ocrapi)
+  - 'api.ocr.space'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
