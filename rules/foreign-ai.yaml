@@ -325,6 +325,9 @@ payload:
   - 'f.cluster.resemble.ai'
   # Resemble detection and management API (https://docs.resemble.ai/getting-started/authentication)
   - 'app.resemble.ai'
+  # Ultravox voice API (https://docs.ultravox.ai/api-reference/calls/calls-post)
+  - 'api.ultravox.ai'
+
   # Smallest AI streaming text to speech (https://docs.smallest.ai/models/text-to-speech/streaming)
   - 'api.smallest.ai'
 
