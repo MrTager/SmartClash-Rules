@@ -337,6 +337,9 @@ payload:
   - 'eu1.asr.api.speechmatics.com'
   - 'us1.asr.api.speechmatics.com'
   - 'au1.asr.api.speechmatics.com'
+  # Speechmatics enterprise batch transcription (https://docs.speechmatics.com/get-started/authentication)
+  - 'eu2.asr.api.speechmatics.com'
+  - 'us2.asr.api.speechmatics.com'
   # Speechmatics realtime transcription (https://docs.speechmatics.com/api-ref/realtime-transcription-websocket)
   - 'global.rt.speechmatics.com'
   - 'eu.rt.speechmatics.com'
