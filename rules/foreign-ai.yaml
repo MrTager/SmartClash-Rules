@@ -343,6 +343,8 @@ payload:
   - 'f.cluster.resemble.ai'
   # Resemble detection and management API (https://docs.resemble.ai/getting-started/authentication)
   - 'app.resemble.ai'
+  # Resemble real-time deepfake detection (https://docs.resemble.ai/getting-started/authentication)
+  - 'stream.resemble.ai'
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
