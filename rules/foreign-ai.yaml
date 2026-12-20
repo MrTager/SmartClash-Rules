@@ -229,6 +229,8 @@ payload:
   - 'clipdrop-api.co'
   # Vectorizer.AI image vectorization API (https://vectorizer.ai/api/documentation)
   - 'api.vectorizer.ai'
+  # Claid image editing API (https://docs.claid.ai/image-editing-api/api-reference)
+  - 'api.claid.ai'
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
