@@ -244,6 +244,9 @@ payload:
   - 'api.krea.ai'
   # HeyGen avatar and inference API (https://developers.heygen.com/docs/create-avatar)
   - 'api.heygen.com'
+  # LiveAvatar session and embed endpoints (https://docs.liveavatar.com/docs/full-mode/overview)
+  - 'api.liveavatar.com'
+  - 'embed.liveavatar.com'
   # Runpod Serverless inference (https://docs.runpod.io/runpodctl/overview)
   - 'api.runpod.ai'
   # Segmind inference API (https://docs.segmind.com/docs/serverless-api)
