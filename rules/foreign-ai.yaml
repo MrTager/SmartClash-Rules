@@ -521,6 +521,15 @@ payload:
   - 'polly-fips.ca-central-1.amazonaws.com'
   - 'polly-fips.ca-central-1.api.aws'
 
+  # AWS Polly Europe standard regional endpoints — https://docs.aws.amazon.com/general/latest/gr/pol.html
+  - 'polly.eu-central-1.amazonaws.com'
+  - 'polly.eu-central-2.amazonaws.com'
+  - 'polly.eu-north-1.amazonaws.com'
+  - 'polly.eu-south-2.amazonaws.com'
+  - 'polly.eu-west-1.amazonaws.com'
+  - 'polly.eu-west-2.amazonaws.com'
+  - 'polly.eu-west-3.amazonaws.com'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
