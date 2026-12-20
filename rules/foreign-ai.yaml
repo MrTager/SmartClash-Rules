@@ -608,6 +608,11 @@ payload:
   - 'rekognition.ap-south-1.amazonaws.com'
   - 'rekognition.ap-northeast-2.amazonaws.com'
   - 'rekognition.ap-southeast-1.amazonaws.com'
+  # AWS Rekognition dual-stack endpoints in Canada, Mumbai, Seoul, and Singapore
+  - 'rekognition.ca-central-1.api.aws'
+  - 'rekognition.ap-south-1.api.aws'
+  - 'rekognition.ap-northeast-2.api.aws'
+  - 'rekognition.ap-southeast-1.api.aws'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
