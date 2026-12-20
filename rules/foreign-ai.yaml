@@ -245,6 +245,8 @@ payload:
   - 'apis.elai.io'
   # Klap short-form video editing API (https://docs.klap.app/)
   - 'api.klap.app'
+  # Submagic video editing API (https://www.submagic.co/api)
+  - 'api.submagic.co'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
