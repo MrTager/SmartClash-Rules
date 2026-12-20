@@ -254,6 +254,9 @@ payload:
   # AssemblyAI regional streaming WebSockets (https://www.assemblyai.com/docs/coding-agent-prompts)
   - 'streaming.us.assemblyai.com'
   - 'streaming.eu.assemblyai.com'
+  # AssemblyAI LLM Gateway (https://www.assemblyai.com/docs/llm-gateway/cloud-endpoints-and-data-residency)
+  - 'llm-gateway.assemblyai.com'
+  - 'llm-gateway.eu.assemblyai.com'
   # Gladia transcription (https://docs.gladia.io/chapters/pre-recorded-stt/quickstart)
   - 'api.gladia.io'
   # Gladia EU transcription (https://eu.docs.gladia.io/api-reference/v2/pre-recorded/create/)
