@@ -206,6 +206,9 @@ payload:
   - 'api.wavespeed.ai'
   # AI/ML API OpenAI-compatible endpoint (https://docs.aimlapi.com/glossary/concepts)
   - 'api.aimlapi.com'
+  # Mixedbread hosted retrieval API (https://www.mixedbread.com/api-reference)
+  - 'api.mixedbread.com'
+
   # Jina AI hosted embeddings and reranking (https://docs.jina.ai/)
   - 'api.jina.ai'
   # OpenRouter (https://openrouter.ai/developers)
