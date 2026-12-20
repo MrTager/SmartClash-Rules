@@ -332,6 +332,9 @@ payload:
   - 'api.parallel.ai'
   - 'api-aws.parallel.ai'
 
+  # D-ID photo avatar API (https://docs.d-id.com/reference/createtalk)
+  - 'api.d-id.com'
+
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
 
