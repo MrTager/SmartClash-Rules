@@ -267,6 +267,8 @@ payload:
   - 'www.cutout.pro'
   # Slazzer background removal API (https://www.slazzer.com/api)
   - 'api.slazzer.com'
+  # Deep-Image production REST API shares the service apex (https://faq.deep-image.ai/api-and-integrations)
+  - 'deep-image.ai'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
