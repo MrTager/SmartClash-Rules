@@ -216,6 +216,8 @@ payload:
 
   # Jina AI hosted embeddings and reranking (https://docs.jina.ai/)
   - 'api.jina.ai'
+  - 'r.jina.ai'
+  - 's.jina.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
