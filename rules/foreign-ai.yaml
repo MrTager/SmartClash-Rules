@@ -272,6 +272,9 @@ payload:
   # Deepgram dedicated US and EU endpoints (https://developers.deepgram.com/trust-security/your-data)
   - 'api.eu.deepgram.com'
   - 'api.us.deepgram.com'
+  # Deepgram AU and IN regional endpoints (https://developers.deepgram.com/trust-security/your-data)
+  - 'api.au.deepgram.com'
+  - 'api.in.deepgram.com'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
