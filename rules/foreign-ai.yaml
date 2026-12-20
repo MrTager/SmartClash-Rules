@@ -352,6 +352,8 @@ payload:
 
   # D-ID photo avatar API (https://docs.d-id.com/reference/createtalk)
   - 'api.d-id.com'
+  # D-ID generated avatar video results (https://docs.d-id.com/docs/v2-photo-avatar-quickstart)
+  - 'result.d-id.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
