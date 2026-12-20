@@ -19,6 +19,8 @@ payload:
   - '+.generativelanguage.googleapis.com'
   - '+.ai.google.dev'
   - '+.makersuite.google.com'
+  # Gemini platform express mode (https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/express-mode/api-reference)
+  - 'aiplatform.googleapis.com'
   # Google NotebookLM (https://codelabs.developers.google.com/gemini-for-developers)
   - 'notebooklm.google.com'
   # Microsoft Copilot / GitHub Copilot
