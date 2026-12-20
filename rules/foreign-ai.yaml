@@ -283,6 +283,9 @@ payload:
   - 'api-v2.mindee.net'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
+  # Amazon Textract standard OCR endpoints (https://docs.aws.amazon.com/general/latest/gr/textract.html)
+  - 'textract.us-east-1.amazonaws.com'
+  - 'textract.eu-west-1.amazonaws.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
