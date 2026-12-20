@@ -491,6 +491,12 @@ payload:
   - 'transcribestreaming-fips.us-west-2.amazonaws.com'
   - 'transcribestreaming-fips.ca-central-1.amazonaws.com'
 
+  # AWS Transcribe North America commercial FIPS streaming dual-stack (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
+  - 'transcribestreaming-fips.us-east-1.api.aws'
+  - 'transcribestreaming-fips.us-east-2.api.aws'
+  - 'transcribestreaming-fips.us-west-2.api.aws'
+  - 'transcribestreaming-fips.ca-central-1.api.aws'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
