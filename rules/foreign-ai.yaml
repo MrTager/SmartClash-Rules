@@ -557,6 +557,12 @@ payload:
   - 'polly.ap-southeast-2.amazonaws.com'
   - 'polly.ap-southeast-5.amazonaws.com'
 
+  # AWS Polly South and Southeast Asia / Australia dual-stack endpoints — https://docs.aws.amazon.com/general/latest/gr/pol.html
+  - 'polly.ap-south-1.api.aws'
+  - 'polly.ap-southeast-1.api.aws'
+  - 'polly.ap-southeast-2.api.aws'
+  - 'polly.ap-southeast-5.api.aws'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
