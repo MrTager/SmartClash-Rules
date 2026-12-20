@@ -420,6 +420,12 @@ payload:
   - 'api.in.deepgram.com'
   # Deepgram global Voice Agent WebSocket (https://developers.deepgram.com/reference/voice-agent/voice-agent)
   - 'agent.deepgram.com'
+  # AWS Transcribe North America batch IPv4 (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
+  - 'transcribe.us-east-1.amazonaws.com'
+  - 'transcribe.us-east-2.amazonaws.com'
+  - 'transcribe.us-west-1.amazonaws.com'
+  - 'transcribe.us-west-2.amazonaws.com'
+  - 'transcribe.ca-central-1.amazonaws.com'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
