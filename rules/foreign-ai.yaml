@@ -497,6 +497,12 @@ payload:
   - 'transcribestreaming-fips.us-west-2.api.aws'
   - 'transcribestreaming-fips.ca-central-1.api.aws'
 
+  # Amazon Bedrock Runtime North America commercial FIPS (https://docs.aws.amazon.com/general/latest/gr/bedrock.html)
+  - 'bedrock-runtime-fips.us-east-1.amazonaws.com'
+  - 'bedrock-runtime-fips.us-east-2.amazonaws.com'
+  - 'bedrock-runtime-fips.us-west-2.amazonaws.com'
+  - 'bedrock-runtime-fips.ca-central-1.amazonaws.com'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
