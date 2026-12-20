@@ -275,6 +275,8 @@ payload:
   # Deepgram AU and IN regional endpoints (https://developers.deepgram.com/trust-security/your-data)
   - 'api.au.deepgram.com'
   - 'api.in.deepgram.com'
+  # Deepgram global Voice Agent WebSocket (https://developers.deepgram.com/reference/voice-agent/voice-agent)
+  - 'agent.deepgram.com'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
