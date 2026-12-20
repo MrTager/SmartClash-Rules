@@ -285,6 +285,11 @@ payload:
   - 'api-v2.mindee.net'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
+  # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
+  - 'comprehend.us-east-1.amazonaws.com'
+  - 'comprehend.us-east-2.amazonaws.com'
+  - 'comprehend.us-west-2.amazonaws.com'
+  - 'comprehend.ca-central-1.amazonaws.com'
   # Amazon Textract standard OCR endpoints (https://docs.aws.amazon.com/general/latest/gr/textract.html)
   - 'textract.us-east-1.amazonaws.com'
   - 'textract.eu-west-1.amazonaws.com'
