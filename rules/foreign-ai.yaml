@@ -265,6 +265,8 @@ payload:
   - 'api.remove.bg'
   # Cutout.Pro image editing API shares the official www host (https://www.cutout.pro/api-document/bg-remover/)
   - 'www.cutout.pro'
+  # Slazzer background removal API (https://www.slazzer.com/api)
+  - 'api.slazzer.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
