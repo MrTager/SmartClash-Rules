@@ -225,6 +225,8 @@ payload:
   - 'sdk.photoroom.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
+  # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
+  - 'clipdrop-api.co'
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
