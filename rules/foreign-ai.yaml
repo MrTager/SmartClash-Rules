@@ -292,6 +292,9 @@ payload:
   - 'textract.eu-central-1.amazonaws.com'
   - 'textract.eu-west-2.amazonaws.com'
   - 'textract.eu-west-3.amazonaws.com'
+  - 'textract.us-east-2.amazonaws.com'
+  - 'textract.us-west-2.amazonaws.com'
+  - 'textract.ca-central-1.amazonaws.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
