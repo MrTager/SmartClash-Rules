@@ -471,6 +471,13 @@ payload:
   - 'transcribe.sa-east-1.amazonaws.com'
   - 'transcribe.sa-east-1.api.aws'
 
+  # AWS Transcribe North America commercial FIPS batch IPv4 (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
+  - 'fips.transcribe.us-east-1.amazonaws.com'
+  - 'fips.transcribe.us-east-2.amazonaws.com'
+  - 'fips.transcribe.us-west-1.amazonaws.com'
+  - 'fips.transcribe.us-west-2.amazonaws.com'
+  - 'fips.transcribe.ca-central-1.amazonaws.com'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
