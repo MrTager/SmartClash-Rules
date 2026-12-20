@@ -328,6 +328,9 @@ payload:
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
+  # Retell AI voice API (https://docs.retellai.com/api-references/overview)
+  - 'api.retellai.com'
+
   # Vapi voice API (https://docs.vapi.ai/api-reference/calls/create)
   - 'api.vapi.ai'
 
