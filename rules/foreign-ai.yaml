@@ -221,6 +221,8 @@ payload:
   - 'docs.lovable.dev'
   # Photoroom image editing API (https://docs.photoroom.com/getting-started/changelog)
   - 'image-api.photoroom.com'
+  # Photoroom dedicated Remove Background API (https://docs.photoroom.com/remove-background-api-basic-plan/quickstart-guide)
+  - 'sdk.photoroom.com'
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
