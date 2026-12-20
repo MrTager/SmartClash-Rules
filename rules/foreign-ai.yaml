@@ -232,6 +232,8 @@ payload:
   # AssemblyAI regional streaming WebSockets (https://www.assemblyai.com/docs/coding-agent-prompts)
   - 'streaming.us.assemblyai.com'
   - 'streaming.eu.assemblyai.com'
+  # Rev AI transcription (https://docs.rev.ai/api/asynchronous/reference)
+  - 'api.rev.ai'
   # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
   - 'eu1.asr.api.speechmatics.com'
   - 'us1.asr.api.speechmatics.com'
