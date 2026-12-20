@@ -300,6 +300,11 @@ payload:
   - 'textract.us-west-1.amazonaws.com'
   - 'textract.eu-south-2.amazonaws.com'
   - 'textract.eu-central-2.amazonaws.com'
+  - 'textract.us-east-1.api.aws'
+  - 'textract.us-east-2.api.aws'
+  - 'textract.us-west-1.api.aws'
+  - 'textract.us-west-2.api.aws'
+  - 'textract.ca-central-1.api.aws'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
