@@ -563,6 +563,11 @@ payload:
   - 'polly.ap-southeast-2.api.aws'
   - 'polly.ap-southeast-5.api.aws'
 
+  # AWS Polly Africa, Middle East and South America standard endpoints — https://docs.aws.amazon.com/general/latest/gr/pol.html
+  - 'polly.af-south-1.amazonaws.com'
+  - 'polly.me-south-1.amazonaws.com'
+  - 'polly.sa-east-1.amazonaws.com'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
