@@ -232,6 +232,10 @@ payload:
   # AssemblyAI regional streaming WebSockets (https://www.assemblyai.com/docs/coding-agent-prompts)
   - 'streaming.us.assemblyai.com'
   - 'streaming.eu.assemblyai.com'
+  # Gladia transcription (https://docs.gladia.io/chapters/pre-recorded-stt/quickstart)
+  - 'api.gladia.io'
+  # Gladia EU transcription (https://eu.docs.gladia.io/api-reference/v2/pre-recorded/create/)
+  - 'eu.api.gladia.io'
   # Rev AI transcription (https://docs.rev.ai/api/asynchronous/reference)
   - 'api.rev.ai'
   # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
