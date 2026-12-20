@@ -638,6 +638,9 @@ payload:
   - 'streaming-rekognition.us-west-2.amazonaws.com'
   - 'streaming-rekognition.ap-southeast-5.amazonaws.com'
   - 'streaming-rekognition.ap-southeast-7.amazonaws.com'
+  # AWS Rekognition US commercial FIPS streaming endpoints
+  - 'streaming-rekognition-fips.us-east-1.amazonaws.com'
+  - 'streaming-rekognition-fips.us-west-2.amazonaws.com'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
