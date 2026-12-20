@@ -59,6 +59,14 @@ rules:
   - MATCH,你的代理组
 ```
 
+订阅时把 `foreign-ai` 放在国内直连规则之前；命中已有 OpenAI 域名时，不再继续尝试后面的国内规则。示例中的 `interval: 604800` 是客户端每七天检查上游一次，不是 GitHub 更新频率。改用其他刷新周期前，请考虑客户端缓存与上游请求频率。
+
+### 维护国外 AI 域名
+
+- 优先根据服务商公开文档添加专用主机名；使用精确域名，不把 `amazonaws.com`、`api.aws` 这类共享后缀整体加入代理。
+- 同一服务的普通、双栈和流式入口分别按文档核对；例如 [Amazon Rekognition 官方表](https://docs.aws.amazon.com/general/latest/gr/rekognition.html) 分列 HTTPS 与 WSS。
+- 增删条目后检查 YAML 语法、重复项与规则顺序，并验证已支持的 OpenAI 域名和非目标共享域名。区域与功能实际可用性以服务商文档为准。
+
 ## 数据来源与致谢
 
 - 域名列表：[Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules)（`release` 分支 `direct.txt`）
