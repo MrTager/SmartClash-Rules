@@ -328,6 +328,9 @@ payload:
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
+  # CAMB.AI speech API (https://help.camb.ai/en/articles/10346136-getting-started-with-the-camb-ai-api)
+  - 'client.camb.ai'
+
   # Bland hosted voice API (https://docs.bland.ai/api-v2/post/tools)
   - 'api.bland.ai'
 
