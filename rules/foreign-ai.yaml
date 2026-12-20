@@ -223,6 +223,8 @@ payload:
   - 'image-api.photoroom.com'
   # Photoroom dedicated Remove Background API (https://docs.photoroom.com/remove-background-api-basic-plan/quickstart-guide)
   - 'sdk.photoroom.com'
+  # Pixian.AI background removal API (https://pixian.ai/api)
+  - 'api.pixian.ai'
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
