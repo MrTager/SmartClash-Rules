@@ -598,6 +598,11 @@ payload:
   - 'rekognition.eu-west-1.api.aws'
   - 'rekognition.eu-west-2.api.aws'
 
+  # AWS Rekognition US commercial dual-stack endpoints
+  - 'rekognition.us-east-1.api.aws'
+  - 'rekognition.us-east-2.api.aws'
+  - 'rekognition.us-west-1.api.aws'
+  - 'rekognition.us-west-2.api.aws'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
