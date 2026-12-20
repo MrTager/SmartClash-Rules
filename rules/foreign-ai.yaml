@@ -628,6 +628,11 @@ payload:
   - 'rekognition.il-central-1.api.aws'
   - 'rekognition.sa-east-1.amazonaws.com'
   - 'rekognition.sa-east-1.api.aws'
+  # AWS Rekognition standard streaming endpoints in Mumbai, Tokyo, Ireland, and Sao Paulo
+  - 'streaming-rekognition.ap-south-1.amazonaws.com'
+  - 'streaming-rekognition.ap-northeast-1.amazonaws.com'
+  - 'streaming-rekognition.eu-west-1.amazonaws.com'
+  - 'streaming-rekognition.sa-east-1.amazonaws.com'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
