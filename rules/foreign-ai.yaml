@@ -261,6 +261,8 @@ payload:
   - 'genai-api.picsart.io'
   # Pixelcut image processing API (https://www.pixelcut.ai/api/background-remover)
   - 'api.developer.pixelcut.ai'
+  # remove.bg image background removal API (https://www.remove.bg/api)
+  - 'api.remove.bg'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
