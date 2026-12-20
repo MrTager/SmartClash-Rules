@@ -580,6 +580,12 @@ payload:
   - 'textract-fips.us-west-1.amazonaws.com'
   - 'textract-fips.us-west-2.amazonaws.com'
 
+  # Amazon Rekognition Europe standard endpoints — https://docs.aws.amazon.com/general/latest/gr/rekognition.html
+  - 'rekognition.eu-central-1.amazonaws.com'
+  - 'rekognition.eu-south-2.amazonaws.com'
+  - 'rekognition.eu-west-1.amazonaws.com'
+  - 'rekognition.eu-west-2.amazonaws.com'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
