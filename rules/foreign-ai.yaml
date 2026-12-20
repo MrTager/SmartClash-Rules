@@ -285,6 +285,8 @@ payload:
   - 'users-west.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
   - 'api.cartesia.ai'
+  # Hume Audio Decisions API (https://dev.hume.ai/audio-decisions/docs/overview)
+  - 'api.cloud.hume.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
   # Murf public-plan streaming WebSockets (https://murf.ai/api/docs/text-to-speech/web-sockets)
