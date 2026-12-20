@@ -315,6 +315,11 @@ payload:
   - 'comprehend.eu-central-1.api.aws'
   - 'comprehend.eu-west-1.api.aws'
   - 'comprehend.eu-west-2.api.aws'
+  # Amazon Comprehend commercial FIPS dual-stack (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
+  - 'comprehend-fips.us-east-1.api.aws'
+  - 'comprehend-fips.us-east-2.api.aws'
+  - 'comprehend-fips.us-west-2.api.aws'
+  - 'comprehend-fips.ca-central-1.api.aws'
   # Amazon Textract standard OCR endpoints (https://docs.aws.amazon.com/general/latest/gr/textract.html)
   - 'textract.us-east-1.amazonaws.com'
   - 'textract.eu-west-1.amazonaws.com'
