@@ -273,6 +273,8 @@ payload:
   - 'api-b.fotor.com'
   # Imagga visual recognition API (https://demo.imagga.com/tagging-v2)
   - 'api.imagga.com'
+  # Sightengine production image moderation API (https://sightengine.com/docs/reference)
+  - 'api.sightengine.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
