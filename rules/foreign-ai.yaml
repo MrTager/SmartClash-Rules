@@ -279,6 +279,8 @@ payload:
   - 'api.ocr.space'
   # Veryfi production document extraction API (https://docs.veryfi.com/api/getting-started/authentication/)
   - 'api.veryfi.com'
+  # Mindee v2 extraction and OCR API (https://api-v2.mindee.net/openapi.json)
+  - 'api-v2.mindee.net'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
