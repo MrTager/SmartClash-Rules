@@ -227,6 +227,8 @@ payload:
   - 'api.pixian.ai'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
   - 'clipdrop-api.co'
+  # Vectorizer.AI image vectorization API (https://vectorizer.ai/api/documentation)
+  - 'api.vectorizer.ai'
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
