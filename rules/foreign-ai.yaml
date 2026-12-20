@@ -623,6 +623,11 @@ payload:
   - 'rekognition.ap-southeast-2.api.aws'
   - 'rekognition.ap-southeast-5.api.aws'
   - 'rekognition.ap-southeast-7.api.aws'
+  # AWS Rekognition commercial endpoints in Tel Aviv and Sao Paulo
+  - 'rekognition.il-central-1.amazonaws.com'
+  - 'rekognition.il-central-1.api.aws'
+  - 'rekognition.sa-east-1.amazonaws.com'
+  - 'rekognition.sa-east-1.api.aws'
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
