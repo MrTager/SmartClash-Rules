@@ -277,6 +277,8 @@ payload:
   - 'api.sightengine.com'
   # OCR.space public cloud OCR API (https://ocr.space/ocrapi)
   - 'api.ocr.space'
+  # Veryfi production document extraction API (https://docs.veryfi.com/api/getting-started/authentication/)
+  - 'api.veryfi.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
