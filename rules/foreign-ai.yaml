@@ -509,6 +509,12 @@ payload:
   - 'polly.us-west-1.amazonaws.com'
   - 'polly.us-west-2.amazonaws.com'
 
+  # Amazon Polly United States standard dual-stack (https://docs.aws.amazon.com/general/latest/gr/pol.html)
+  - 'polly.us-east-1.api.aws'
+  - 'polly.us-east-2.api.aws'
+  - 'polly.us-west-1.api.aws'
+  - 'polly.us-west-2.api.aws'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
