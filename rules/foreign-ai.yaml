@@ -249,6 +249,8 @@ payload:
   - 'api.submagic.co'
   # Creatomate video rendering API (https://creatomate.com/docs/api/reference/create-a-render)
   - 'api.creatomate.com'
+  # Shotstack media rendering API (https://shotstack.io/docs/api/)
+  - 'api.shotstack.io'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
