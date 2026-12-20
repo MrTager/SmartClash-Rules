@@ -300,6 +300,11 @@ payload:
   - 'comprehend.eu-central-1.amazonaws.com'
   - 'comprehend.eu-west-1.amazonaws.com'
   - 'comprehend.eu-west-2.amazonaws.com'
+  # Amazon Comprehend North America dual-stack (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
+  - 'comprehend.us-east-1.api.aws'
+  - 'comprehend.us-east-2.api.aws'
+  - 'comprehend.us-west-2.api.aws'
+  - 'comprehend.ca-central-1.api.aws'
   # Amazon Textract standard OCR endpoints (https://docs.aws.amazon.com/general/latest/gr/textract.html)
   - 'textract.us-east-1.amazonaws.com'
   - 'textract.eu-west-1.amazonaws.com'
