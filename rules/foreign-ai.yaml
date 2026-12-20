@@ -455,6 +455,14 @@ payload:
   - 'transcribe.ap-southeast-2.api.aws'
   - 'transcribe.ap-northeast-1.api.aws'
 
+  # AWS Transcribe Europe batch dual-stack (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
+  - 'transcribe.eu-central-1.api.aws'
+  - 'transcribe.eu-west-1.api.aws'
+  - 'transcribe.eu-west-2.api.aws'
+  - 'transcribe.eu-west-3.api.aws'
+  - 'transcribe.eu-north-1.api.aws'
+  - 'transcribe.eu-central-2.api.aws'
+
   # AWS Transcribe standard streaming endpoints (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribestreaming.af-south-1.amazonaws.com'
   - 'transcribestreaming.af-south-1.api.aws'
