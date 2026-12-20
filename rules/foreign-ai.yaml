@@ -238,6 +238,8 @@ payload:
   - 'eu.api.gladia.io'
   # Gladia EU1 regional API (https://eu1.docs.gladia.io/introduction/regions/)
   - 'eu1.api.gladia.io'
+  # Lemonfox Speech-to-Text API (https://www.lemonfox.ai/apis/speech-to-text)
+  - 'api.lemonfox.ai'
   # Rev AI transcription (https://docs.rev.ai/api/asynchronous/reference)
   - 'api.rev.ai'
   # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
