@@ -236,6 +236,8 @@ payload:
   - 'api.gladia.io'
   # Gladia EU transcription (https://eu.docs.gladia.io/api-reference/v2/pre-recorded/create/)
   - 'eu.api.gladia.io'
+  # Gladia EU1 regional API (https://eu1.docs.gladia.io/introduction/regions/)
+  - 'eu1.api.gladia.io'
   # Rev AI transcription (https://docs.rev.ai/api/asynchronous/reference)
   - 'api.rev.ai'
   # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
