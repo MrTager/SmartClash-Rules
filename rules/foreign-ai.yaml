@@ -328,6 +328,9 @@ payload:
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
+  # Vapi voice API (https://docs.vapi.ai/api-reference/calls/create)
+  - 'api.vapi.ai'
+
   # Ultravox voice API (https://docs.ultravox.ai/api-reference/calls/calls-post)
   - 'api.ultravox.ai'
 
