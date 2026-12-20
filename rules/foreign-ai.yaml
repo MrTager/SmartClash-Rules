@@ -29,6 +29,8 @@ payload:
   - '+.pplx.ai'
   # Hugging Face / Cohere
   - '+.huggingface.co'
+  # Dedicated inference endpoints (https://huggingface.co/docs/inference-endpoints/en/guides/test_endpoint)
+  - '+.endpoints.huggingface.cloud'
   - '+.hf.co'
   - '+.cohere.com'
   - 'api.cohere.ai'
