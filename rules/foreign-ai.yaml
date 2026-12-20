@@ -241,6 +241,8 @@ payload:
   - 'developers.synthesia.io'
   # Colossyan video generation API (https://docs.colossyan.com/getting-started/quickstart)
   - 'app.colossyan.com'
+  # Elai video rendering API (https://elai.readme.io/reference/render-video)
+  - 'apis.elai.io'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
