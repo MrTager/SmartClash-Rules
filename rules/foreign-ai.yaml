@@ -255,6 +255,8 @@ payload:
   - 'api.json2video.com'
   # Plainly production rendering API (https://help.plainlyvideos.com/docs/developer-guide/renders-api)
   - 'api.plainlyvideos.com'
+  # Bannerbear production video and image API (https://developers.bannerbear.com/v2/)
+  - 'api.bannerbear.com'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
