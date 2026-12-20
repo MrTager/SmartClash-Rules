@@ -325,6 +325,7 @@ payload:
   - 'us-documentai.googleapis.com'
   - 'eu-documentai.googleapis.com'
   - 'app.nanonets.com'
+  - 'www.datalab.to'
   # Astria generation API (https://docs.astria.ai/docs/api/prompt/create/)
   - 'api.astria.ai'
   # Leonardo image generation API (https://docs.leonardo.ai/v1.0/docs/getting-started)
