@@ -393,3 +393,5 @@ payload:
   - 'app.runway.com'
   - 'dev.runway.com'
   - 'api.dev.runwayml.com'
+  # Nomic Atlas production embedding API (https://github.com/nomic-ai/nomic/blob/main/nomic/cli.py)
+  - 'api-atlas.nomic.ai'
