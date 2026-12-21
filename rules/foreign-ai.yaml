@@ -754,6 +754,8 @@ payload:
   - 'api.assemblyai.com'
   - 'api.eu.assemblyai.com'
   # AssemblyAI regional streaming WebSockets (https://www.assemblyai.com/docs/coding-agent-prompts)
+  # AssemblyAI default edge streaming (https://www.assemblyai.com/docs/streaming/network-requirements)
+  - 'streaming.assemblyai.com'
   - 'streaming.us.assemblyai.com'
   - 'streaming.eu.assemblyai.com'
   # AssemblyAI LLM Gateway (https://www.assemblyai.com/docs/llm-gateway/cloud-endpoints-and-data-residency)
