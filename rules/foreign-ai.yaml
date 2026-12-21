@@ -258,6 +258,7 @@ payload:
   # LangSmith Cloud AWS and Azure managed agent API (https://docs.langchain.com/langsmith/javascript/managed-agents-deploy)
   - 'aws.api.smith.langchain.com'
   - 'azure.api.smith.langchain.com'
+  - 'gateway.smith.langchain.com'
   # Arize AX hosted AI trace ingestion (https://arize.com/docs/ax/integrations/platforms/openrouter/openrouter-tracing)
   - 'otlp.arize.com'
   # Braintrust hosted AI evaluation and tracing (https://docs.braintrust.dev/api-reference)
