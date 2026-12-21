@@ -104,6 +104,8 @@ payload:
   - 'inference.do-ai.run'
   # Hetzner Inference API (https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/)
   - 'inference.hetzner.com'
+  # BroadNet hosted inference (https://www.broadnet.ai/inference)
+  - 'inference.broadnet.ai'
   # Reka model API (https://docs.reka.ai/quickstart)
   - 'api.reka.ai'
   # cortecs hosted inference (https://docs.cortecs.ai/examples/tool-calling)
