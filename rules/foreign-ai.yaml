@@ -238,6 +238,8 @@ payload:
   - 'api.letta.com'
   # Pinecone hosted inference and same-host control API (https://docs.pinecone.io/reference/api/2025-10/inference/rerank)
   - 'api.pinecone.io'
+  # Vectorize hosted RAG retrieval API (https://docs.vectorize.io/developer-resources/client-libraries/pipelines/retrieval/)
+  - 'api.vectorize.io'
   # Langfuse managed LLM observability regional endpoints (https://langfuse.com/security/data-regions)
   - 'cloud.langfuse.com'
   - 'us.cloud.langfuse.com'
