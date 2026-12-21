@@ -758,6 +758,9 @@ payload:
   - 'streaming.assemblyai.com'
   - 'streaming.us.assemblyai.com'
   - 'streaming.eu.assemblyai.com'
+  # AssemblyAI US/EU neural speech synthesis (https://www.assemblyai.com/docs/coding-agent-prompts)
+  - 'tts.us.assemblyai.com'
+  - 'tts.eu.assemblyai.com'
   # AssemblyAI LLM Gateway (https://www.assemblyai.com/docs/llm-gateway/cloud-endpoints-and-data-residency)
   - 'llm-gateway.assemblyai.com'
   - 'llm-gateway.eu.assemblyai.com'
