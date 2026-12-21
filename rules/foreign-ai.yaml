@@ -177,6 +177,8 @@ payload:
   - 'api.exa.ai'
   # Linkup agent search API (https://docs.linkup.so/pages/changelog/default-max-results)
   - 'api.linkup.so'
+  # AlphaCurve hosted inference API (https://inference.alphacurve.io/en/docs/introduction)
+  - 'api.alphacurve.io'
   # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
   - 'api.edenai.run'
   # WRITER chat API (https://dev.writer.com/home/external-models)
