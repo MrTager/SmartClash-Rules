@@ -475,6 +475,11 @@ payload:
   - 'speech.googleapis.com'
   - 'us-speech.googleapis.com'
   - 'eu-speech.googleapis.com'
+  # Gemini-powered Google Cloud Text-to-Speech (https://docs.cloud.google.com/text-to-speech/docs/gemini-tts)
+  - 'texttospeech.googleapis.com'
+  - 'us-texttospeech.googleapis.com'
+  - 'eu-texttospeech.googleapis.com'
+  - 'northamerica-northeast1-texttospeech.googleapis.com'
   - 'translate.googleapis.com'
   - 'translate-eu.googleapis.com'
   - 'translate-us.googleapis.com'
