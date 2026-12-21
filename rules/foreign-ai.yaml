@@ -100,6 +100,8 @@ payload:
   - 'api.tokenfactory.us-north1.nebius.com'
   # DeepInfra managed inference (https://docs.deepinfra.com/chat/overview)
   - 'api.deepinfra.com'
+  # NLP Cloud inference (https://docs.nlpcloud.com/)
+  - 'api.nlpcloud.io'
   # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
   - 'api.sambanova.ai'
   # Amazon Bedrock Mantle (https://docs.aws.amazon.com/bedrock/latest/userguide/endpoints-region-availability.html)
@@ -197,6 +199,8 @@ payload:
   - 'integrate.api.nvidia.com'
   # NVIDIA NeMo Relay inference (https://docs.nvidia.com/nemo/relay/getting-started/quick-start/hermes)
   - 'inference-api.nvidia.com'
+  # NVIDIA NeMo Retriever hosted extraction (https://docs.nvidia.com/nemo/retriever/latest/extraction/api-keys/)
+  - 'ai.api.nvidia.com'
   # Arcee AI hosted inference (https://docs.arcee.ai/api-reference/your-first-api-call)
   - 'api.arcee.ai'
   # Chutes hosted language model API (https://chutes.ai/docs/api-reference/overview/)
