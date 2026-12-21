@@ -832,6 +832,8 @@ payload:
   - 'users-west.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
   - 'api.cartesia.ai'
+  # Typecast managed speech synthesis (https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech)
+  - 'api.typecast.ai'
   # Cartesia hosted voice tools (https://github.com/cartesia-ai/skills/blob/main/skills/cartesia-api/SKILL.md)
   - 'mcp.cartesia.ai'
   # Hume Audio Decisions API (https://dev.hume.ai/audio-decisions/docs/overview)
