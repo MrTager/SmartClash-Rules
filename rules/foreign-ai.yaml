@@ -104,6 +104,8 @@ payload:
   - 'inference.do-ai.run'
   # Hetzner Inference API (https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/)
   - 'inference.hetzner.com'
+  # Crusoe Cloud hosted inference (https://docs.crusoe.ai/quickstart/self-serve-deployments/)
+  - 'api.inference.crusoecloud.com'
   # BroadNet hosted inference (https://www.broadnet.ai/inference)
   - 'inference.broadnet.ai'
   # Reka model API (https://docs.reka.ai/quickstart)
