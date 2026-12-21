@@ -17,6 +17,8 @@ payload:
   - 'au-syd.ml.cloud.ibm.com'
   - 'ca-tor.ml.cloud.ibm.com'
   - 'ap-south-1.aws.wxai.ibm.com'
+  # IBM watsonx.ai on AWS Northern Virginia (https://www.ibm.com/docs/en/openpages/9.1.x?topic=guide-extensions)
+  - 'us-east-1.aws.wxai.ibm.com'
   # OCI Generative AI inference (https://docs.oracle.com/en-us/iaas/Content/generative-ai/get-started-agents.htm)
   - 'inference.generativeai.us-chicago-1.oci.oraclecloud.com'
   # Anthropic / Claude
