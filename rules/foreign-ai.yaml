@@ -100,6 +100,8 @@ payload:
   - 'api.tokenfactory.us-north1.nebius.com'
   # DeepInfra managed inference (https://docs.deepinfra.com/chat/overview)
   - 'api.deepinfra.com'
+  # DigitalOcean Serverless Inference (https://docs.digitalocean.com/products/inference/reference/api/serverless-inference/)
+  - 'inference.do-ai.run'
   # cortecs hosted inference (https://docs.cortecs.ai/examples/tool-calling)
   - 'api.cortecs.ai'
   # NLP Cloud inference (https://docs.nlpcloud.com/)
