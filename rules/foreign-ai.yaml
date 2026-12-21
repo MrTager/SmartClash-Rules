@@ -251,6 +251,8 @@ payload:
   # LangSmith Cloud AWS and Azure managed agent API (https://docs.langchain.com/langsmith/javascript/managed-agents-deploy)
   - 'aws.api.smith.langchain.com'
   - 'azure.api.smith.langchain.com'
+  # Arize AX hosted AI trace ingestion (https://arize.com/docs/ax/integrations/platforms/openrouter/openrouter-tracing)
+  - 'otlp.arize.com'
   # AlphaCurve hosted inference API (https://inference.alphacurve.io/en/docs/introduction)
   - 'api.alphacurve.io'
   # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
