@@ -251,7 +251,8 @@ payload:
   - 'api.lamini.ai'
   # Portkey hosted AI gateway (https://portkey.ai/docs/product/ai-gateway/universal-api)
   - 'api.portkey.ai'
-  # Cloudflare AI Gateway (https://developers.cloudflare.com/ai-gateway/get-started/)
+  # Cloudflare AI Gateway provider-native host (https://developers.cloudflare.com/ai-gateway/configuration/authentication/)
+  # The shared Cloudflare REST API hostname is intentionally not routed by this provider.
   - 'gateway.ai.cloudflare.com'
   # Vercel AI Gateway global and regional APIs (https://vercel.com/docs/ai-gateway/security-and-compliance/regional-hosting)
   - 'ai-gateway.vercel.sh'
