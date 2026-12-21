@@ -471,6 +471,10 @@ payload:
   - 'vision.googleapis.com'
   - 'us-vision.googleapis.com'
   - 'eu-vision.googleapis.com'
+  # Google Cloud Speech-to-Text (https://docs.cloud.google.com/speech-to-text/docs/v1/endpoints)
+  - 'speech.googleapis.com'
+  - 'us-speech.googleapis.com'
+  - 'eu-speech.googleapis.com'
   - 'translate.googleapis.com'
   - 'translate-eu.googleapis.com'
   - 'translate-us.googleapis.com'
