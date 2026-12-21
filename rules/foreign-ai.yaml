@@ -215,6 +215,8 @@ payload:
   - 'api.linkup.so'
   # Mem0 hosted agent memory API (https://docs.mem0.ai/platform/quickstart)
   - 'api.mem0.ai'
+  # Pinecone hosted inference and same-host control API (https://docs.pinecone.io/reference/api/2025-10/inference/rerank)
+  - 'api.pinecone.io'
   # Langfuse managed LLM observability regional endpoints (https://langfuse.com/security/data-regions)
   - 'cloud.langfuse.com'
   - 'us.cloud.langfuse.com'
