@@ -915,6 +915,10 @@ payload:
   - 'app.runway.com'
   - 'dev.runway.com'
   - 'api.dev.runwayml.com'
+  # Pika official API, reference upload and generated media (https://dev.pika.art/models/pika/pikaframes/image-to-video)
+  - 'api.dev.pika.art'
+  - 'upload.r2.pika.art'
+  - 'cdn.pika.art'
   # Nomic Atlas production embedding API (https://github.com/nomic-ai/nomic/blob/main/nomic/cli.py)
   - 'api-atlas.nomic.ai'
   # Marqo ecommerce AI search API (https://docs.marqo.ai/home/ai-search/)
