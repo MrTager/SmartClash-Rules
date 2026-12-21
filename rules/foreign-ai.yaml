@@ -169,6 +169,11 @@ payload:
   - 'bedrock-runtime.eu-west-3.amazonaws.com'
   - 'bedrock-runtime.sa-east-1.amazonaws.com'
   - 'bedrock-runtime.us-east-2.amazonaws.com'
+  # Amazon Bedrock Agents inference and retrieval (https://docs.aws.amazon.com/general/latest/gr/bedrock.html)
+  - 'bedrock-agent-runtime.us-east-1.amazonaws.com'
+  - 'bedrock-agent-runtime.us-west-2.amazonaws.com'
+  - 'bedrock-agent-runtime.ap-southeast-1.amazonaws.com'
+  - 'bedrock-agent-runtime.ap-northeast-1.amazonaws.com'
   # Nscale Serverless Inference (https://www.nscale.com/blog/integrating-nscale-inference-api-with-cursor-ide)
   - 'inference.api.nscale.com'
   # OVHcloud AI Endpoints (https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-responses-api)
