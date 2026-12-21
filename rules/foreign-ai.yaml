@@ -95,6 +95,9 @@ payload:
   - 'inference.baseten.co'
   # Nebius Token Factory (https://nebius.com/services/token-factory/inference-service)
   - 'api.tokenfactory.nebius.com'
+  - 'api.tokenfactory.eu-west1.nebius.com'
+  - 'api.tokenfactory.us-central1.nebius.com'
+  - 'api.tokenfactory.us-north1.nebius.com'
   # DeepInfra managed inference (https://docs.deepinfra.com/chat/overview)
   - 'api.deepinfra.com'
   # SambaNova Cloud inference (https://github.com/sambanova/sambanova-ai-provider/blob/main/README.md)
