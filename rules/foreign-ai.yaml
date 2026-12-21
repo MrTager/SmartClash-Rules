@@ -487,6 +487,8 @@ payload:
   - 'api.krea.ai'
   # HeyGen avatar and inference API (https://developers.heygen.com/docs/create-avatar)
   - 'api.heygen.com'
+  # HeyGen avatar previews and audio assets (https://developers.heygen.com/docs/reference/get-avatar-group)
+  - 'files.heygen.ai'
   # LiveAvatar session and embed endpoints (https://docs.liveavatar.com/docs/full-mode/overview)
   - 'api.liveavatar.com'
   - 'embed.liveavatar.com'
