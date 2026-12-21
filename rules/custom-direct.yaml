@@ -1,6 +1,6 @@
 payload:
-  # SmartClash 定制补充：上游国内直连列表中缺失、但实测应当直连的域名
-  # 上游列表来源见 README.md，欢迎提 PR 补充
+  # SmartClash 定制直连补充：允许与上游直连表重叠，以兼容独立订阅和不同刷新时间
+  # 合并或移除重叠项前，请验证现有订阅方式；上游列表来源见 README.md
   - '+.jihulab.com'
   - '+.gitlab.cn'
   - '+.coding.net'
