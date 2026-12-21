@@ -471,6 +471,8 @@ payload:
   - 'vision.googleapis.com'
   - 'us-vision.googleapis.com'
   - 'eu-vision.googleapis.com'
+  # Google Cloud Video Intelligence API (https://docs.cloud.google.com/video-intelligence/docs/reference/rest)
+  - 'videointelligence.googleapis.com'
   # Google Cloud Speech-to-Text (https://docs.cloud.google.com/speech-to-text/docs/v1/endpoints)
   - 'speech.googleapis.com'
   - 'us-speech.googleapis.com'
