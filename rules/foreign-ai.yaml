@@ -23,6 +23,8 @@ payload:
   - '+.anthropic.com'
   - '+.claude.ai'
   - '+.claude.com'
+  # Anthropic-managed Claude on Google Cloud (https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed)
+  - 'claude.googleapis.com'
   # Google Gemini / AI Studio
   - '+.gemini.google.com'
   - '+.aistudio.google.com'
