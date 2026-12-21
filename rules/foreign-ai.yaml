@@ -530,6 +530,8 @@ payload:
   - 'embed.liveavatar.com'
   # Runpod Serverless inference (https://docs.runpod.io/runpodctl/overview)
   - 'api.runpod.ai'
+  # Beam hosted model inference (https://docs.beam.cloud/v2/endpoint/hosted-models)
+  - 'app.beam.cloud'
   # Segmind inference API (https://docs.segmind.com/docs/serverless-api)
   - 'api.segmind.com'
   # GMI Cloud serverless inference API (https://docs.gmicloud.ai/mcp/gmi-mcp-server)
