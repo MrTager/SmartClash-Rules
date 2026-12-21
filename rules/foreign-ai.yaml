@@ -106,6 +106,8 @@ payload:
   - 'inference.hetzner.com'
   # Synthetic hosted inference (https://dev.synthetic.new/docs/api/overview)
   - 'api.synthetic.new'
+  # LetzAI image and video generation API (https://letz.ai/docs/api)
+  - 'api.letz.ai'
   # OpenPipe hosted model API (https://docs.openpipe.ai/api-reference/post-chatcompletions)
   - 'api.openpipe.ai'
   # LLM7 hosted inference (https://docs.llm7.io/quickstart)
