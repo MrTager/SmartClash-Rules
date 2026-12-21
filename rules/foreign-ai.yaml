@@ -391,6 +391,8 @@ payload:
   - 'api.imagga.com'
   # Roboflow hosted model and Workflow inference (https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api)
   - 'serverless.roboflow.com'
+  # Ultralytics hosted YOLO inference (https://docs.ultralytics.com/platform/deploy/inference)
+  - 'api.ultralytics.com'
   # Sightengine production image moderation API (https://sightengine.com/docs/reference)
   - 'api.sightengine.com'
   # OCR.space public cloud OCR API (https://ocr.space/ocrapi)
