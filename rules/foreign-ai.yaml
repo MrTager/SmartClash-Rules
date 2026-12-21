@@ -38,6 +38,8 @@ payload:
   - '+.makersuite.google.com'
   # Gemini platform express mode (https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/express-mode/api-reference)
   - 'aiplatform.googleapis.com'
+  - 'aiplatform.us.rep.googleapis.com'
+  - 'aiplatform.eu.rep.googleapis.com'
   # Selected regional Gemini API endpoints (https://docs.cloud.google.com/gemini/platform/resources/locations)
   - 'us-central1-aiplatform.googleapis.com'
   - 'europe-west1-aiplatform.googleapis.com'
