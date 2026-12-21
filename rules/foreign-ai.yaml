@@ -108,6 +108,9 @@ payload:
   - 'api.synthetic.new'
   # LetzAI image and video generation API (https://letz.ai/docs/api)
   - 'api.letz.ai'
+  # Scenario hosted model generation and first-party assets (https://docs.scenario.com/get-started/documentation/content-delivery-network-cdn)
+  - 'api.cloud.scenario.com'
+  - 'cdn.cloud.scenario.com'
   # OpenPipe hosted model API (https://docs.openpipe.ai/api-reference/post-chatcompletions)
   - 'api.openpipe.ai'
   # LLM7 hosted inference (https://docs.llm7.io/quickstart)
