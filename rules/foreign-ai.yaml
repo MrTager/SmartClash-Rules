@@ -25,8 +25,9 @@ payload:
   - '+.anthropic.com'
   - '+.claude.ai'
   - '+.claude.com'
-  # Claude Platform on AWS documented US West inference (https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws)
+  # Claude Platform on AWS documented regional inference (https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws)
   - 'aws-external-anthropic.us-west-2.api.aws'
+  - 'aws-external-anthropic.us-east-2.api.aws'
   # Anthropic-managed Claude on Google Cloud (https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed)
   - 'claude.googleapis.com'
   # Google Gemini / AI Studio
