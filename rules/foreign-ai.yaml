@@ -104,6 +104,9 @@ payload:
   - 'inference.do-ai.run'
   # Hetzner Inference API (https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/)
   - 'inference.hetzner.com'
+  # Requesty inference router (https://docs.requesty.ai/quickstart)
+  - 'router.requesty.ai'
+  - 'router.eu.requesty.ai'
   # Crusoe Cloud hosted inference (https://docs.crusoe.ai/quickstart/self-serve-deployments/)
   - 'api.inference.crusoecloud.com'
   # BroadNet hosted inference (https://www.broadnet.ai/inference)
