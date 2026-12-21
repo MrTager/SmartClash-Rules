@@ -547,6 +547,7 @@ payload:
   # HeyGen avatar previews and audio assets (https://developers.heygen.com/docs/reference/get-avatar-group)
   - 'files.heygen.ai'
   # LiveAvatar session and embed endpoints (https://docs.liveavatar.com/docs/full-mode/overview)
+  - 'app.liveavatar.com'
   - 'api.liveavatar.com'
   - 'embed.liveavatar.com'
   # Runpod Serverless inference (https://docs.runpod.io/runpodctl/overview)
