@@ -534,6 +534,9 @@ payload:
   - 'api.segmind.com'
   # GMI Cloud serverless inference API (https://docs.gmicloud.ai/mcp/gmi-mcp-server)
   - 'api.gmi-serving.com'
+  # Hive OpenAI-compatible chat inference (https://docs.thehive.ai/docs/chat-completions-openai-compatible-llms)
+  - 'api-cdn.thehive.ai'
+  - 'api-va1.thehive.ai'
   # Lightricks LTX API (https://github.com/Lightricks/LTX-Desktop/blob/main/backend/ltx2_server.py)
   - 'api.ltx.video'
   # Black Forest Labs FLUX API (https://docs.us.bfl.ai/api_integration/integration_guidelines)
