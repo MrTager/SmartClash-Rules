@@ -489,6 +489,8 @@ payload:
   - 'api.runpod.ai'
   # Segmind inference API (https://docs.segmind.com/docs/serverless-api)
   - 'api.segmind.com'
+  # GMI Cloud serverless inference API (https://docs.gmicloud.ai/mcp/gmi-mcp-server)
+  - 'api.gmi-serving.com'
   # Lightricks LTX API (https://github.com/Lightricks/LTX-Desktop/blob/main/backend/ltx2_server.py)
   - 'api.ltx.video'
   # Black Forest Labs FLUX API (https://docs.us.bfl.ai/api_integration/integration_guidelines)
