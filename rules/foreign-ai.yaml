@@ -291,6 +291,8 @@ payload:
   - 'api.freepik.com'
   # NVIDIA hosted NIM (https://docs.api.nvidia.com/nim/reference/llm-apis)
   - 'integrate.api.nvidia.com'
+  # NVIDIA Cloud Functions hosted model inference (https://docs.nvidia.com/noca/docs/docs/inference)
+  - 'api.nvcf.nvidia.com'
   # NVIDIA NeMo Relay inference (https://docs.nvidia.com/nemo/relay/getting-started/quick-start/hermes)
   - 'inference-api.nvidia.com'
   # NVIDIA NeMo Retriever hosted extraction (https://docs.nvidia.com/nemo/retriever/latest/extraction/api-keys/)
