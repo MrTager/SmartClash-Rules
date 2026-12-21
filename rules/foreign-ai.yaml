@@ -256,6 +256,8 @@ payload:
   # Braintrust hosted AI evaluation and tracing (https://docs.braintrust.dev/api-reference)
   - 'api.braintrust.dev'
   - 'api-eu.braintrust.dev'
+  # Galileo hosted AI evaluation API (https://docs.galileo.ai/api-reference/data/validate-decision-scorer)
+  - 'api.galileo.ai'
   # AlphaCurve hosted inference API (https://inference.alphacurve.io/en/docs/introduction)
   - 'api.alphacurve.io'
   # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
