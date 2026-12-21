@@ -362,6 +362,8 @@ payload:
   - 'api.veryfi.com'
   # Mindee v2 extraction and OCR API (https://api-v2.mindee.net/openapi.json)
   - 'api-v2.mindee.net'
+  # LandingAI ADE v2 document parsing and extraction (https://docs.landing.ai/dpt3/parse)
+  - 'api.ade.landing.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
