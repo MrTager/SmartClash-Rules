@@ -242,6 +242,10 @@ payload:
   - 'cloud.langfuse.com'
   - 'us.cloud.langfuse.com'
   - 'jp.cloud.langfuse.com'
+  # LangSmith Cloud GCP managed agent API (https://docs.langchain.com/langsmith/javascript/managed-agents-deploy)
+  - 'api.smith.langchain.com'
+  - 'eu.api.smith.langchain.com'
+  - 'apac.api.smith.langchain.com'
   # AlphaCurve hosted inference API (https://inference.alphacurve.io/en/docs/introduction)
   - 'api.alphacurve.io'
   # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
