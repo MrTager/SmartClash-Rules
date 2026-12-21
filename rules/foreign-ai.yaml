@@ -104,6 +104,8 @@ payload:
   - 'inference.do-ai.run'
   # Hetzner Inference API (https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/)
   - 'inference.hetzner.com'
+  # OpenPipe hosted model API (https://docs.openpipe.ai/api-reference/post-chatcompletions)
+  - 'api.openpipe.ai'
   # LLM7 hosted inference (https://docs.llm7.io/quickstart)
   - 'api.llm7.io'
   # Neuralwatt hosted inference (https://docs.neuralwatt.com/quickstart)
