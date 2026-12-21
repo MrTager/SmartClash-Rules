@@ -104,6 +104,8 @@ payload:
   - 'inference.do-ai.run'
   # Hetzner Inference API (https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/)
   - 'inference.hetzner.com'
+  # CometAPI inference (https://www.cometapi.com/quickstart/)
+  - 'api.cometapi.com'
   # Requesty inference router (https://docs.requesty.ai/quickstart)
   - 'router.requesty.ai'
   - 'router.eu.requesty.ai'
