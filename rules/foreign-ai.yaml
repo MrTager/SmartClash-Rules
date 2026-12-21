@@ -104,6 +104,8 @@ payload:
   - 'inference.do-ai.run'
   # Hetzner Inference API (https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/)
   - 'inference.hetzner.com'
+  # Reka model API (https://docs.reka.ai/quickstart)
+  - 'api.reka.ai'
   # cortecs hosted inference (https://docs.cortecs.ai/examples/tool-calling)
   - 'api.cortecs.ai'
   # NLP Cloud inference (https://docs.nlpcloud.com/)
