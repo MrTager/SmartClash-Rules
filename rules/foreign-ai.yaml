@@ -9,6 +9,14 @@ payload:
   # OpenAI support endpoints (official network recommendations)
   - '+.oaistatsig.com'
   - 'cdn.openaimerge.com'
+  # IBM watsonx.ai inference endpoints (https://cloud.ibm.com/docs/apis/watsonx-ai)
+  - 'us-south.ml.cloud.ibm.com'
+  - 'eu-de.ml.cloud.ibm.com'
+  - 'eu-gb.ml.cloud.ibm.com'
+  - 'jp-tok.ml.cloud.ibm.com'
+  - 'au-syd.ml.cloud.ibm.com'
+  - 'ca-tor.ml.cloud.ibm.com'
+  - 'ap-south-1.aws.wxai.ibm.com'
   # Anthropic / Claude
   - '+.anthropic.com'
   - '+.claude.ai'
