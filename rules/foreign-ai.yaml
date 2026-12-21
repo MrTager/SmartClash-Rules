@@ -947,6 +947,8 @@ payload:
   - 'global.api.murf.ai'
   - 'us-east.api.murf.ai'
   - 'in.api.murf.ai'
+  # Murf EU Central enterprise streaming TTS (https://murf.ai/api/docs/text-to-speech/web-sockets)
+  - 'eu-central.api.murf.ai'
   # Fish Audio speech API (https://fish.audio/developers/)
   - 'api.fish.audio'
   # Hedra v3 inference API (https://github.com/hedra-labs/hedra-node)
