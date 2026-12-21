@@ -88,6 +88,8 @@ payload:
   # fal inference and generated media (fal official API and CDN docs)
   - '+.fal.ai'
   - '+.fal.run'
+  - 'falrun.com'
+  - 'queue.falrun.com'
   - '+.fal.media'
   # Ideogram web, docs and API (https://developer.ideogram.ai/)
   - '+.ideogram.ai'
