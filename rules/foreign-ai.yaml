@@ -246,6 +246,9 @@ payload:
   - 'api.smith.langchain.com'
   - 'eu.api.smith.langchain.com'
   - 'apac.api.smith.langchain.com'
+  # LangSmith Cloud AWS and Azure managed agent API (https://docs.langchain.com/langsmith/javascript/managed-agents-deploy)
+  - 'aws.api.smith.langchain.com'
+  - 'azure.api.smith.langchain.com'
   # AlphaCurve hosted inference API (https://inference.alphacurve.io/en/docs/introduction)
   - 'api.alphacurve.io'
   # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
