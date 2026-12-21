@@ -215,6 +215,10 @@ payload:
   - 'api.linkup.so'
   # Mem0 hosted agent memory API (https://docs.mem0.ai/platform/quickstart)
   - 'api.mem0.ai'
+  # Langfuse managed LLM observability regional endpoints (https://langfuse.com/security/data-regions)
+  - 'cloud.langfuse.com'
+  - 'us.cloud.langfuse.com'
+  - 'jp.cloud.langfuse.com'
   # AlphaCurve hosted inference API (https://inference.alphacurve.io/en/docs/introduction)
   - 'api.alphacurve.io'
   # Eden AI chat API (https://www.edenai.co/docs/api-reference/chat/chat-completions)
