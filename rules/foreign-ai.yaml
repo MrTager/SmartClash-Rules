@@ -174,6 +174,11 @@ payload:
   - 'bedrock-agent-runtime.us-west-2.amazonaws.com'
   - 'bedrock-agent-runtime.ap-southeast-1.amazonaws.com'
   - 'bedrock-agent-runtime.ap-northeast-1.amazonaws.com'
+  # Amazon Bedrock Data Automation document-extraction runtime (https://docs.aws.amazon.com/general/latest/gr/bedrock.html)
+  - 'bedrock-data-automation-runtime.us-east-1.amazonaws.com'
+  - 'bedrock-data-automation-runtime.us-east-1.api.aws'
+  - 'bedrock-data-automation-runtime.us-west-2.amazonaws.com'
+  - 'bedrock-data-automation-runtime.us-west-2.api.aws'
   # Nscale Serverless Inference (https://www.nscale.com/blog/integrating-nscale-inference-api-with-cursor-ide)
   - 'inference.api.nscale.com'
   # OVHcloud AI Endpoints (https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-responses-api)
