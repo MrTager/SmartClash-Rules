@@ -552,6 +552,9 @@ payload:
   - 'embed.liveavatar.com'
   # Runpod Serverless inference (https://docs.runpod.io/runpodctl/overview)
   - 'api.runpod.ai'
+  # Cerebrium hosted inference, global and documented US East alias (https://cerebrium.ai/docs/endpoints/inference-api)
+  - 'api.cerebrium.ai'
+  - 'api.aws.us-east-1.cerebrium.ai'
   # Runpod hosted API MCP and documented legacy alias (https://docs.runpod.io/get-started/mcp-servers)
   - 'mcp.runpod.io'
   - 'mcp.getrunpod.io'
