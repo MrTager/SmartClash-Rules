@@ -868,6 +868,8 @@ payload:
   - 'api.lemonfox.ai'
   # Rev AI transcription (https://docs.rev.ai/api/asynchronous/reference)
   - 'api.rev.ai'
+  # Rev AI European transcription and language identification (https://docs.rev.ai/api/global-deployments)
+  - 'ec1.api.rev.ai'
   # pyannoteAI speaker diarization API (https://docs.pyannote.ai/tutorials/output-scores)
   - 'api.pyannote.ai'
   # Speechmatics standard batch transcription (https://docs.speechmatics.com/get-started/authentication)
