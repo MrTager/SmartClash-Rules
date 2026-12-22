@@ -940,6 +940,10 @@ payload:
   # Parallel hosted APIs (https://docs.parallel.ai/api-reference/tasks/retrieve-task-run ; https://docs.parallel.ai/integrations/aws-marketplace)
   - 'api.parallel.ai'
   - 'api-aws.parallel.ai'
+  # Parallel hosted MCP and EU data residency (https://docs.parallel.ai/integrations/aws-marketplace ; https://docs.parallel.ai/search/search-quickstart)
+  - 'mcp.parallel.ai'
+  - 'mcp-aws.parallel.ai'
+  - 'eu.parallel.ai'
 
   # D-ID photo avatar API (https://docs.d-id.com/reference/createtalk)
   - 'api.d-id.com'
