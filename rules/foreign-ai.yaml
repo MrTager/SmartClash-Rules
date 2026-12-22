@@ -609,6 +609,8 @@ payload:
   - 'help.heygen.com'
   # HeyGen official hosted MCP: https://developers.heygen.com/docs/mcp
   - 'mcp.heygen.com'
+  # HeyGen official developer documentation: https://developers.heygen.com/
+  - 'developers.heygen.com'
   # HeyGen avatar previews and audio assets (https://developers.heygen.com/docs/reference/get-avatar-group)
   - 'files.heygen.ai'
   # HeyGen official site first-party media assets: https://www.heygen.com/
