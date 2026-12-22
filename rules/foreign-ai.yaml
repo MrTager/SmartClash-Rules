@@ -907,6 +907,8 @@ payload:
   # AssemblyAI LLM Gateway (https://www.assemblyai.com/docs/llm-gateway/cloud-endpoints-and-data-residency)
   - 'llm-gateway.assemblyai.com'
   - 'llm-gateway.eu.assemblyai.com'
+  # AssemblyAI dashboard and hosted docs: https://www.assemblyai.com/docs/coding-agent-prompts
+  - 'www.assemblyai.com'
   # Gladia transcription (https://docs.gladia.io/chapters/pre-recorded-stt/quickstart)
   - 'api.gladia.io'
   # Gladia EU transcription (https://eu.docs.gladia.io/api-reference/v2/pre-recorded/create/)
@@ -937,6 +939,8 @@ payload:
   - 'eu.rt.speechmatics.com'
   - 'us.rt.speechmatics.com'
   - 'au.rt.speechmatics.com'
+  # Speechmatics first-party account portal: https://docs.speechmatics.com/administration/accounts
+  - 'portal.speechmatics.com'
   # Sarvam speech synthesis API (https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/rest-api)
   - 'api.sarvam.ai'
   # Resemble synthesis host (https://docs.resemble.ai/libraries/node)
