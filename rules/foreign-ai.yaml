@@ -286,6 +286,8 @@ payload:
   - 'api.writer.com'
   # You.com inference, answer and search (https://you.com/docs/choose-the-right-api)
   - 'api.you.com'
+  # Kagi Universal Summarizer (https://help.kagi.com/kagi/api/summarizer.html)
+  - 'kagi.com'
   - 'ydc-index.io'
   # Modular Cloud hosted inference (https://docs.modular.com/inference/text)
   - 'api.modular.com'
