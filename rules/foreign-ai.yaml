@@ -394,6 +394,8 @@ payload:
   - 'image-api.photoroom.com'
   # Photoroom dedicated Remove Background API (https://docs.photoroom.com/remove-background-api-basic-plan/quickstart-guide)
   - 'sdk.photoroom.com'
+  # Photoroom official Web App: https://help.photoroom.com/en/articles/5366893-sign-in-to-the-photoroom-web-app
+  - 'app.photoroom.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
