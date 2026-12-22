@@ -235,6 +235,8 @@ payload:
   - 'api.voyageai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
+  # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
+  - 'mcp.tavily.com'
   # Exa search API (https://github.com/exa-labs/openapi-spec)
   - 'api.exa.ai'
   # Linkup agent search API (https://docs.linkup.so/pages/changelog/default-max-results)
