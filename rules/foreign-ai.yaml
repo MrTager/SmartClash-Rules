@@ -1041,6 +1041,8 @@ payload:
   - 'typecast.ai'
   # WellSaid managed speech synthesis (https://docs.wellsaidlabs.com/reference/getting-started-with-your-api)
   - 'api.wellsaidlabs.com'
+  # WellSaid official API integration guide: https://docs.wellsaidlabs.com/reference/getting-started-with-your-api
+  - 'docs.wellsaidlabs.com'
   # Cartesia hosted voice tools (https://github.com/cartesia-ai/skills/blob/main/skills/cartesia-api/SKILL.md)
   - 'mcp.cartesia.ai'
   # Hume Audio Decisions API (https://dev.hume.ai/audio-decisions/docs/overview)
