@@ -460,6 +460,9 @@ payload:
   - 'apis.elai.io'
   # Elai official developer documentation: https://elai.readme.io/reference/getting-started-with-your-api
   - 'elai.readme.io'
+  # Elai public website and studio: https://elai.io/how-it-works/
+  - 'elai.io'
+  - 'app.elai.io'
   # Klap short-form video editing API (https://docs.klap.app/)
   - 'api.klap.app'
   # Submagic video editing API (https://www.submagic.co/api)
