@@ -600,6 +600,9 @@ payload:
   - 'api.heygen.com'
   # HeyGen official Studio web app: https://help.heygen.com/en/articles/12758516-introducing-liveavatar
   - 'app.heygen.com'
+  # HeyGen official AI video and product site: https://www.heygen.com/
+  - 'www.heygen.com'
+  - 'heygen.com'
   # HeyGen avatar previews and audio assets (https://developers.heygen.com/docs/reference/get-avatar-group)
   - 'files.heygen.ai'
   # LiveAvatar session and embed endpoints (https://docs.liveavatar.com/docs/full-mode/overview)
