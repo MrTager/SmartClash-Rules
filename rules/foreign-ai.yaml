@@ -909,6 +909,12 @@ payload:
   - 'llm-gateway.eu.assemblyai.com'
   # AssemblyAI dashboard and hosted docs: https://www.assemblyai.com/docs/coding-agent-prompts
   - 'www.assemblyai.com'
+  # AssemblyAI Sync transcription regional API: https://www.assemblyai.com/blog/sync-speech-to-text-api-technical-walkthrough
+  - 'sync.assemblyai.com'
+  - 'sync.us.assemblyai.com'
+  - 'sync.eu.assemblyai.com'
+  # AssemblyAI hosted MCP server: https://roadmap.assemblyai.com/
+  - 'mcp.assemblyai.com'
   # Gladia transcription (https://docs.gladia.io/chapters/pre-recorded-stt/quickstart)
   - 'api.gladia.io'
   # Gladia EU transcription (https://eu.docs.gladia.io/api-reference/v2/pre-recorded/create/)
