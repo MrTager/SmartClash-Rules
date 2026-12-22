@@ -990,6 +990,10 @@ payload:
   - 'users.rime.ai'
   - 'users-east.rime.ai'
   - 'users-west.rime.ai'
+  # Current Coda TTS and STT SDK endpoints: https://docs.rime.ai/ and https://docs.rime.ai/api-reference/sdk/stt
+  - 'coda.api.rime.ai'
+  - 'stt.api.rime.ai'
+  - 'app.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
   - 'api.cartesia.ai'
   # Typecast managed speech synthesis (https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech)
