@@ -1032,6 +1032,8 @@ payload:
   - 'docs.cartesia.ai'
   # Cartesia official product and developer resources: https://www.cartesia.ai/learn/text-to-speech-for-apps
   - 'www.cartesia.ai'
+  # Cartesia official API and Playground availability: https://status.cartesia.ai/
+  - 'status.cartesia.ai'
   # Typecast managed speech synthesis (https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech)
   - 'api.typecast.ai'
   # Typecast first-party API console and developer docs (https://typecast.ai/docs/integrations/zapier)
