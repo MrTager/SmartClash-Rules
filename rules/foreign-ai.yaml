@@ -249,6 +249,9 @@ payload:
   - 'api.pinecone.io'
   # Vectorize hosted RAG retrieval API (https://docs.vectorize.io/developer-resources/client-libraries/pipelines/retrieval/)
   - 'api.vectorize.io'
+  # Vectorize hosted dashboard and agent MCP (official Vectorize documentation)
+  - 'platform.vectorize.io'
+  - 'agents.vectorize.io'
   # Langfuse managed LLM observability regional endpoints (https://langfuse.com/security/data-regions)
   - 'cloud.langfuse.com'
   - 'us.cloud.langfuse.com'
@@ -1051,3 +1054,4 @@ payload:
   - 'translate.eu-north-1.api.aws'
   # NovelAI image and text generation: https://docs.novelai.net/en/image/
   - '+.novelai.net'
+
