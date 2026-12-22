@@ -1047,3 +1047,5 @@ payload:
   - 'translate.eu-west-3.api.aws'
   - 'translate.eu-north-1.amazonaws.com'
   - 'translate.eu-north-1.api.aws'
+  # NovelAI image and text generation: https://docs.novelai.net/en/image/
+  - '+.novelai.net'
