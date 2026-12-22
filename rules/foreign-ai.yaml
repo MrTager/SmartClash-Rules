@@ -359,6 +359,8 @@ payload:
   - 'api.jina.ai'
   - 'r.jina.ai'
   - 's.jina.ai'
+  # Jina AI MCP endpoint (https://jina.ai/docs)
+  - 'mcp.jina.ai'
   # OpenRouter (https://openrouter.ai/developers)
   - '+.openrouter.ai'
   # Replit Agent and documentation (https://docs.replit.com/features/agent/overview)
