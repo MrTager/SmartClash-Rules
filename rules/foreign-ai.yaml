@@ -605,6 +605,8 @@ payload:
   - 'heygen.com'
   # HeyGen first-party authentication link from https://www.heygen.com/
   - 'auth.heygen.com'
+  # HeyGen first-party AI Studio support: https://help.heygen.com/en/articles/11049655-overview-our-new-ai-studio
+  - 'help.heygen.com'
   # HeyGen avatar previews and audio assets (https://developers.heygen.com/docs/reference/get-avatar-group)
   - 'files.heygen.ai'
   # LiveAvatar session and embed endpoints (https://docs.liveavatar.com/docs/full-mode/overview)
