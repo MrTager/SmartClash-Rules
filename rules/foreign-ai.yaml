@@ -241,6 +241,9 @@ payload:
   - 'api.exa.ai'
   # Exa hosted MCP server (https://exa.ai/mcp)
   - 'mcp.exa.ai'
+  # Firecrawl hosted search and MCP (https://docs.firecrawl.dev/features/search ; https://docs.firecrawl.dev/quickstarts/antigravity)
+  - 'api.firecrawl.dev'
+  - 'mcp.firecrawl.dev'
   # Linkup agent search API (https://docs.linkup.so/pages/changelog/default-max-results)
   - 'api.linkup.so'
   # Mem0 hosted agent memory API (https://docs.mem0.ai/platform/quickstart)
