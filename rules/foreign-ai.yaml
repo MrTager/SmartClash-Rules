@@ -463,6 +463,9 @@ payload:
   # Elai public website and studio: https://elai.io/how-it-works/
   - 'elai.io'
   - 'app.elai.io'
+  # Elai official trust and knowledge base: https://trust.elai.io/ and https://elai.io/contact-us/
+  - 'trust.elai.io'
+  - 'elai.freshdesk.com'
   # Klap short-form video editing API (https://docs.klap.app/)
   - 'api.klap.app'
   # Submagic video editing API (https://www.submagic.co/api)
