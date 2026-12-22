@@ -627,6 +627,8 @@ payload:
   - 'playground.deepgram.com'
   # Deepgram CLI starter templates: https://developers.deepgram.com/developer-tools/cli/getting-started
   - 'templates.dx.deepgram.com'
+  # Deepgram first-party CLI installer domain: https://developers.deepgram.com/developer-tools/cli/installation
+  - 'deepgram.com'
   # AWS Transcribe North America batch IPv4 (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribe.us-east-1.amazonaws.com'
   - 'transcribe.us-east-2.amazonaws.com'
