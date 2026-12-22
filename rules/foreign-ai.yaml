@@ -473,6 +473,11 @@ payload:
   - 'klap.app'
   # Submagic video editing API (https://www.submagic.co/api)
   - 'api.submagic.co'
+  # Submagic first-party app, guides and help: https://docs.submagic.co/introduction and https://care.submagic.co/en/article/how-to-use-submagics-api-jbyav2/
+  - 'docs.submagic.co'
+  - 'app.submagic.co'
+  - 'care.submagic.co'
+  - 'www.submagic.co'
   # Creatomate video rendering API (https://creatomate.com/docs/api/reference/create-a-render)
   - 'api.creatomate.com'
   # Shotstack media rendering API (https://shotstack.io/docs/api/)
