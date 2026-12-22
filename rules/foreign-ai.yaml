@@ -447,6 +447,9 @@ payload:
   - 'app.colossyan.com'
   # Colossyan official API docs and MCP: https://docs.colossyan.com/getting-started/quickstart
   - 'docs.colossyan.com'
+  # Colossyan public site: https://www.colossyan.com/
+  - 'colossyan.com'
+  - 'www.colossyan.com'
   # Elai video rendering API (https://elai.readme.io/reference/render-video)
   - 'apis.elai.io'
   # Klap short-form video editing API (https://docs.klap.app/)
