@@ -398,6 +398,9 @@ payload:
   - 'app.photoroom.com'
   # Photoroom official web attribution link: https://docs.photoroom.com/getting-started/frequently-asked-questions
   - 'photoroom.com'
+  # Photoroom AI guides and help center: https://help.photoroom.com/en/articles/9626719-what-is-photoroom
+  - 'www.photoroom.com'
+  - 'help.photoroom.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
