@@ -423,6 +423,9 @@ payload:
   - 'developers.synthesia.io'
   # Synthesia developer guides and API setup: https://docs.synthesia.io/docs/developers
   - 'docs.synthesia.io'
+  # Synthesia official public website: https://www.synthesia.io/
+  - 'synthesia.io'
+  - 'www.synthesia.io'
   # Synthesia first-party hosts from official corporate network guidance
   - 'app.synthesia.io'
   - 'login.synthesia.io'
