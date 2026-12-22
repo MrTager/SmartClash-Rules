@@ -574,6 +574,8 @@ payload:
   # Leonardo official web creator and main site: https://leonardo.ai/news/how-to-use-leonardo-ai
   - 'app.leonardo.ai'
   - 'leonardo.ai'
+  # Leonardo first-party hosted MCP: https://docs.leonardo.ai/docs/connect-to-leonardoai-mcp
+  - 'mcp.leonardo.ai'
   # Krea generation API (https://www.krea.ai/app/api/quickstart)
   - 'api.krea.ai'
   # PixVerse international video generation API (https://docs.platform.pixverse.ai/start-here-2394989m0)
