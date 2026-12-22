@@ -468,6 +468,9 @@ payload:
   - 'elai.freshdesk.com'
   # Klap short-form video editing API (https://docs.klap.app/)
   - 'api.klap.app'
+  # Klap official API docs and editor/player: https://docs.klap.app/usecases/caption-reframe-video
+  - 'docs.klap.app'
+  - 'klap.app'
   # Submagic video editing API (https://www.submagic.co/api)
   - 'api.submagic.co'
   # Creatomate video rendering API (https://creatomate.com/docs/api/reference/create-a-render)
