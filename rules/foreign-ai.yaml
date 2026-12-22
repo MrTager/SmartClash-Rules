@@ -1139,4 +1139,6 @@ payload:
   - 'translate.eu-north-1.api.aws'
   # NovelAI image and text generation: https://docs.novelai.net/en/image/
   - '+.novelai.net'
+  # Hume voice EVI API and WebSocket: https://dev.hume.ai/voice/reference/speech-to-speech-evi/prompts/get-prompt-version
+  - 'api.hume.ai'
 
