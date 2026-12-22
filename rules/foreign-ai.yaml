@@ -1047,6 +1047,8 @@ payload:
   - 'api.hedra.com'
   # Speechify Build API (https://docs.speechify.ai/build/api-reference/overview)
   - 'api.speechify.ai'
+  # Speechify first-party usage and billing console (https://docs.speechify.ai/build/guides/concepts/api-limits)
+  - 'platform.speechify.ai'
   - 'eu.api.speechify.ai'
   - 'us.api.speechify.ai'
   # Inworld TTS API (https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech)
