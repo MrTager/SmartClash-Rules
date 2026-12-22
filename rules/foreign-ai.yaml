@@ -408,6 +408,8 @@ payload:
   - 'www.kittl.com'
   - 'kittl.com'
   - 'help.kittl.com'
+  # Kittl official MCP connector: https://help.kittl.com/ai-tools/use-the-kittl-mcp-connector/
+  - 'mcp.kittl.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
