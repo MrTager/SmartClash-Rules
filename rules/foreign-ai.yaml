@@ -403,6 +403,11 @@ payload:
   - 'help.photoroom.com'
   # Photoroom API documentation: https://docs.photoroom.com/getting-started
   - 'docs.photoroom.com'
+  # Kittl AI design platform and workflow links: https://www.kittl.com/features/ai
+  # https://help.kittl.com/ai-tools/use-ai-workflows-on-your-dashboard/
+  - 'www.kittl.com'
+  - 'kittl.com'
+  - 'help.kittl.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
