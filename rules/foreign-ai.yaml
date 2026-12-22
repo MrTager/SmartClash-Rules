@@ -621,6 +621,8 @@ payload:
   - 'api.in.deepgram.com'
   # Deepgram global Voice Agent WebSocket (https://developers.deepgram.com/reference/voice-agent/voice-agent)
   - 'agent.deepgram.com'
+  # Deepgram console: https://developers.deepgram.com/guides/fundamentals/authenticating
+  - 'console.deepgram.com'
   # AWS Transcribe North America batch IPv4 (https://docs.aws.amazon.com/general/latest/gr/transcribe.html)
   - 'transcribe.us-east-1.amazonaws.com'
   - 'transcribe.us-east-2.amazonaws.com'
@@ -970,6 +972,8 @@ payload:
 
   # Retell AI voice API (https://docs.retellai.com/api-references/overview)
   - 'api.retellai.com'
+  # Retell first-party web widget: https://docs.retellai.com/deploy/chat-widget
+  - 'dashboard.retellai.com'
 
   # Vapi voice API (https://docs.vapi.ai/api-reference/calls/create)
   - 'api.vapi.ai'
