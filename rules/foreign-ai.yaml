@@ -1151,4 +1151,6 @@ payload:
   - 'status.hedra.com'
   # Hedra hosted MCP endpoint: https://www.hedra.com/mcp
   - 'mcp.hedra.com'
+  # Luma first-party generated media storage: https://docs.lumalabs.ai/docs/video-generation
+  - 'storage.cdn-luma.com'
 
