@@ -1141,4 +1141,7 @@ payload:
   - '+.novelai.net'
   # Hume voice EVI API and WebSocket: https://dev.hume.ai/voice/reference/speech-to-speech-evi/prompts/get-prompt-version
   - 'api.hume.ai'
+  # Hume voice web portal (https://status.hume.ai/incidents/01JXJP4JCF9DMXXEJ9N7WNEN3X)
+  - 'app.hume.ai'
+  - 'platform.hume.ai'
 
