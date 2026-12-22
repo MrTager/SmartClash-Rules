@@ -1047,6 +1047,10 @@ payload:
   - 'wellsaidlabs.statuspage.io'
   # WellSaid official privacy and compliance resources: https://trust.wellsaidlabs.com/faq
   - 'trust.wellsaidlabs.com'
+  # WellSaid official web and Studio account help: https://help.wellsaid.io/hc/en-us/articles/39268876192403-Creating-a-Studio-Account
+  - 'wellsaid.io'
+  - 'www.wellsaid.io'
+  - 'help.wellsaid.io'
   # Cartesia hosted voice tools (https://github.com/cartesia-ai/skills/blob/main/skills/cartesia-api/SKILL.md)
   - 'mcp.cartesia.ai'
   # Hume Audio Decisions API (https://dev.hume.ai/audio-decisions/docs/overview)
