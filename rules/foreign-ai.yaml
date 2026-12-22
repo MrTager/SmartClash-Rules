@@ -241,6 +241,8 @@ payload:
   - 'api.exa.ai'
   # Exa hosted MCP server (https://exa.ai/mcp)
   - 'mcp.exa.ai'
+  # Brave Search Answers and LLM Context (https://api-dashboard.search.brave.com/documentation/services/answers)
+  - 'api.search.brave.com'
   # Firecrawl hosted search and MCP (https://docs.firecrawl.dev/features/search ; https://docs.firecrawl.dev/quickstarts/antigravity)
   - 'api.firecrawl.dev'
   - 'mcp.firecrawl.dev'
