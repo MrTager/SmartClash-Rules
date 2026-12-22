@@ -1058,6 +1058,10 @@ payload:
   # Hume official developer API documentation and company website: https://dev.hume.ai/audio-decisions/docs/overview
   - 'dev.hume.ai'
   - 'www.hume.ai'
+  # Hume API official operational status and cloud console hosts: https://status.hume.ai/
+  - 'status.hume.ai'
+  - 'cloud.hume.ai'
+  - 'hume.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
   # Murf AI developer and content studio portal: https://murf.ai/
