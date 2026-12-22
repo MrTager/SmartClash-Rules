@@ -973,6 +973,9 @@ payload:
   - 'api.vapi.ai'
   # Vapi EU-region voice API (https://docs.vapi.ai/security-and-privacy/eu-region)
   - 'api.eu.vapi.ai'
+  # Vapi US and EU voice-agent dashboards (https://docs.vapi.ai/security-and-privacy/eu-region)
+  - 'dashboard.vapi.ai'
+  - 'dashboard.eu.vapi.ai'
 
   # Ultravox voice API (https://docs.ultravox.ai/api-reference/calls/calls-post)
   - 'api.ultravox.ai'
