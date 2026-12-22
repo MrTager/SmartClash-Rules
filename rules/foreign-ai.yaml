@@ -419,10 +419,27 @@ payload:
   # Claid image editing API (https://docs.claid.ai/image-editing-api/api-reference)
   - 'api.claid.ai'
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
-  - 'api.synthesia.io'
+  - '+.api.synthesia.io'
   - 'developers.synthesia.io'
   # Synthesia developer guides and API setup: https://docs.synthesia.io/docs/developers
   - 'docs.synthesia.io'
+  # Synthesia first-party hosts from official corporate network guidance
+  - 'app.synthesia.io'
+  - 'login.synthesia.io'
+  - 'cdn.synthesia.io'
+  - 'share.synthesia.io'
+  - 'learn.synthesia.io'
+  - 'help.synthesia.io'
+  - 'image.synthesia.io'
+  - 'security.synthesia.io'
+  - '+.prd.synthesia.io'
+  - '+.segment.synthesia.io'
+  - '+.synthesia-embeds.io'
+  - 'synthesia-ttv-data.s3-eu-west-1.amazonaws.com'
+  - 'synthesia-ttv-data.s3.amazonaws.com'
+  - 'synthesia-prd-file-storage.s3.amazonaws.com'
+  - 'synthesia-knowledge-prd.s3.amazonaws.com'
+  - '69jr5v75rc.execute-api.eu-west-1.amazonaws.com'
   # Colossyan video generation API (https://docs.colossyan.com/getting-started/quickstart)
   - 'app.colossyan.com'
   # Elai video rendering API (https://elai.readme.io/reference/render-video)
