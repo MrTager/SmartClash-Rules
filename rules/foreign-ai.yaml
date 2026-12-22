@@ -1149,4 +1149,6 @@ payload:
   # Hedra official company and operational status: https://www.hedra.com/company and https://status.hedra.com/
   - 'hedra.com'
   - 'status.hedra.com'
+  # Hedra hosted MCP endpoint: https://www.hedra.com/mcp
+  - 'mcp.hedra.com'
 
