@@ -458,6 +458,8 @@ payload:
   - 'lp-assets.colossyan.com'
   # Elai video rendering API (https://elai.readme.io/reference/render-video)
   - 'apis.elai.io'
+  # Elai official developer documentation: https://elai.readme.io/reference/getting-started-with-your-api
+  - 'elai.readme.io'
   # Klap short-form video editing API (https://docs.klap.app/)
   - 'api.klap.app'
   # Submagic video editing API (https://www.submagic.co/api)
