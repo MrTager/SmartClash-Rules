@@ -401,6 +401,8 @@ payload:
   # Photoroom AI guides and help center: https://help.photoroom.com/en/articles/9626719-what-is-photoroom
   - 'www.photoroom.com'
   - 'help.photoroom.com'
+  # Photoroom API documentation: https://docs.photoroom.com/getting-started
+  - 'docs.photoroom.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
