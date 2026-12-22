@@ -450,6 +450,12 @@ payload:
   # Colossyan public site: https://www.colossyan.com/
   - 'colossyan.com'
   - 'www.colossyan.com'
+  # Colossyan official learning center links and first-party assets
+  - 'help.colossyan.com'
+  - 'colossyan.zendesk.com'
+  - 'colossyan.canny.io'
+  - 'status.colossyan.com'
+  - 'lp-assets.colossyan.com'
   # Elai video rendering API (https://elai.readme.io/reference/render-video)
   - 'apis.elai.io'
   # Klap short-form video editing API (https://docs.klap.app/)
