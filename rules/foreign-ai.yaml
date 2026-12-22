@@ -445,6 +445,8 @@ payload:
   - '69jr5v75rc.execute-api.eu-west-1.amazonaws.com'
   # Colossyan video generation API (https://docs.colossyan.com/getting-started/quickstart)
   - 'app.colossyan.com'
+  # Colossyan official API docs and MCP: https://docs.colossyan.com/getting-started/quickstart
+  - 'docs.colossyan.com'
   # Elai video rendering API (https://elai.readme.io/reference/render-video)
   - 'apis.elai.io'
   # Klap short-form video editing API (https://docs.klap.app/)
