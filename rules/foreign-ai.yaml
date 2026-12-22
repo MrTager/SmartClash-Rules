@@ -917,6 +917,8 @@ payload:
   - 'mcp.assemblyai.com'
   # Gladia transcription (https://docs.gladia.io/chapters/pre-recorded-stt/quickstart)
   - 'api.gladia.io'
+  # Gladia first-party webhook console: https://docs.gladia.io/chapters/pre-recorded-stt/quickstart
+  - 'app.gladia.io'
   # Gladia EU transcription (https://eu.docs.gladia.io/api-reference/v2/pre-recorded/create/)
   - 'eu.api.gladia.io'
   # Gladia EU1 regional API (https://eu1.docs.gladia.io/introduction/regions/)
@@ -1028,6 +1030,8 @@ payload:
   - 'api.cloud.hume.ai'
   # Murf speech synthesis API (https://murf.ai/api/docs/text-to-speech/synthesize)
   - 'api.murf.ai'
+  # Murf AI developer and content studio portal: https://murf.ai/
+  - 'murf.ai'
   # Murf public-plan streaming WebSockets (https://murf.ai/api/docs/text-to-speech/web-sockets)
   - 'global.api.murf.ai'
   - 'us-east.api.murf.ai'
