@@ -1028,6 +1028,8 @@ payload:
   - 'api.cartesia.ai'
   # Cartesia developer playground and API-key management: https://docs.cartesia.ai/api-reference/usage/balance
   - 'play.cartesia.ai'
+  # Cartesia official developer API reference: https://docs.cartesia.ai/api-reference/usage/balance
+  - 'docs.cartesia.ai'
   # Typecast managed speech synthesis (https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech)
   - 'api.typecast.ai'
   # Typecast first-party API console and developer docs (https://typecast.ai/docs/integrations/zapier)
