@@ -1146,4 +1146,7 @@ payload:
   - 'platform.hume.ai'
   # Hedra developer platform and model API docs: https://www.hedra.com/docs/pages/developer/v3/quickstart
   - 'www.hedra.com'
+  # Hedra official company and operational status: https://www.hedra.com/company and https://status.hedra.com/
+  - 'hedra.com'
+  - 'status.hedra.com'
 
