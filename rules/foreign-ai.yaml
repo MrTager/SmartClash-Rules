@@ -319,6 +319,8 @@ payload:
   # Runware inference REST and WebSocket (https://runware.ai/docs/models-api/authentication)
   - 'api.runware.ai'
   - 'ws-api.runware.ai'
+  # Runware hosted generated image URLs (same official API documentation)
+  - 'im.runware.ai'
   # Meshy 3D generation API (https://docs.meshy.ai/en/api/v2/image-to-3d)
   - 'api.meshy.ai'
   # Sync Labs video generation API (https://sync.so/docs/api-reference/api/generate-api/create)
