@@ -994,8 +994,12 @@ payload:
   - 'coda.api.rime.ai'
   - 'stt.api.rime.ai'
   - 'app.rime.ai'
+  # Rime Prism real-time voice agent: https://docs.rime.ai/docs/prism/review-replies
+  - 'prism.api.rime.ai'
   # Cartesia speech synthesis API (https://www.cartesia.ai/learn/text-to-speech-for-apps)
   - 'api.cartesia.ai'
+  # Cartesia developer playground and API-key management: https://docs.cartesia.ai/api-reference/usage/balance
+  - 'play.cartesia.ai'
   # Typecast managed speech synthesis (https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech)
   - 'api.typecast.ai'
   # WellSaid managed speech synthesis (https://docs.wellsaidlabs.com/reference/getting-started-with-your-api)
