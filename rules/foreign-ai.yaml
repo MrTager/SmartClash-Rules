@@ -421,6 +421,8 @@ payload:
   # Synthesia video APIs (https://docs.synthesia.io/docs/developers)
   - 'api.synthesia.io'
   - 'developers.synthesia.io'
+  # Synthesia developer guides and API setup: https://docs.synthesia.io/docs/developers
+  - 'docs.synthesia.io'
   # Colossyan video generation API (https://docs.colossyan.com/getting-started/quickstart)
   - 'app.colossyan.com'
   # Elai video rendering API (https://elai.readme.io/reference/render-video)
