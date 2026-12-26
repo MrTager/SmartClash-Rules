@@ -657,6 +657,9 @@ payload:
   - 'mcp.leonardo.ai'
   # Krea generation API (https://www.krea.ai/app/api/quickstart)
   - 'api.krea.ai'
+  # Krea official web workspace and root redirect (https://krea.ai/)
+  - 'krea.ai'
+  - 'www.krea.ai'
   # PixVerse international video generation API (https://docs.platform.pixverse.ai/start-here-2394989m0)
   - 'app-api.pixverse.ai'
   # HeyGen avatar and inference API (https://developers.heygen.com/docs/create-avatar)
