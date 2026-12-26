@@ -1387,6 +1387,14 @@ payload:
   - 'api-us.meetgeek.ai'
   - 'docs.meetgeek.ai'
   - 'support.meetgeek.ai'
+  # Krisp: https://meeting-api-docs.krisp.ai/docs/getting-started
+  - 'krisp.ai'
+  - 'app.krisp.ai'
+  - 'meeting-api.krisp.ai'
+  - 'meeting-api-docs.krisp.ai'
+  - 'help.krisp.ai'
+  - 'mcp.krisp.ai'
+  - 'whatsnew.krisp.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
