@@ -1401,6 +1401,14 @@ payload:
   - 'app.supernormal.com'
   - 'api.supernormal.com'
   - 'help.supernormal.com'
+  # Sembly AI: https://help.sembly.ai/en/articles/139-configure-sembly-mcp-server
+  - 'sembly.ai'
+  - 'www.sembly.ai'
+  - 'webapp.sembly.ai'
+  - 'webapp-eu.sembly.ai'
+  - 'mcp.sembly.ai'
+  - 'mcp-eu.sembly.ai'
+  - 'help.sembly.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
