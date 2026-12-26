@@ -709,6 +709,18 @@ payload:
   - 'www.distillersr.com'
   - 'v2dis-prod.evidencepartners.com'
   - 'learn.distillersr.com'
+  # Harvey legal AI (US/EU/AU app and APIs): https://developers.harvey.ai/api-reference/authentication and https://help.harvey.ai/articles/user-login-guide
+  - 'harvey.ai'
+  - 'www.harvey.ai'
+  - 'app.harvey.ai'
+  - 'eu.app.harvey.ai'
+  - 'au.app.harvey.ai'
+  - 'api.harvey.ai'
+  - 'eu.api.harvey.ai'
+  - 'au.api.harvey.ai'
+  - 'developers.harvey.ai'
+  - 'help.harvey.ai'
+  - 'eu.help.harvey.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
