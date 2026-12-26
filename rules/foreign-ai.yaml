@@ -1307,4 +1307,13 @@ payload:
   - 'www.soundraw.io'
   - 'cdn.soundraw.io'
   - 'discover.soundraw.io'
+  # Mubert official web, API and hosted MCP: https://mubert.com/ and https://mubert.com/api/docs
+  - 'mubert.com'
+  - 'www.mubert.com'
+  - 'music-api.mubert.com'
+  - 'mcp.mubert.com'
+  # Beatoven official web and developer access: https://www.beatoven.ai/api
+  - 'beatoven.ai'
+  - 'www.beatoven.ai'
+  - 'sync.beatoven.ai'
 
