@@ -843,6 +843,11 @@ payload:
   - 'api.docjuris.com'
   - 'support.docjuris.com'
   - 'horizon.docjuris.ai'
+  # Hebbia Matrix / Max official sign-in and resources: https://www.hebbia.com/ ; https://trust.hebbia.ai/
+  - 'www.hebbia.com'
+  - 'search.hebbia.ai'
+  - 'forum.hebbia.com'
+  - 'trust.hebbia.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
