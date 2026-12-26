@@ -1478,6 +1478,9 @@ payload:
   - 'mcp.airtable.com'
   - 'api.airtable.com'
   - 'support.airtable.com'
+  # Fibery AI official MCP and connectors: https://community.fibery.io/t/november-19-2026-tons-of-mcp-improvements-some-whiteboard-improvements-open-fibery-links-in-the-desktop-app/11667
+  - 'mcp.fibery.io'
+  - 'mcp-connectors.fibery.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
