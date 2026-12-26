@@ -1246,6 +1246,13 @@ payload:
   - 'library.powtoon.co'
   - 'apps.powtoon.co'
   - 'powtoon-prod-static.s3.amazonaws.com'
+  # Rask AI localization website, app, API/MCP, developer docs and support: https://docs.api.rask.ai/v3/introduction and https://www.rask.ai/
+  - 'rask.ai'
+  - 'www.rask.ai'
+  - 'app.rask.ai'
+  - 'api.rask.ai'
+  - 'docs.api.rask.ai'
+  - 'help.rask.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
