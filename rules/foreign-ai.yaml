@@ -1342,6 +1342,13 @@ payload:
   - 'mcp.otter.ai'
   - 'help.otter.ai'
   - 'status.otter.ai'
+  # tl;dv official meeting app, production API, MCP, docs, help and first-party assets: https://doc.tldv.io/index.html and https://tldv.io/
+  - 'tldv.io'
+  - 'pasta.tldv.io'
+  - 'doc.tldv.io'
+  - 'support.tldv.io'
+  - 'mcp.tldv.io'
+  - 'assets.tldv.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
