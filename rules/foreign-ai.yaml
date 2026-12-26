@@ -1285,6 +1285,13 @@ payload:
   - 'api.opus.pro'
   - 'mcp.opus.pro'
   - 'public.cdn.opus.pro'
+  # Captions/Mirage official app, API, developer portal and help: https://mirage.app/ and https://captions.ai/help/api-reference/webhooks
+  - 'captions.ai'
+  - 'www.captions.ai'
+  - 'api.captions.ai'
+  - 'mirage.app'
+  - 'platform.mirage.app'
+  - 'help.mirage.app'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
