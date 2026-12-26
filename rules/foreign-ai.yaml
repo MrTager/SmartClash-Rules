@@ -1204,6 +1204,12 @@ payload:
   - 'accounts.animaker.com'
   - 'static.animaker.com'
   - 'support.animaker.com'
+  # Steve AI official web/editor and first-party Animaker media delivery: https://www.steve.ai/ and https://web.steve.ai/script-to-video
+  - 'steve.ai'
+  - 'www.steve.ai'
+  - 'web.steve.ai'
+  - 'app.steve.ai'
+  - 'delivery.animaker.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
