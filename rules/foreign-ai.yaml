@@ -1624,6 +1624,10 @@ payload:
   - 'flowiseai.com'
   - 'docs.flowiseai.com'
   - 'cloud.flowiseai.com'
+  # Arcade MCP engine and gateway assistant: https://docs.arcade.dev/en/references/api ; https://docs.arcade.dev/en/operate/governance/mcp-gateways/create-via-ai
+  - 'docs.arcade.dev'
+  - 'api.arcade.dev'
+  - 'ctl.arcade.dev'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
