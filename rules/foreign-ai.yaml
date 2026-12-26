@@ -1481,6 +1481,10 @@ payload:
   # Fibery AI official MCP and connectors: https://community.fibery.io/t/november-19-2026-tons-of-mcp-improvements-some-whiteboard-improvements-open-fibery-links-in-the-desktop-app/11667
   - 'mcp.fibery.io'
   - 'mcp-connectors.fibery.io'
+  # Superhuman Docs (Coda) current and legacy MCP/API: https://help.coda.io/hc/en-us/articles/40685056076685-What-s-changing-Grammarly-becomes-Superhuman
+  - 'docs.superhuman.com'
+  - 'coda.io'
+  - 'help.coda.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
