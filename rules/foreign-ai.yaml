@@ -1504,6 +1504,11 @@ payload:
   - 'mcp.miro.com'
   - 'developers.miro.com'
   - 'help.miro.com'
+  # Figma hosted MCP (commercial and government): https://help.figma.com/hc/en-us/articles/39888612464151-Claude-and-Figma-Set-up-the-MCP-server
+  - 'mcp.figma.com'
+  - 'developers.figma.com'
+  - 'help.figma.com'
+  - 'mcp.figma-gov.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
