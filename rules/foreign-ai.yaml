@@ -1545,6 +1545,17 @@ payload:
   - 'eu2.make.com'
   - 'us1.make.com'
   - 'us2.make.com'
+  # Workato MCP outside CN: https://docs.workato.com/en/mcp/developer-api-mcp ; https://docs.workato.com/en/mcp/mcp-local-servers
+  - 'mcp.workato.com'
+  - 'app.workato.com'
+  - 'app.eu.workato.com'
+  - 'app.jp.workato.com'
+  - 'app.sg.workato.com'
+  - 'app.au.workato.com'
+  - 'app.il.workato.com'
+  - 'app.kr.workato.com'
+  - 'app.uk.workato.com'
+  - 'docs.workato.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
