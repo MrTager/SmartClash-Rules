@@ -1214,6 +1214,15 @@ payload:
   - 'www.vmaker.com'
   - 'app.vmaker.com'
   - 'support.vmaker.com'
+  # Simplified AI creative workspace, Studio, API/docs, help and first-party assets: https://simplified.com/ai-studio and https://docs.simplified.com/api-reference/platform/ai-generation/generate-video
+  - 'simplified.com'
+  - 'www.simplified.com'
+  - 'app.simplified.com'
+  - 'studio.simplified.com'
+  - 'docs.simplified.com'
+  - 'api.simplified.com'
+  - 'help.simplified.com'
+  - 'lp-assets.simplified.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
