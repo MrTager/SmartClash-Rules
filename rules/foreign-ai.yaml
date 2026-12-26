@@ -857,6 +857,14 @@ payload:
   - 'identity.filevine.com'
   - 'identity.filevine.ca'
   - 'support.filevine.com'
+  # Definely legal AI regional MCP and support: https://help.definely.com/en/articles/634922-connecting-definely-to-claude
+  - 'definely.com'
+  - 'www.definely.com'
+  - 'mcp.us.definely.com'
+  - 'help.definely.com'
+  - 'support.definely.com'
+  - 'trust.definely.com'
+  - 'status.definely.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
