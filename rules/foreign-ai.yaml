@@ -941,6 +941,15 @@ payload:
   - 'playbooks.ada.cx'
   - 'status.ada.support'
   - 'messaging-assets.ada.support'
+  # Aisera official AI service after Automation Anywhere acquisition: https://www.automationanywhere.com/solutions/aisera
+  - 'aisera.com'
+  - 'www.aisera.com'
+  - 'docs.aisera.com'
+  - 'status.aisera.com'
+  - 'support.aisera.com'
+  - 'trust.aisera.com'
+  - 'www.automationanywhere.com'
+  - 'docs.automationanywhere.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
