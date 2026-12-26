@@ -1669,6 +1669,11 @@ payload:
   - 'console.e2b.dev'
   - 'api.e2b.app'
   - 'sandbox.e2b.app'
+  # Browserbase AI browser docs, dashboard, API and hosted MCP: https://docs.browserbase.com/reference/api/list-sessions ; https://docs.browserbase.com/integrations/mcp/setup ; https://docs.browserbase.com/platform/browser/observability/observability
+  - 'browserbase.com'
+  - 'docs.browserbase.com'
+  - 'api.browserbase.com'
+  - 'mcp.browserbase.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
