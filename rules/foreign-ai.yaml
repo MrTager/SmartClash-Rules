@@ -704,6 +704,15 @@ payload:
   - 'api-va1.thehive.ai'
   # Lightricks LTX API (https://github.com/Lightricks/LTX-Desktop/blob/main/backend/ltx2_server.py)
   - 'api.ltx.video'
+  # LTX official studio and developer portals: https://ltx.io/studio and https://help.ltx.io/hc/en-us/
+  - 'ltx.io'
+  - 'www.ltx.io'
+  - 'ltx.studio'
+  - 'www.ltx.studio'
+  - 'app.ltx.studio'
+  - 'docs.ltx.io'
+  - 'help.ltx.io'
+  - 'console.ltx.io'
   # Black Forest Labs FLUX API (https://docs.us.bfl.ai/api_integration/integration_guidelines)
   - '+.bfl.ai'
   # Recraft web and image generation API (https://www.recraft.ai/docs)
