@@ -691,6 +691,11 @@ payload:
   - 'api.semanticscholar.org'
   - 'openreader.semanticscholar.org'
   - 'pdfs.semanticscholar.org'
+  # Rayyan systematic-review AI web app: https://help.rayyan.ai/hc/en-us/articles/22697630697617-Getting-Started-with-Rayyan
+  - 'rayyan.ai'
+  - 'www.rayyan.ai'
+  - 'new.rayyan.ai'
+  - 'help.rayyan.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
