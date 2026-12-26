@@ -1139,6 +1139,11 @@ payload:
   - 'docs.akool.com'
   - 'openapi.akool.com'
   - 'maas.akool.com'
+  # Kaiber official creative workspace, help and feedback: https://helpcenter.kaiber.ai/help/articles/4547036-kaiber-on-mobile-vs-desktop and https://feedback.kaiber.ai/help/articles/0784317-welcome-to-kaiber
+  - 'kaiber.ai'
+  - 'www.kaiber.ai'
+  - 'helpcenter.kaiber.ai'
+  - 'feedback.kaiber.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
