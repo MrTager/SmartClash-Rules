@@ -1712,6 +1712,11 @@ payload:
   # CopilotKit hosted Intelligence and docs: https://docs.copilotkit.ai/openai-agents-python/intelligence/managed-intelligence-platform
   - 'docs.copilotkit.ai'
   - 'intelligence.copilotkit.ai'
+  # Fin AI Agent and Operator MCP: https://fin.ai/learn/connect-intercom-to-claude-chatgpt-cursor; https://developers.intercom.com/mcp
+  - 'fin.ai'
+  - 'mcp.intercom.com'
+  - 'mcp.eu.intercom.com'
+  - 'developers.intercom.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
