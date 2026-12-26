@@ -1682,6 +1682,10 @@ payload:
   - 'cloud.eu.browser-use.com'
   - 'auth.browser-use.com'
   - 'auth.eu.browser-use.com'
+  # CrewAI AMP fixed console/API, docs and OAuth login: https://docs.crewai.com/v1.15.53/en/concepts/cli ; https://docs.crewai.com/v1.14.6/en/guides/coding-tools/build-with-ai
+  - 'docs.crewai.com'
+  - 'app.crewai.com'
+  - 'login.crewai.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
