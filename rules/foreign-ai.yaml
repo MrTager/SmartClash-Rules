@@ -666,6 +666,9 @@ payload:
   - 'api.scholarai.io'
   # SciSummary primary production AI/API host: https://scisummary.com/spec/SciSummary.json
   - 'scisummary.com'
+  # Explainpaper AI research reader: https://www.explainpaper.com/
+  - 'explainpaper.com'
+  - 'www.explainpaper.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
