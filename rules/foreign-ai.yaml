@@ -1571,6 +1571,12 @@ payload:
   - 'dust.tt'
   - 'eu.dust.tt'
   - 'docs.dust.tt'
+  # Glean AI app and public Docs MCP: https://docs.glean.com/docs-mcp ; https://www.glean.com/ ; https://docs.glean.com/administration/platform/mcp/host-guides/chatgpt
+  - 'www.glean.com'
+  - 'app.glean.com'
+  - 'docs.glean.com'
+  - 'developers.glean.com'
+  - 'help.glean.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
