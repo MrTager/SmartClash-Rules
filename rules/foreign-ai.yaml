@@ -1530,6 +1530,11 @@ payload:
   - 'auth.atlassian.com'
   - 'developer.atlassian.com'
   - 'support.atlassian.com'
+  # Zapier AI automation and hosted MCP: https://docs.zapier.com/mcp/home
+  - 'zapier.com'
+  - 'mcp.zapier.com'
+  - 'docs.zapier.com'
+  - 'help.zapier.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
