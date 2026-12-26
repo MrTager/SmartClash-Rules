@@ -1648,6 +1648,9 @@ payload:
   - 'api-app-us.cognigy.ai'
   - 'app-uk.cognigy.ai'
   - 'status.cognigy.ai'
+  # FastMCP documentation MCP and managed Gateway console: https://gofastmcp.com/docs/getting-started/welcome ; https://gofastmcp.com/docs/deployment/fastmcp-gateway
+  - 'gofastmcp.com'
+  - 'horizon.prefect.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
