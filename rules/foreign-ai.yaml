@@ -979,6 +979,13 @@ payload:
   - 'api.us-1.platform.polyai.app'
   - 'api.uk-1.platform.polyai.app'
   - 'api.euw-1.platform.polyai.app'
+  # Parloa Agent Management Platform and official documentation (https://docs.parloa.com/)
+  - 'www.parloa.com'
+  - 'app.parloa.com'
+  - 'docs.parloa.com'
+  - 'docs.amp.parloa.com'
+  - 'docs.rba.parloa.com'
+  - 'trust.parloa.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
