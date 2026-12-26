@@ -1236,6 +1236,16 @@ payload:
   - 'preview.vyond.com'
   - 'product.vyond.com'
   - 'payment.vyond.com'
+  # Powtoon AI video web/MCP and documented dedicated asset endpoints: https://www.powtoon.com/connections-test/ and https://support.powtoon.com/powtoon-mcp-create-powtoon-videos-from-your-ai-assistantwhat-question-is-your-article-answering
+  - 'powtoon.com'
+  - 'www.powtoon.com'
+  - 'support.powtoon.com'
+  - 'mcp.powtoon.com'
+  - 'static.powtoon.co'
+  - 'usermedia.powtoon.co'
+  - 'library.powtoon.co'
+  - 'apps.powtoon.co'
+  - 'powtoon-prod-static.s3.amazonaws.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
