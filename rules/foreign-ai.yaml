@@ -753,6 +753,13 @@ payload:
   - 'knowledge.vlex.com'
   - 'developer.vlex.com'
   - 'us.vlex.com'
+  # LegalOn contract AI website, app and developer portal: https://www.legalontech.com/integrations and https://us-direct.legalontech.com/integrations
+  - 'legalontech.com'
+  - 'www.legalontech.com'
+  - 'app.legalontech.com'
+  - 'developers.legalontech.com'
+  - 'trust.legalontech.com'
+  - 'us-direct.legalontech.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
