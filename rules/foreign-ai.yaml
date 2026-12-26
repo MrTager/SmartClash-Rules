@@ -564,6 +564,10 @@ payload:
   - 'auth.vectara.com'
   - 'console.vectara.com'
   - 'docs.vectara.com'
+  # Weaviate Cloud Query Agent MCP and console: https://docs.weaviate.io/query-agent/clients/mcp; https://docs.weaviate.io/cloud/manage-clusters/default-settings
+  - 'api.agents.weaviate.io'
+  - 'console.weaviate.cloud'
+  - 'docs.weaviate.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
