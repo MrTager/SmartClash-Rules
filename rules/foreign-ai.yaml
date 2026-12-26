@@ -986,6 +986,14 @@ payload:
   - 'docs.amp.parloa.com'
   - 'docs.rba.parloa.com'
   - 'trust.parloa.com'
+  # Observe.AI CX platform, application, support and status (https://www.observe.ai/)
+  - 'observe.ai'
+  - 'www.observe.ai'
+  - 'app.observe.ai'
+  - 'help.observe.ai'
+  - 'trust.observe.ai'
+  - 'status.observe.ai'
+  - 'cdn.observe.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
