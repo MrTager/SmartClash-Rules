@@ -1292,6 +1292,11 @@ payload:
   - 'mirage.app'
   - 'platform.mirage.app'
   - 'help.mirage.app'
+  # Lingo.dev official localization app, API, MCP and status: https://lingo.dev/en/docs/devtools/api and https://lingo.dev/en/guides/mcp-engine-setup
+  - 'lingo.dev'
+  - 'api.lingo.dev'
+  - 'mcp.lingo.dev'
+  - 'status.lingo.dev'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
