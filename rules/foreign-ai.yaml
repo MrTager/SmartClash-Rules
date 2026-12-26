@@ -1022,6 +1022,16 @@ payload:
   - 'status.gorgias.com'
   - 'academy.gorgias.com'
   - 'community.gorgias.com'
+  # Gladly AI and documented regional MCP (https://help.gladly.com/docs/set-up-the-gladly-mcp-for-claude)
+  - 'gladly.ai'
+  - 'www.gladly.ai'
+  - 'gladly.com'
+  - 'www.gladly.com'
+  - 'developer.gladly.com'
+  - 'help.gladly.com'
+  - 'trust.gladly.com'
+  - 'gladly.statuspage.io'
+  - 'mcp.us-1.gladly.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
