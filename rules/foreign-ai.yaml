@@ -836,6 +836,13 @@ payload:
   - 'app.briefcatch.com'
   - 'support.briefcatch.com'
   - 'standalone.briefcatch.com'
+  # DocJuris legal AI / API and Horizon: https://support.docjuris.com/hc/en-us/articles/4410284847245-API-Guide ; https://www.docjuris.com/
+  - 'docjuris.com'
+  - 'www.docjuris.com'
+  - 'app.docjuris.com'
+  - 'api.docjuris.com'
+  - 'support.docjuris.com'
+  - 'horizon.docjuris.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
