@@ -1459,6 +1459,13 @@ payload:
   - 'linear.app'
   - 'api.linear.app'
   - 'mcp.linear.app'
+  # Asana AI: https://developers.asana.com/docs/integrating-with-asanas-mcp-server
+  - 'asana.com'
+  - 'app.asana.com'
+  - 'mcp.asana.com'
+  - 'developers.asana.com'
+  - 'help.asana.com'
+  - 'status.asana.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
