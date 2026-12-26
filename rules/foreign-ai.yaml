@@ -1422,6 +1422,15 @@ payload:
   - 'api.usemotion.com'
   - 'docs.usemotion.com'
   - 'api-docs.usemotion.com'
+  # Recall AI: https://docs.recall.ai/docs/regions
+  - 'recall.ai'
+  - 'www.recall.ai'
+  - 'docs.recall.ai'
+  - 'api.recall.ai'
+  - 'us-west-2.recall.ai'
+  - 'us-east-1.recall.ai'
+  - 'eu-central-1.recall.ai'
+  - 'ap-northeast-1.recall.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
