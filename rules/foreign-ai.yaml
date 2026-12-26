@@ -962,6 +962,23 @@ payload:
   - 'forethought.ai'
   - 'www.forethought.ai'
   - 'support.forethought.ai'
+  # PolyAI Dialog Studio, ADK and regional API/MCP (https://docs.poly.ai/api-reference/quickstart)
+  - 'poly.ai'
+  - 'www.poly.ai'
+  - 'poly-ai.com'
+  - 'docs.poly.ai'
+  - 'polyai.github.io'
+  - 'studio.poly.ai'
+  - 'studio.us.poly.ai'
+  - 'studio.uk.poly.ai'
+  - 'studio.eu.poly.ai'
+  - 'api.studio.poly.ai'
+  - 'api.us.poly.ai'
+  - 'api.uk.poly.ai'
+  - 'api.eu.poly.ai'
+  - 'api.us-1.platform.polyai.app'
+  - 'api.uk-1.platform.polyai.app'
+  - 'api.euw-1.platform.polyai.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
