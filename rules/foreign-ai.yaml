@@ -1499,6 +1499,11 @@ payload:
   - 'mcp.wrike.com'
   - 'developers.wrike.com'
   - 'help.wrike.com'
+  # Miro AI boards and MCP: https://developers.miro.com/docs/miro-mcp
+  - 'miro.com'
+  - 'mcp.miro.com'
+  - 'developers.miro.com'
+  - 'help.miro.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
