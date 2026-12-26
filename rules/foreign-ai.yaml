@@ -1620,6 +1620,10 @@ payload:
   - 'general-runtime.voiceflow.com'
   - 'runtime-api.voiceflow.com'
   - 'realtime-api.voiceflow.com'
+  # Flowise public site, docs and Cloud V2 APIs: https://docs.flowiseai.com/migration-guide/cloud-migration
+  - 'flowiseai.com'
+  - 'docs.flowiseai.com'
+  - 'cloud.flowiseai.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
