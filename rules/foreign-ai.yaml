@@ -821,6 +821,10 @@ payload:
   - 'app.eve.legal'
   - 'knowledge.eve.legal'
   - 'portal.eve.legal'
+  # EvenUp Companion legal AI / official sign-in and trust: https://www.evenuplaw.com/contact/
+  - 'www.evenuplaw.com'
+  - 'evenup.law'
+  - 'trust.evenuplaw.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
