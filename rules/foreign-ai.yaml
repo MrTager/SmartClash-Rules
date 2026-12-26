@@ -1491,6 +1491,9 @@ payload:
   # Tasklet AI agents and hosted MCP: https://tasklet.ai/learn/mcp
   - 'tasklet.ai'
   - 'api.tasklet.ai'
+  # Slite AI knowledge and hosted MCP: https://slite.com/mcp
+  - 'slite.com'
+  - 'api.slite.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
