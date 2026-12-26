@@ -638,6 +638,16 @@ payload:
   - 'jenni.ai'
   - 'app.jenni.ai'
   - 'docs.jenni.ai'
+  # Anara research AI, API and MCP (Unriddle redirects): https://docs.anara.com/guides/mcp
+  - 'anara.com'
+  - 'docs.anara.com'
+  - 'support.anara.com'
+  - 'api.anara.com'
+  - 'mcp.anara.com'
+  - 'platform.anara.com'
+  - 'download.anara.com'
+  - 'static.anara.com'
+  - 'unriddle.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
