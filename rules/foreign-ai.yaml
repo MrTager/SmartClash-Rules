@@ -1371,6 +1371,14 @@ payload:
   - 'api.grain.com'
   - 'developers.grain.com'
   - 'support.grain.com'
+  # Avoma official AI meeting app, API/MCP and help: https://dev.avoma.com/ and https://www.avoma.com/agentic-platform/mcp
+  - 'avoma.com'
+  - 'www.avoma.com'
+  - 'app.avoma.com'
+  - 'api.avoma.com'
+  - 'mcp.avoma.com'
+  - 'dev.avoma.com'
+  - 'help.avoma.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
