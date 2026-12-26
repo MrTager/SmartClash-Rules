@@ -678,6 +678,12 @@ payload:
   - 'www.readcube.com'
   - 'about.readcube.com'
   - 'app.readcube.com'
+  # Litmaps literature AI and MCP: https://docs.litmaps.com/en/articles/17508256-use-litmaps-with-your-ai-assistant-mcp
+  - 'litmaps.com'
+  - 'www.litmaps.com'
+  - 'app.litmaps.com'
+  - 'docs.litmaps.com'
+  - 'mcp.litmaps.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
