@@ -1271,6 +1271,12 @@ payload:
   - 'wsgw.eu.deepdub.ai'
   - 'wss.deepdub.ai'
   - 'wss.eu.deepdub.ai'
+  # Maestra official Studio, Live, help and API: https://maestra.ai/about and https://maestra.ai/docs
+  - 'maestra.ai'
+  - 'app.maestra.ai'
+  - 'live.maestra.ai'
+  - 'help.maestra.ai'
+  - 'companion.maestrasuite.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
