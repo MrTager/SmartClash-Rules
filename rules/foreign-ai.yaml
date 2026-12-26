@@ -558,6 +558,12 @@ payload:
   - 'api.trychroma.com'
   - 'europe-west1.gcp.trychroma.com'
   - 'docs.trychroma.com'
+  # Vectara retrieval/agent API and OAuth: https://docs.vectara.com/docs/rest-api/; https://docs.vectara.com/docs/security/authentication/oauth-2
+  - 'api.vectara.io'
+  - 'auth.vectara.io'
+  - 'auth.vectara.com'
+  - 'console.vectara.com'
+  - 'docs.vectara.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
