@@ -1494,6 +1494,11 @@ payload:
   # Slite AI knowledge and hosted MCP: https://slite.com/mcp
   - 'slite.com'
   - 'api.slite.com'
+  # Wrike AI and MCP v2: https://developers.wrike.com/docs/wrike-mcp-server-overview
+  - 'www.wrike.com'
+  - 'mcp.wrike.com'
+  - 'developers.wrike.com'
+  - 'help.wrike.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
