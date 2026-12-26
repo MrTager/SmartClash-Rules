@@ -865,6 +865,17 @@ payload:
   - 'support.definely.com'
   - 'trust.definely.com'
   - 'status.definely.com'
+  # Legora legal AI global and regional sign-in: https://support.legora.com/fr-CA/legora-academy
+  - 'legora.com'
+  - 'www.legora.com'
+  - 'app.legora.com'
+  - 'app.eu.legora.com'
+  - 'app.us.legora.com'
+  - 'app.ap.legora.com'
+  - 'app.au.legora.com'
+  - 'academy.legora.com'
+  - 'support.legora.com'
+  - 'security.legora.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
