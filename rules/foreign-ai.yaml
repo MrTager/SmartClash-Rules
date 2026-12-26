@@ -799,6 +799,13 @@ payload:
   - 'mcp.us.spotdraft.com'
   - 'mcp.eu.spotdraft.com'
   - 'mcp.me.spotdraft.com'
+  # LinkSquares LinkAI / Analyze API and Word add-in: https://help.linksquares.com/hc/en-us/articles/360048924074-System-Requirements
+  - 'linksquares.com'
+  - 'app.linksquares.com'
+  - 'api.linksquares.com'
+  - 'help.linksquares.com'
+  - 'release.linksquares.com'
+  - 'word-add-in.finalize.linksquares.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
