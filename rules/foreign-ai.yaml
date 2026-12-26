@@ -1317,6 +1317,14 @@ payload:
   - 'api.eu.trint.com'
   - 'upload-api.trint.com'
   - 'translation.api.trint.com'
+  # Fireflies official meeting app, GraphQL/MCP, docs, guide and status: https://fireflies.ai/api and https://docs.fireflies.ai/getting-started/mcp-configuration
+  - 'fireflies.ai'
+  - 'www.fireflies.ai'
+  - 'app.fireflies.ai'
+  - 'api.fireflies.ai'
+  - 'docs.fireflies.ai'
+  - 'guide.fireflies.ai'
+  - 'status.fireflies.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
