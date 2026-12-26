@@ -1614,6 +1614,12 @@ payload:
   - 'api.botpress.cloud'
   - 'chat.botpress.cloud'
   - 'api.desk.botpress.cloud'
+  # Voiceflow public docs, MCP and agent APIs: https://www.voiceflow.com/docs/mcp/setup ; https://www.voiceflow.com/docs/api-reference/agent-runtime/voice ; https://www.voiceflow.com/docs/cli/configuration
+  - 'www.voiceflow.com'
+  - 'mcp.voiceflow.com'
+  - 'general-runtime.voiceflow.com'
+  - 'runtime-api.voiceflow.com'
+  - 'realtime-api.voiceflow.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
