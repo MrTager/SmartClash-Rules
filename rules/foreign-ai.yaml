@@ -314,6 +314,12 @@ payload:
   - 'www.magnific.com'
   - 'docs.magnific.com'
   - 'api.freepik.com'
+  # Magnific root and official legacy web redirects, existing accounts: https://www.magnific.com/freepik and https://www.magnific.com/magnific-ai
+  - 'magnific.com'
+  - 'freepik.com'
+  - 'www.freepik.com'
+  - 'magnific.ai'
+  - 'www.magnific.ai'
   # NVIDIA hosted NIM (https://docs.api.nvidia.com/nim/reference/llm-apis)
   - 'integrate.api.nvidia.com'
   # NVIDIA Cloud Functions hosted model inference (https://docs.nvidia.com/noca/docs/docs/inference)
