@@ -739,6 +739,12 @@ payload:
   - 'frigade.spellbook.legal'
   - 'auth.spellbook.legal'
   - 'login.spellbook.legal'
+  # Paxton legal AI and hosted MCP: https://www.paxton.ai/post/paxton-mcp-server
+  - 'paxton.ai'
+  - 'www.paxton.ai'
+  - 'app.paxton.ai'
+  - 'help.paxton.ai'
+  - 'mcp.paxton.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
