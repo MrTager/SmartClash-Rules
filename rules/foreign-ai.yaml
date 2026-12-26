@@ -1635,6 +1635,9 @@ payload:
   - 'apac.smith.langchain.com'
   - 'aws.smith.langchain.com'
   - 'azure.smith.langchain.com'
+  # Glama hosted MCP and model gateway: https://glama.ai/mcp/hosting ; https://glama.ai/release-notes
+  - 'glama.ai'
+  - 'gateway.glama.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
