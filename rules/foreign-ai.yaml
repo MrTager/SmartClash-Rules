@@ -320,6 +320,14 @@ payload:
   - 'www.freepik.com'
   - 'magnific.ai'
   - 'www.magnific.ai'
+  # Higgsfield official web, API, MCP and status: https://higgsfield.ai/creator-hub/help-center/getting-started/official-higgsfield-platforms and https://docs.higgsfield.ai/docs/help/faq
+  - 'higgsfield.ai'
+  - 'open.higgsfield.ai'
+  - 'docs.higgsfield.ai'
+  - 'api.higgsfield.ai'
+  - 'mcp.higgsfield.ai'
+  - 'console.higgsfield.ai'
+  - 'status.higgsfield.ai'
   # NVIDIA hosted NIM (https://docs.api.nvidia.com/nim/reference/llm-apis)
   - 'integrate.api.nvidia.com'
   # NVIDIA Cloud Functions hosted model inference (https://docs.nvidia.com/noca/docs/docs/inference)
