@@ -1226,6 +1226,16 @@ payload:
   # Designs.ai official multimodal creative workspace and www redirect: https://designs.ai/en and https://designs.ai/en/about
   - 'designs.ai'
   - 'www.designs.ai'
+  # Vyond AI video web, app, API and documented first-party network endpoints: https://help.vyond.com/hc/en-us/articles/17221833143572-Do-I-need-to-whitelist-URLs-for-Vyond-if-I-m-a-network-administrator
+  - 'vyond.com'
+  - 'www.vyond.com'
+  - 'app.vyond.com'
+  - 'api.vyond.com'
+  - 'help.vyond.com'
+  - 'assets.vyond.com'
+  - 'preview.vyond.com'
+  - 'product.vyond.com'
+  - 'payment.vyond.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
