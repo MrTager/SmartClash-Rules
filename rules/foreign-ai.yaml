@@ -776,6 +776,15 @@ payload:
   - 'api.juro.com'
   - 'api-docs.juro.com'
   - 'status.juro.com'
+  # Ironclad AI / production EU and NA: https://developer.ironcladapp.com/reference/register-oauth-client
+  - 'ironcladapp.com'
+  - 'www.ironcladapp.com'
+  - 'eu1.ironcladapp.com'
+  - 'developer.ironcladapp.com'
+  - 'support.ironcladapp.com'
+  - 'status.ironcladapp.com'
+  - 'community.ironcladapp.com'
+  - 'academy.ironcladapp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
