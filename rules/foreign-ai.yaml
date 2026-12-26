@@ -1583,6 +1583,11 @@ payload:
   - 'docs.lindy.ai'
   # Stack Overflow for Agents MCP: https://agents.stackoverflow.com/
   - 'agents.stackoverflow.com'
+  # Gumloop AI agents, API and streaming: https://docs.gumloop.com/core-concepts/agents ; https://docs.gumloop.com/sdk/python
+  - 'www.gumloop.com'
+  - 'docs.gumloop.com'
+  - 'api.gumloop.com'
+  - 'ws.gumloop.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
