@@ -412,6 +412,15 @@ payload:
   - 'mcp.kittl.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
+  # Jasper first-party website, application, support and developer docs: https://www.jasper.ai/ and https://developers.jasper.ai/docs/getting-started-1
+  - 'jasper.ai'
+  - 'www.jasper.ai'
+  - 'app.jasper.ai'
+  - 'help.jasper.ai'
+  - 'developers.jasper.ai'
+  # Jasper API and remote MCP: https://developers.jasper.ai/docs/chatgpt-web
+  - 'api.jasper.ai'
+  - 'mcp.jasper.ai'
   # Clipdrop official web image tools and current API guide: https://clipdrop.co/ and https://clipdrop.co/apis
   - 'clipdrop.co'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
