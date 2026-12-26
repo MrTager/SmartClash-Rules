@@ -1395,6 +1395,12 @@ payload:
   - 'help.krisp.ai'
   - 'mcp.krisp.ai'
   - 'whatsnew.krisp.ai'
+  # Supernormal: https://help.supernormal.com/pt-BR/articles/14484919-supernormal-mcp
+  - 'supernormal.com'
+  - 'www.supernormal.com'
+  - 'app.supernormal.com'
+  - 'api.supernormal.com'
+  - 'help.supernormal.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
