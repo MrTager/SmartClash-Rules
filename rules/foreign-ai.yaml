@@ -1325,6 +1325,15 @@ payload:
   - 'docs.fireflies.ai'
   - 'guide.fireflies.ai'
   - 'status.fireflies.ai'
+  # Fathom official meeting app, API/MCP, developer docs, help and status: https://developers.fathom.ai/quickstart and https://www.fathom.ai/
+  - 'fathom.ai'
+  - 'www.fathom.ai'
+  - 'fathom.video'
+  - 'www.fathom.video'
+  - 'api.fathom.ai'
+  - 'developers.fathom.ai'
+  - 'help.fathom.video'
+  - 'status.fathom.video'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
