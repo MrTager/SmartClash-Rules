@@ -1509,6 +1509,11 @@ payload:
   - 'developers.figma.com'
   - 'help.figma.com'
   - 'mcp.figma-gov.com'
+  # Canva design MCP and required AI domain: https://www.canva.dev/docs/apps/mcp/troubleshooting/
+  - 'api.canva.com'
+  - 'www.canva.com'
+  - 'www.canva.dev'
+  - 'canva.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
