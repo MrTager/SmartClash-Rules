@@ -1188,6 +1188,9 @@ payload:
   - 'dev.runway.com'
   - 'api.dev.runwayml.com'
   - 'docs.dev.runwayml.com'
+  # Pika new creative platform and legacy create redirect: https://pika.art/ and https://create.pika.art/
+  - 'pika.art'
+  - 'create.pika.art'
   # Pika official API, reference upload and generated media (https://dev.pika.art/models/pika/pikaframes/image-to-video)
   - 'api.dev.pika.art'
   - 'upload.r2.pika.art'
