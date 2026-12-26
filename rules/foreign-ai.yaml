@@ -815,6 +815,12 @@ payload:
   - 'api.us.wordsmith.ai'
   - 'mcp.wordsmith.ai'
   - 'academy.wordsmith.ai'
+  # Eve legal AI official app and support: https://knowledge.eve.legal/articles/9883136795
+  - 'eve.legal'
+  - 'www.eve.legal'
+  - 'app.eve.legal'
+  - 'knowledge.eve.legal'
+  - 'portal.eve.legal'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
