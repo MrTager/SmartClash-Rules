@@ -624,6 +624,11 @@ payload:
   - 'www.scholarcy.com'
   - 'library.scholarcy.com'
   - 'help.scholarcy.com'
+  # SciSpace research app, REST platform and legacy root redirect: https://platform.scispace.com/integrations/codex; https://scispace.com/
+  - 'scispace.com'
+  - 'platform.scispace.com'
+  - 'api.scispace.com'
+  - 'typeset.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
