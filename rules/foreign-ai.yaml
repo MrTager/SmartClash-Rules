@@ -1455,6 +1455,10 @@ payload:
   - 'mcp.clickup.com'
   - 'developer.clickup.com'
   - 'help.clickup.com'
+  # Linear Agent: https://linear.app/docs/mcp
+  - 'linear.app'
+  - 'api.linear.app'
+  - 'mcp.linear.app'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
