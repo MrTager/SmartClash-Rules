@@ -1253,6 +1253,14 @@ payload:
   - 'api.rask.ai'
   - 'docs.api.rask.ai'
   - 'help.rask.ai'
+  # Dubverse AI dubbing and TTS web/app/docs/help, current and homepage-documented API hosts: https://docs.dubverse.ai/introduction and https://dubverse.ai/
+  - 'dubverse.ai'
+  - 'www.dubverse.ai'
+  - 'webapp.dubverse.ai'
+  - 'docs.dubverse.ai'
+  - 'help.dubverse.ai'
+  - 'audio.dubverse.ai'
+  - 'macaque.dubverse.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
