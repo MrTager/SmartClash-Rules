@@ -1172,6 +1172,12 @@ payload:
   - 'auth.pictory.ai'
   - 'kb.pictory.ai'
   - 'feedback.pictory.ai'
+  # Fliki official web, app, API documentation and first-party assets: https://fliki.ai/ and https://developer.fliki.ai/docs/api/generate/video
+  - 'fliki.ai'
+  - 'app.fliki.ai'
+  - 'developer.fliki.ai'
+  - 'api.fliki.ai'
+  - 'cdn.fliki.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
