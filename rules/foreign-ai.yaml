@@ -881,6 +881,12 @@ payload:
   - 'contractpodai.com'
   - 'www.contractpodai.com'
   - 'svc-prod.leahcopilot.com'
+  # Briefpoint AI discovery app, client bridge and trust: https://briefpoint.ai/
+  - 'briefpoint.ai'
+  - 'www.briefpoint.ai'
+  - 'app.briefpoint.ai'
+  - 'bridge.briefpoint.ai'
+  - 'trust.briefpoint.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
