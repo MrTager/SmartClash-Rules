@@ -1674,6 +1674,14 @@ payload:
   - 'docs.browserbase.com'
   - 'api.browserbase.com'
   - 'mcp.browserbase.com'
+  # Browser Use public docs and US/EU API, account consoles and OAuth: https://docs.browser-use.com/cloud/guides/oauth-setup ; https://docs.browser-use.com/open-source/mcp
+  - 'docs.browser-use.com'
+  - 'api.browser-use.com'
+  - 'api.eu.browser-use.com'
+  - 'cloud.browser-use.com'
+  - 'cloud.eu.browser-use.com'
+  - 'auth.browser-use.com'
+  - 'auth.eu.browser-use.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
