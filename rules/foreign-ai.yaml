@@ -1567,6 +1567,10 @@ payload:
   - 'app.relevanceai.com'
   - 'mcp.relevanceai.com'
   - 'api-f1db6c.stack.tryrelevance.com'
+  # Dust AI US and EU regional MCP: https://docs.dust.tt/docs/user-documentation/agents/integrations/dust-mcp-server
+  - 'dust.tt'
+  - 'eu.dust.tt'
+  - 'docs.dust.tt'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
