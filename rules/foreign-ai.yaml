@@ -1651,6 +1651,10 @@ payload:
   # FastMCP documentation MCP and managed Gateway console: https://gofastmcp.com/docs/getting-started/welcome ; https://gofastmcp.com/docs/deployment/fastmcp-gateway
   - 'gofastmcp.com'
   - 'horizon.prefect.io'
+  # Context7 documentation API, hosted MCP and Admin MCP: https://context7.com/docs/api-guide ; https://context7.com/docs/resources/all-clients ; https://context7.com/docs/howto/admin-mcp
+  - 'context7.com'
+  - 'mcp.context7.com'
+  - 'admin.mcp.context7.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
