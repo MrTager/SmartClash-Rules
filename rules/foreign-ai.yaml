@@ -701,6 +701,9 @@ payload:
   - 'www.covidence.org'
   - 'app.covidence.org'
   - 'support.covidence.org'
+  # Nested Knowledge AI evidence-synthesis platform: https://about.nested-knowledge.com/docs/artificial-intelligence-in-nested-knowledge/
+  - 'nested-knowledge.com'
+  - 'about.nested-knowledge.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
