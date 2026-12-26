@@ -1592,6 +1592,10 @@ payload:
   - 'www.activepieces.com'
   - 'cloud.activepieces.com'
   - 'cdn.activepieces.com'
+  # n8n AI workflow, shared cloud login and public docs MCP: https://n8n.io/ ; https://docs.n8n.io/connect/connect-to-n8n-mcp-server.md
+  - 'n8n.io'
+  - 'docs.n8n.io'
+  - 'app.n8n.cloud'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
