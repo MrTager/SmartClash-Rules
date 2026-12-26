@@ -1415,6 +1415,13 @@ payload:
   - 'api.app.reclaim.ai'
   - 'mcp.reclaim.ai'
   - 'help.reclaim.ai'
+  # Motion AI: https://docs.usemotion.com/cookbooks/getting-started/
+  - 'usemotion.com'
+  - 'www.usemotion.com'
+  - 'app.usemotion.com'
+  - 'api.usemotion.com'
+  - 'docs.usemotion.com'
+  - 'api-docs.usemotion.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
