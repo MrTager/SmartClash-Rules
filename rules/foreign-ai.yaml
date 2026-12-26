@@ -848,6 +848,15 @@ payload:
   - 'search.hebbia.ai'
   - 'forum.hebbia.com'
   - 'trust.hebbia.ai'
+  # Filevine LOIS regional console, workflows, MCP and identity: https://support.filevine.com/hc/en-us/articles/57592920377883-LOIS-Claude-Connector
+  - 'lois.filevine.com'
+  - 'lois.filevine.ca'
+  - 'lois-workflows.filevine.com'
+  - 'prod-us.lois-connector.filevine.com'
+  - 'prod-ca.lois-connector.filevine.ca'
+  - 'identity.filevine.com'
+  - 'identity.filevine.ca'
+  - 'support.filevine.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
