@@ -1162,6 +1162,16 @@ payload:
   - 'status.invideo.io'
   - 'web-assets.invideo.io'
   - 'mcp.invideo.io'
+  # Pictory official web, authentication, API, MCP and support: https://pictory.ai/ and https://docs.pictory.ai/chatgpt/overview and https://pictory.ai/pictory-api
+  - 'pictory.ai'
+  - 'www.pictory.ai'
+  - 'app.pictory.ai'
+  - 'api.pictory.ai'
+  - 'docs.pictory.ai'
+  - 'mcp.pictory.ai'
+  - 'auth.pictory.ai'
+  - 'kb.pictory.ai'
+  - 'feedback.pictory.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
