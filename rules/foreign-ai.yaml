@@ -1124,6 +1124,13 @@ payload:
   - 'help.d-id.com'
   - 'sdk.d-id.com'
   - 'status.d-id.com'
+  # DeepBrain global AI Studios web, API, account and first-party assets: https://docs.aistudios.com/1.5.x/aistudioV3/getting-started
+  - 'aistudios.com'
+  - 'www.aistudios.com'
+  - 'app.aistudios.com'
+  - 'docs.aistudios.com'
+  - 'cdn.aistudios.com'
+  - 'account.aistudios.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
