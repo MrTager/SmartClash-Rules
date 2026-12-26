@@ -1210,6 +1210,10 @@ payload:
   - 'web.steve.ai'
   - 'app.steve.ai'
   - 'delivery.animaker.com'
+  # Vmaker AI video website, editor dashboard and support: https://www.vmaker.com/ and https://support.vmaker.com/en/articles/11184561-how-to-edit-raw-videos-using-edit-with-ai
+  - 'www.vmaker.com'
+  - 'app.vmaker.com'
+  - 'support.vmaker.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
