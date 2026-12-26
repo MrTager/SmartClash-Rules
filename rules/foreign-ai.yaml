@@ -1297,6 +1297,13 @@ payload:
   - 'api.lingo.dev'
   - 'mcp.lingo.dev'
   - 'status.lingo.dev'
+  # Sonix official transcription app, API, help and first-party assets: https://sonix.ai/docs/api and https://sonix.ai/
+  - 'sonix.ai'
+  - 'www.sonix.ai'
+  - 'api.sonix.ai'
+  - 'my.sonix.ai'
+  - 'help.sonix.ai'
+  - 'static.sonix.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
