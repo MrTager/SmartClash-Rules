@@ -614,6 +614,11 @@ payload:
   - 'mcp.consensus.app'
   - 'docs.consensus.app'
   - 'help.consensus.app'
+  # Scite research assistant, MCP/OAuth and first-party assets: https://scite.ai/mcp; https://docs.scite.ai/introduction
+  - 'scite.ai'
+  - 'api.scite.ai'
+  - 'docs.scite.ai'
+  - 'cdn.scite.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
