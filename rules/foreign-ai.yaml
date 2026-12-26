@@ -1698,6 +1698,11 @@ payload:
   - 'logfire-eu.pydantic.dev'
   - 'api-us.pydantic.dev'
   - 'api-eu.pydantic.dev'
+  # Agent.ai official builder, REST/webhooks and MCP: https://docs.agent.ai/builder/overview ; https://docs.agent.ai/mcp-server ; https://docs.agent.ai/user/integrations
+  - 'agent.ai'
+  - 'docs.agent.ai'
+  - 'api-lr.agent.ai'
+  - 'mcp.agent.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
