@@ -1602,6 +1602,12 @@ payload:
   - 'api.eu1.tray.io'
   - 'api.ap1.tray.io'
   - 'app.tray.io'
+  # Boomi Agentstudio and API Control Plane MCP OAuth callbacks: https://help.boomi.com/docs/Atomsphere/Platform/Connecting_to_an_MCP_server ; https://help.boomi.com/docs/Atomsphere/API%20Management/Topics/cp-mcp
+  - 'help.boomi.com'
+  - 'mcp-bridge.na.controlplane.boomi.com'
+  - 'mcp-bridge.gb.controlplane.boomi.com'
+  - 'ai-agent-garden.datalake-prod.boomi.com'
+  - 'ai-agent-garden.datalake-uk-prod.boomi.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
