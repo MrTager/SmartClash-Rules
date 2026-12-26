@@ -1195,6 +1195,15 @@ payload:
   - 'developer.visla.us'
   - 'openapi.visla.us'
   - 'support.visla.us'
+  # Animaker official AI video web, app, MCP, API, accounts, static and support: https://www.animaker.com/mcp and https://app.animaker.com/ultragen-api and https://status.animaker.com/
+  - 'animaker.com'
+  - 'www.animaker.com'
+  - 'app.animaker.com'
+  - 'mcp.animaker.com'
+  - 'api.animaker.com'
+  - 'accounts.animaker.com'
+  - 'static.animaker.com'
+  - 'support.animaker.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
