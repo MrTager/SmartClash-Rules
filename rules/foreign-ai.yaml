@@ -648,6 +648,11 @@ payload:
   - 'download.anara.com'
   - 'static.anara.com'
   - 'unriddle.ai'
+  # ChatPDF document AI and API: https://www.chatpdf.com/docs/api/backend
+  - 'chatpdf.com'
+  - 'www.chatpdf.com'
+  - 'api.chatpdf.com'
+  - 'download.chatpdf.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
