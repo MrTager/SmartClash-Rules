@@ -764,6 +764,10 @@ payload:
   - 'cocounsel.thomsonreuters.com'
   - 'accounting.cocounsel.thomsonreuters.com'
   - 'mcp.accounting.cocounsel.thomsonreuters.com'
+  # Lexis+ with Protege and Nexis+ AI official sign-in endpoints: https://www.lexisnexis.com/en-us/product-login.page
+  - 'plus.lexis.com'
+  - 'signin.lexisnexis.com'
+  - 'nexis.lexisnexis.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
