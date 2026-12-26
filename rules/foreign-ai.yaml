@@ -478,6 +478,9 @@ payload:
   - 'app.submagic.co'
   - 'care.submagic.co'
   - 'www.submagic.co'
+  # Submagic apex redirect and official changelog: https://submagic.co/ and https://submagic.canny.io/announcements/meet-the-submagic-api
+  - 'submagic.co'
+  - 'submagic.canny.io'
   # Creatomate video rendering API (https://creatomate.com/docs/api/reference/create-a-render)
   - 'api.creatomate.com'
   # Shotstack media rendering API (https://shotstack.io/docs/api/)
