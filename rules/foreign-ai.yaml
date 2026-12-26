@@ -696,6 +696,11 @@ payload:
   - 'www.rayyan.ai'
   - 'new.rayyan.ai'
   - 'help.rayyan.ai'
+  # Covidence AI evidence-review platform: https://www.covidence.org/blog/responsible-automation/
+  - 'covidence.org'
+  - 'www.covidence.org'
+  - 'app.covidence.org'
+  - 'support.covidence.org'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
