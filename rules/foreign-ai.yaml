@@ -1144,6 +1144,14 @@ payload:
   - 'www.kaiber.ai'
   - 'helpcenter.kaiber.ai'
   - 'feedback.kaiber.ai'
+  # VEED official AI editor, API, support, status and first-party assets: https://api.veed.io/docs/quickstart and https://support.veed.io/en/articles/17229001-veed-api-frequently-asked-questions
+  - 'veed.io'
+  - 'www.veed.io'
+  - 'api.veed.io'
+  - 'support.veed.io'
+  - 'mobile-support.veed.io'
+  - 'status.veed.io'
+  - 'static-assets.veed.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
