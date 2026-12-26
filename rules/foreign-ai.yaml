@@ -1466,6 +1466,12 @@ payload:
   - 'developers.asana.com'
   - 'help.asana.com'
   - 'status.asana.com'
+  # monday AI and MCP: https://developer.monday.com/api-reference/docs/build-on-monday-with-ai
+  - 'monday.com'
+  - 'mcp.monday.com'
+  - 'api.monday.com'
+  - 'developer.monday.com'
+  - 'support.monday.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
