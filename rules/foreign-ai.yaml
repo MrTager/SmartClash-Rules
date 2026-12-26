@@ -1409,6 +1409,12 @@ payload:
   - 'mcp.sembly.ai'
   - 'mcp-eu.sembly.ai'
   - 'help.sembly.ai'
+  # Reclaim AI: https://help.reclaim.ai/en/articles/17507556-mcp-overview-use-reclaim-in-your-ai-tools
+  - 'reclaim.ai'
+  - 'app.reclaim.ai'
+  - 'api.app.reclaim.ai'
+  - 'mcp.reclaim.ai'
+  - 'help.reclaim.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
