@@ -1379,6 +1379,14 @@ payload:
   - 'mcp.avoma.com'
   - 'dev.avoma.com'
   - 'help.avoma.com'
+  # MeetGeek: https://docs.meetgeek.ai/api/getting-started/introduction
+  - 'meetgeek.ai'
+  - 'app.meetgeek.ai'
+  - 'api.meetgeek.ai'
+  - 'api-eu.meetgeek.ai'
+  - 'api-us.meetgeek.ai'
+  - 'docs.meetgeek.ai'
+  - 'support.meetgeek.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
