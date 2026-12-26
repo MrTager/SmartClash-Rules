@@ -1472,6 +1472,12 @@ payload:
   - 'api.monday.com'
   - 'developer.monday.com'
   - 'support.monday.com'
+  # Airtable Omni and MCP: https://www.airtable.com/platform/mcp
+  - 'airtable.com'
+  - 'www.airtable.com'
+  - 'mcp.airtable.com'
+  - 'api.airtable.com'
+  - 'support.airtable.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
