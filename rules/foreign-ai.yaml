@@ -554,6 +554,10 @@ payload:
   # Unstructured Pipelines SaaS console and docs: https://docs.unstructured.io/pipelines/quickstart
   - 'platform.unstructured.io'
   - 'docs.unstructured.io'
+  # Chroma Cloud US/EU retrieval API and docs: https://docs.trychroma.com/cloud/getting-started
+  - 'api.trychroma.com'
+  - 'europe-west1.gcp.trychroma.com'
+  - 'docs.trychroma.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
