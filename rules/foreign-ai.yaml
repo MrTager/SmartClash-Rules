@@ -1131,6 +1131,14 @@ payload:
   - 'docs.aistudios.com'
   - 'cdn.aistudios.com'
   - 'account.aistudios.com'
+  # AKOOL official web, help, API, MCP and model hub: https://akool.com/openapi and https://main.akool.com/mcp and https://help.akool.com/models
+  - 'akool.com'
+  - 'www.akool.com'
+  - 'main.akool.com'
+  - 'help.akool.com'
+  - 'docs.akool.com'
+  - 'openapi.akool.com'
+  - 'maas.akool.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
