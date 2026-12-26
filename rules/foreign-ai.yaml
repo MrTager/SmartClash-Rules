@@ -1196,6 +1196,13 @@ payload:
   # Suno music creation and support (https://suno.com/create)
   - 'suno.com'
   - 'help.suno.com'
+  # Suno official site redirects, corporate terms and first-party web assets: https://suno.com/ and https://about.suno.com/terms
+  - 'www.suno.com'
+  - 'suno.ai'
+  - 'app.suno.ai'
+  - 'about.suno.com'
+  - 'cdn-o.suno.com'
+  - 'cdn2.suno.ai'
   # Udio official web workspace, root redirect and help: https://www.udio.com/ and https://help.udio.com/en
   - 'udio.com'
   - 'www.udio.com'
