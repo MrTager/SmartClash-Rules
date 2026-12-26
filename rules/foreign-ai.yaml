@@ -1304,6 +1304,19 @@ payload:
   - 'my.sonix.ai'
   - 'help.sonix.ai'
   - 'static.sonix.ai'
+  # Trint official transcription app, help, docs and US/EU tenant API/upload: https://developer.trint.com/docs/us-vs-eu-tenant/
+  - 'trint.com'
+  - 'www.trint.com'
+  - 'info.trint.com'
+  - 'developer.trint.com'
+  - 'app.trint.com'
+  - 'app.eu.trint.com'
+  - 'upload.trint.com'
+  - 'upload.eu.trint.com'
+  - 'api.trint.com'
+  - 'api.eu.trint.com'
+  - 'upload-api.trint.com'
+  - 'translation.api.trint.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
