@@ -1334,6 +1334,14 @@ payload:
   - 'developers.fathom.ai'
   - 'help.fathom.video'
   - 'status.fathom.video'
+  # Otter official meeting app, required API/assets, MCP, help and status: https://help.otter.ai/hc/en-us/articles/42147119697047-Deploy-the-Otter-desktop-app-in-your-Enterprise-organization
+  - 'otter.ai'
+  - 'www.otter.ai'
+  - 'api.otter.ai'
+  - 'assets.otter.ai'
+  - 'mcp.otter.ai'
+  - 'help.otter.ai'
+  - 'status.otter.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
