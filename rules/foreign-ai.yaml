@@ -603,6 +603,10 @@ payload:
   - 'gcp-europe-west1.turbopuffer.com'
   - 'gcp-asia-southeast1.turbopuffer.com'
   - 'gcp-asia-northeast3.turbopuffer.com'
+  # Elicit research app, API v2, MCP and help: https://docs.elicit.com/; https://support.elicit.com/en/articles/14757404-use-elicit-via-mcp-server
+  - 'elicit.com'
+  - 'docs.elicit.com'
+  - 'support.elicit.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
