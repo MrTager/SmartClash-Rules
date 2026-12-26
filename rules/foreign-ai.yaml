@@ -825,6 +825,11 @@ payload:
   - 'www.evenuplaw.com'
   - 'evenup.law'
   - 'trust.evenuplaw.com'
+  # Clearbrief legal AI / official Word add-in service sites: https://clearbrief.com/ ; https://eu.clearbrief.com/pdfs/install_addin.pdf
+  - 'clearbrief.com'
+  - 'www.clearbrief.com'
+  - 'eu.clearbrief.com'
+  - 'prod.eu-west-1.clearbrief.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
