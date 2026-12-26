@@ -568,6 +568,13 @@ payload:
   - 'api.agents.weaviate.io'
   - 'console.weaviate.cloud'
   - 'docs.weaviate.io'
+  # Qdrant Cloud REST/gRPC and official Docs MCP: https://qdrant.tech/documentation/cloud-automation/cloud-api/; https://qdrant.tech/documentation/qdrant-mcp/docs/; https://qdrant.tech/documentation/hybrid-cloud/
+  - 'qdrant.tech'
+  - 'search.qdrant.tech'
+  - 'cloud.qdrant.io'
+  - 'api.cloud.qdrant.io'
+  - 'grpc.cloud.qdrant.io'
+  - 'registry.cloud.qdrant.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
