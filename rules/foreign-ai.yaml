@@ -1277,6 +1277,14 @@ payload:
   - 'live.maestra.ai'
   - 'help.maestra.ai'
   - 'companion.maestrasuite.com'
+  # OpusClip official site, dashboard, API/MCP, help and first-party asset CDN: https://www.opus.pro/api and https://www.opus.pro/
+  - 'opus.pro'
+  - 'www.opus.pro'
+  - 'clip.opus.pro'
+  - 'help.opus.pro'
+  - 'api.opus.pro'
+  - 'mcp.opus.pro'
+  - 'public.cdn.opus.pro'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
