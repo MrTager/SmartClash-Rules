@@ -785,6 +785,20 @@ payload:
   - 'status.ironcladapp.com'
   - 'community.ironcladapp.com'
   - 'academy.ironcladapp.com'
+  # SpotDraft AI / regional API and MCP: https://developer.spotdraft.com/docs/getting-started/authentication-and-regions/ ; https://help.spotdraft.com/articles/1598618120
+  - 'www.spotdraft.com'
+  - 'app.spotdraft.com'
+  - 'help.spotdraft.com'
+  - 'developer.spotdraft.com'
+  - 'api.spotdraft.com'
+  - 'api.in.spotdraft.com'
+  - 'api.us.spotdraft.com'
+  - 'api.eu.spotdraft.com'
+  - 'api.me.spotdraft.com'
+  - 'mcp.in.spotdraft.com'
+  - 'mcp.us.spotdraft.com'
+  - 'mcp.eu.spotdraft.com'
+  - 'mcp.me.spotdraft.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
