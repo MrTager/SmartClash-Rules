@@ -1223,6 +1223,9 @@ payload:
   - 'api.simplified.com'
   - 'help.simplified.com'
   - 'lp-assets.simplified.com'
+  # Designs.ai official multimodal creative workspace and www redirect: https://designs.ai/en and https://designs.ai/en/about
+  - 'designs.ai'
+  - 'www.designs.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
