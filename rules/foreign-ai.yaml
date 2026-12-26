@@ -1588,6 +1588,10 @@ payload:
   - 'docs.gumloop.com'
   - 'api.gumloop.com'
   - 'ws.gumloop.com'
+  # Activepieces AI agents, cloud MCP and first-party assets: https://www.activepieces.com/docs/overview ; https://www.activepieces.com/docs/mcp/overview ; https://www.activepieces.com/
+  - 'www.activepieces.com'
+  - 'cloud.activepieces.com'
+  - 'cdn.activepieces.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
