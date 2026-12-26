@@ -1655,6 +1655,14 @@ payload:
   - 'context7.com'
   - 'mcp.context7.com'
   - 'admin.mcp.context7.com'
+  # Composio official US/EU API, consoles and Connect MCP (retired mcp.composio.dev excluded): https://docs.composio.dev/docs/deployment/eu-region ; https://docs.composio.dev/reference/changelog ; https://docs.composio.dev/docs/composio-connect
+  - 'docs.composio.dev'
+  - 'backend.composio.dev'
+  - 'backend-eu.composio.dev'
+  - 'dashboard.composio.dev'
+  - 'dashboard-eu.composio.dev'
+  - 'connect.composio.dev'
+  - 'composio.dev'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
