@@ -1188,6 +1188,13 @@ payload:
   - 'storage.lumen5.com'
   - 'cdn.lumen5.com'
   - 'help.lumen5.com'
+  # Visla AI video editor, official web/app, developer API and support: https://developer.visla.us/reference/create-aigc-video and https://www.visla.us/
+  - 'visla.us'
+  - 'www.visla.us'
+  - 'app.visla.us'
+  - 'developer.visla.us'
+  - 'openapi.visla.us'
+  - 'support.visla.us'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
