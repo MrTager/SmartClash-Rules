@@ -1556,6 +1556,12 @@ payload:
   - 'app.kr.workato.com'
   - 'app.uk.workato.com'
   - 'docs.workato.com'
+  # Pipedream hosted MCP and Connect API: https://mcp.pipedream.com/configuration ; https://mcp.pipedream.com/developers ; https://pipedream.com/docs/connect/api-reference/introduction
+  - 'pipedream.com'
+  - 'mcp.pipedream.com'
+  - 'mcp.pipedream.net'
+  - 'remote.mcp.pipedream.net'
+  - 'api.pipedream.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
