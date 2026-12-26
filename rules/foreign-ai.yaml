@@ -412,6 +412,8 @@ payload:
   - 'mcp.kittl.com'
   # Pixian.AI background removal API (https://pixian.ai/api)
   - 'api.pixian.ai'
+  # Clipdrop official web image tools and current API guide: https://clipdrop.co/ and https://clipdrop.co/apis
+  - 'clipdrop.co'
   # Clipdrop image editing API (https://clipdrop.co/apis/docs/remove-background)
   - 'clipdrop-api.co'
   # Vectorizer.AI image vectorization API (https://vectorizer.ai/api/documentation)
