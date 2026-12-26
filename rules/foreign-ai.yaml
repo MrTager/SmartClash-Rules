@@ -1577,6 +1577,10 @@ payload:
   - 'docs.glean.com'
   - 'developers.glean.com'
   - 'help.glean.com'
+  # Lindy AI employee application and docs: https://www.lindy.ai/ ; https://docs.lindy.ai/
+  - 'www.lindy.ai'
+  - 'chat.lindy.ai'
+  - 'docs.lindy.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
