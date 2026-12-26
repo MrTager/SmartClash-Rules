@@ -876,6 +876,11 @@ payload:
   - 'academy.legora.com'
   - 'support.legora.com'
   - 'security.legora.com'
+  # Leah (ContractPodAi) official migration and Copilot API: https://leahai.com/contractpodai-has-moved-to-leahai-com
+  - 'leahai.com'
+  - 'contractpodai.com'
+  - 'www.contractpodai.com'
+  - 'svc-prod.leahcopilot.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
