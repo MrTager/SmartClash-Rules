@@ -1299,4 +1299,12 @@ payload:
   - 'mcp.hedra.com'
   # Luma first-party generated media storage: https://docs.lumalabs.ai/docs/video-generation
   - 'storage.cdn-luma.com'
+  # AIVA official web and redirect: https://www.aiva.ai/
+  - 'aiva.ai'
+  - 'www.aiva.ai'
+  # SOUNDRAW website, first-party asset and academic portal: https://soundraw.io/ and https://soundraw.io/api
+  - 'soundraw.io'
+  - 'www.soundraw.io'
+  - 'cdn.soundraw.io'
+  - 'discover.soundraw.io'
 
