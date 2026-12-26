@@ -806,6 +806,15 @@ payload:
   - 'help.linksquares.com'
   - 'release.linksquares.com'
   - 'word-add-in.finalize.linksquares.com'
+  # Wordsmith legal AI / API and MCP: https://docs.wordsmith.ai/introduction ; https://docs.wordsmith.ai/mcp-server
+  - 'wordsmith.ai'
+  - 'www.wordsmith.ai'
+  - 'app.wordsmith.ai'
+  - 'docs.wordsmith.ai'
+  - 'api.wordsmith.ai'
+  - 'api.us.wordsmith.ai'
+  - 'mcp.wordsmith.ai'
+  - 'academy.wordsmith.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
