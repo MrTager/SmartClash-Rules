@@ -673,6 +673,11 @@ payload:
   - 'sharly.ai'
   - 'app.sharly.ai'
   - 'docs.sharly.ai'
+  # ReadCube research AI and current web app: https://about.readcube.com/help-center/readcube-web-app-url-update-march-2026/
+  - 'readcube.com'
+  - 'www.readcube.com'
+  - 'about.readcube.com'
+  - 'app.readcube.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
