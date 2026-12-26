@@ -745,6 +745,14 @@ payload:
   - 'app.paxton.ai'
   - 'help.paxton.ai'
   - 'mcp.paxton.ai'
+  # vLex Vincent legal AI (Clio), app, help and developer portal: https://support.vlex.com/vincent-by-vlex/vincent/getting-started-with-vincent/accessing-vincent-and-navigating-the-interface
+  - 'vlex.com'
+  - 'www.vlex.com'
+  - 'app.vlex.com'
+  - 'support.vlex.com'
+  - 'knowledge.vlex.com'
+  - 'developer.vlex.com'
+  - 'us.vlex.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
