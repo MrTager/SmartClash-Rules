@@ -254,6 +254,12 @@ payload:
   - 'api.letta.com'
   # Pinecone hosted inference and same-host control API (https://docs.pinecone.io/reference/api/2025-10/inference/rerank)
   - 'api.pinecone.io'
+  # Pinecone console, login, SDK docs and Assistant data API: https://docs.pinecone.io/guides/agents/agent-login; https://docs.pinecone.io/guides/assistant/manage-files; https://sdk.pinecone.io/typescript/
+  - 'app.pinecone.io'
+  - 'login.pinecone.io'
+  - 'docs.pinecone.io'
+  - 'sdk.pinecone.io'
+  - 'prod-1-data.ke.pinecone.io'
   # Vectorize hosted RAG retrieval API (https://docs.vectorize.io/developer-resources/client-libraries/pipelines/retrieval/)
   - 'api.vectorize.io'
   # Vectorize hosted dashboard and agent MCP (official Vectorize documentation)
