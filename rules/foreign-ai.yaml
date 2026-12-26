@@ -659,6 +659,11 @@ payload:
   - 'app.humata.ai'
   - 'docs.humata.ai'
   - 'api.humata.ai'
+  # ScholarAI academic agent and API: https://docs.scholarai.io/api-reference/api/chat-completions
+  - 'scholarai.io'
+  - 'app.scholarai.io'
+  - 'docs.scholarai.io'
+  - 'api.scholarai.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
