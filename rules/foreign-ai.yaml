@@ -760,6 +760,10 @@ payload:
   - 'developers.legalontech.com'
   - 'trust.legalontech.com'
   - 'us-direct.legalontech.com'
+  # Thomson Reuters CoCounsel Legal, Tax and Tax MCP: https://www.thomsonreuters.com/en-us/help/cocounsel/tax-audit-accounting/mcp/mcp-connection-settings
+  - 'cocounsel.thomsonreuters.com'
+  - 'accounting.cocounsel.thomsonreuters.com'
+  - 'mcp.accounting.cocounsel.thomsonreuters.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
