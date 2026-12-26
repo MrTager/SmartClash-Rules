@@ -768,6 +768,14 @@ payload:
   - 'plus.lexis.com'
   - 'signin.lexisnexis.com'
   - 'nexis.lexisnexis.com'
+  # Juro AI-native contracting (official production app and API): https://juro.com/legal-assistant and https://api-docs.juro.com/
+  - 'juro.com'
+  - 'www.juro.com'
+  - 'app.juro.com'
+  - 'app.juro.io'
+  - 'api.juro.com'
+  - 'api-docs.juro.com'
+  - 'status.juro.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
