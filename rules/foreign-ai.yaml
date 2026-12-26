@@ -1691,6 +1691,13 @@ payload:
   - 'projects.mastra.ai'
   - 'platform.mastra.ai'
   - 'mastra.mcp.kapa.ai'
+  # Pydantic AI Gateway and Logfire regional APIs: https://pydantic.dev/docs/ai/overview/gateway/ ; https://pydantic.dev/docs/logfire/manage/query-api/ ; https://pydantic.dev/docs/logfire/manage/use-api-keys/
+  - 'gateway-us.pydantic.dev'
+  - 'gateway-eu.pydantic.dev'
+  - 'logfire-us.pydantic.dev'
+  - 'logfire-eu.pydantic.dev'
+  - 'api-us.pydantic.dev'
+  - 'api-eu.pydantic.dev'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
