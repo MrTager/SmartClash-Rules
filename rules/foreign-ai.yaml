@@ -932,6 +932,15 @@ payload:
   - 'community.kore.ai'
   - 'marketplace.kore.ai'
   - 'status.kore.com'
+  # Ada AI customer service docs, playbooks and SDK runtime: https://docs.ada.cx/messaging/web/security-best-practices
+  - 'ada.cx'
+  - 'www.ada.cx'
+  - 'docs.ada.cx'
+  - 'developers.ada.cx'
+  - 'security.ada.cx'
+  - 'playbooks.ada.cx'
+  - 'status.ada.support'
+  - 'messaging-assets.ada.support'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
