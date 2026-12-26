@@ -1535,6 +1535,16 @@ payload:
   - 'mcp.zapier.com'
   - 'docs.zapier.com'
   - 'help.zapier.com'
+  # Make AI Agent MCP and API zones: https://developers.make.com/mcp-server/connect-using-oauth ; https://developers.make.com/api-documentation/getting-started/api-structure
+  - 'make.com'
+  - 'www.make.com'
+  - 'mcp.make.com'
+  - 'developers.make.com'
+  - 'help.make.com'
+  - 'eu1.make.com'
+  - 'eu2.make.com'
+  - 'us1.make.com'
+  - 'us2.make.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
