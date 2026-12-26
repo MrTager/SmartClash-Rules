@@ -1596,6 +1596,12 @@ payload:
   - 'n8n.io'
   - 'docs.n8n.io'
   - 'app.n8n.cloud'
+  # Tray Headless MCP regional hosts: https://tray.ai/documentation/platform/tray-headless/tray-headless-mcp ; https://tray.ai/documentation/platform/artificial-intelligence/agent-gateway/getting-started
+  - 'tray.ai'
+  - 'api.tray.io'
+  - 'api.eu1.tray.io'
+  - 'api.ap1.tray.io'
+  - 'app.tray.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
