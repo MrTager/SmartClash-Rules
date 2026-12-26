@@ -1431,6 +1431,11 @@ payload:
   - 'us-east-1.recall.ai'
   - 'eu-central-1.recall.ai'
   - 'ap-northeast-1.recall.ai'
+  # Tana AI: https://tana.inc/learn/features/mcp
+  - 'tana.inc'
+  - 'home.tana.inc'
+  - 'outliner.tana.inc'
+  - 'app.tana.inc'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
