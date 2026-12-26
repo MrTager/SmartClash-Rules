@@ -1182,6 +1182,12 @@ payload:
   - 'kapwing.com'
   - 'www.kapwing.com'
   - 'cdn-useast1.kapwing.com'
+  # Lumen5 AI video web/API/MCP, first-party storage, CDN and help: https://lumen5.com/developers/api/ and https://help.lumen5.com/en/article/running-lumen5-on-a-restricted-or-corporate-network-1nxjk6y/
+  - 'lumen5.com'
+  - 'www.lumen5.com'
+  - 'storage.lumen5.com'
+  - 'cdn.lumen5.com'
+  - 'help.lumen5.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
