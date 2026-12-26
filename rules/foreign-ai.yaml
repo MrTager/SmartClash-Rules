@@ -1013,6 +1013,15 @@ payload:
   - 'www.kustomerapp.com'
   - 'api.kustomerapp.com'
   - 'server.mcp.kustomerapp.com'
+  # Gorgias AI Agent, Gaia and hosted MCP (https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546)
+  - 'gorgias.com'
+  - 'www.gorgias.com'
+  - 'docs.gorgias.com'
+  - 'developers.gorgias.com'
+  - 'mcp.gorgias.com'
+  - 'status.gorgias.com'
+  - 'academy.gorgias.com'
+  - 'community.gorgias.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
