@@ -1365,6 +1365,12 @@ payload:
   - 'developers.fellow.ai'
   - 'help.fellow.ai'
   - 'news.fellow.app'
+  # Grain official meeting app, API/MCP, developer docs and help: https://developers.grain.com/endpoints.html and https://developers.grain.com/mcp/
+  - 'grain.com'
+  - 'www.grain.com'
+  - 'api.grain.com'
+  - 'developers.grain.com'
+  - 'support.grain.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
