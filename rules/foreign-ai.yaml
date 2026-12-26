@@ -1072,6 +1072,12 @@ payload:
   - 'app.resemble.ai'
   # Resemble real-time deepfake detection (https://docs.resemble.ai/getting-started/authentication)
   - 'stream.resemble.ai'
+  # Resemble official website, documentation, status and trust portals: https://www.resemble.ai/
+  - 'resemble.ai'
+  - 'www.resemble.ai'
+  - 'docs.resemble.ai'
+  - 'status.resemble.ai'
+  - 'trust.resemble.ai'
   # Gradium speech API (https://docs.gradium.ai/guides/migration/elevenlabs)
   - 'api.gradium.ai'
 
