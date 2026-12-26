@@ -1196,6 +1196,10 @@ payload:
   # Suno music creation and support (https://suno.com/create)
   - 'suno.com'
   - 'help.suno.com'
+  # Udio official web workspace, root redirect and help: https://www.udio.com/ and https://help.udio.com/en
+  - 'udio.com'
+  - 'www.udio.com'
+  - 'help.udio.com'
   # ElevenLabs / Runway
   - '+.elevenlabs.io'
   - 'app.runway.com'
