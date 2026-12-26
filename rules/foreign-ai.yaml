@@ -1638,6 +1638,16 @@ payload:
   # Glama hosted MCP and model gateway: https://glama.ai/mcp/hosting ; https://glama.ai/release-notes
   - 'glama.ai'
   - 'gateway.glama.ai'
+  # Cognigy public docs, fixed SaaS consoles and API: https://docs.cognigy.com/api-reference/about ; https://docs.cognigy.com/ai/administer/installation/ip-ranges-shared-environments ; https://docs.cognigy.com/ai/administer/installation/saas-service-health
+  - 'docs.cognigy.com'
+  - 'trial.cognigy.ai'
+  - 'api-trial.cognigy.ai'
+  - 'app.cognigy.ai'
+  - 'api-app.cognigy.ai'
+  - 'app-us.cognigy.ai'
+  - 'api-app-us.cognigy.ai'
+  - 'app-uk.cognigy.ai'
+  - 'status.cognigy.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
