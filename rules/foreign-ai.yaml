@@ -1436,6 +1436,13 @@ payload:
   - 'home.tana.inc'
   - 'outliner.tana.inc'
   - 'app.tana.inc'
+  # Capacities AI: https://capacities.io/about/facts
+  - 'capacities.io'
+  - 'app.capacities.io'
+  - 'api.capacities.io'
+  - 'developers.capacities.io'
+  - 'docs.capacities.io'
+  - 'status.capacities.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
