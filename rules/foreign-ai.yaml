@@ -953,6 +953,11 @@ payload:
   # Sierra conversational AI and official Trust Center (https://sierra.ai/)
   - 'sierra.ai'
   - 'trust.sierra.ai'
+  # Decagon conversational AI docs, status and trust center (https://decagon.ai/blog/decagon-mcp)
+  - 'decagon.ai'
+  - 'docs.decagon.ai'
+  - 'status.decagon.ai'
+  - 'trust.decagon.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
