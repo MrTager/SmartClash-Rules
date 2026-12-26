@@ -619,6 +619,11 @@ payload:
   - 'api.scite.ai'
   - 'docs.scite.ai'
   - 'cdn.scite.ai'
+  # Scholarcy current AI summarizer and library (legacy commercial API excluded): https://www.scholarcy.com/; https://www.scholarcy.com/terms-of-service
+  - 'scholarcy.com'
+  - 'www.scholarcy.com'
+  - 'library.scholarcy.com'
+  - 'help.scholarcy.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
