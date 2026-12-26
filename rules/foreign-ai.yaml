@@ -1116,6 +1116,14 @@ payload:
   - 'api.d-id.com'
   # D-ID generated avatar video results (https://docs.d-id.com/docs/v2-photo-avatar-quickstart)
   - 'result.d-id.com'
+  # D-ID official Studio, documentation, SDK, help and status: https://www.d-id.com/ and https://docs.d-id.com/docs/api-keys and https://status.d-id.com/
+  - 'd-id.com'
+  - 'www.d-id.com'
+  - 'studio.d-id.com'
+  - 'docs.d-id.com'
+  - 'help.d-id.com'
+  - 'sdk.d-id.com'
+  - 'status.d-id.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
