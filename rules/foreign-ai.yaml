@@ -1349,6 +1349,15 @@ payload:
   - 'support.tldv.io'
   - 'mcp.tldv.io'
   - 'assets.tldv.io'
+  # Read AI official app, desktop, US/EU/Canada API and MCP: https://support.read.ai/hc/en-us/articles/49381158409491-MCP-Server and https://www.read.ai/
+  - 'read.ai'
+  - 'www.read.ai'
+  - 'app.read.ai'
+  - 'api.read.ai'
+  - 'prod-eu-api.read.ai'
+  - 'prod-ca-api.read.ai'
+  - 'support.read.ai'
+  - 'desktop.read.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
