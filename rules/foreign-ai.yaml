@@ -1178,6 +1178,10 @@ payload:
   - 'developer.fliki.ai'
   - 'api.fliki.ai'
   - 'cdn.fliki.ai'
+  # Kapwing AI editor, official root redirect, hosted MCP and first-party media: https://www.kapwing.com/mcp
+  - 'kapwing.com'
+  - 'www.kapwing.com'
+  - 'cdn-useast1.kapwing.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
