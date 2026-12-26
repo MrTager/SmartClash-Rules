@@ -653,6 +653,12 @@ payload:
   - 'www.chatpdf.com'
   - 'api.chatpdf.com'
   - 'download.chatpdf.com'
+  # Humata document AI, API and SAML SSO: https://docs.humata.ai/guides/readme/how-to-set-up-single-sign-on
+  - 'humata.ai'
+  - 'www.humata.ai'
+  - 'app.humata.ai'
+  - 'docs.humata.ai'
+  - 'api.humata.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
