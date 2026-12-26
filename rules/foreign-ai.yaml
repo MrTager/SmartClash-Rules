@@ -1358,6 +1358,13 @@ payload:
   - 'prod-ca-api.read.ai'
   - 'support.read.ai'
   - 'desktop.read.ai'
+  # Fellow official site, legacy app/MCP, developer/help docs and news: https://developers.fellow.ai/reference/mcp-server and https://news.fellow.app/125059-fellow-app-is-now-fellow-ai
+  - 'fellow.ai'
+  - 'fellow.app'
+  - 'www.fellow.app'
+  - 'developers.fellow.ai'
+  - 'help.fellow.ai'
+  - 'news.fellow.app'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
