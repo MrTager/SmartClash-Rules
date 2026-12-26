@@ -894,6 +894,22 @@ payload:
   - 'help.pandektes.com'
   - 'trust.pandektes.com'
   - 'pandektes.statuspage.io'
+  # Kore.ai Agent Platform regional access and Arch MCP: https://docs.kore.ai/agent-platform/getting-started
+  - 'kore.ai'
+  - 'www.kore.ai'
+  - 'docs.kore.ai'
+  - 'agents.kore.ai'
+  - 'us-swift-agents.kore.ai'
+  - 'uk-agents.kore.ai'
+  - 'uk-prime-agents.kore.ai'
+  - 'de-agents.kore.ai'
+  - 'de-prime-agents.kore.ai'
+  - 'jp-agents.kore.ai'
+  - 'jp-prime-agents.kore.ai'
+  - 'au-agents.kore.ai'
+  - 'sg-agents.kore.ai'
+  - 'uae-agents.kore.ai'
+  - 'ind-agents.kore.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
