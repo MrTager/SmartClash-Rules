@@ -1562,6 +1562,11 @@ payload:
   - 'mcp.pipedream.net'
   - 'remote.mcp.pipedream.net'
   - 'api.pipedream.com'
+  # Relevance AI agent and MCP, documented AU API: https://relevanceai.com/docs/integrations/mcp/mcp-server ; https://relevanceai.com/docs/build/agents/build-your-agent/agent-triggers/api-trigger
+  - 'relevanceai.com'
+  - 'app.relevanceai.com'
+  - 'mcp.relevanceai.com'
+  - 'api-f1db6c.stack.tryrelevance.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
