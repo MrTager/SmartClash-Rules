@@ -1686,6 +1686,11 @@ payload:
   - 'docs.crewai.com'
   - 'app.crewai.com'
   - 'login.crewai.com'
+  # Mastra current platform and docs MCP (deprecated cloud.mastra.ai excluded): https://mastra.ai/docs/mastra-platform/mcp ; https://mastra.ai/reference/build-with-ai ; https://cloud.mastra.ai/
+  - 'mastra.ai'
+  - 'projects.mastra.ai'
+  - 'platform.mastra.ai'
+  - 'mastra.mcp.kapa.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
