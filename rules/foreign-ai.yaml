@@ -1485,6 +1485,9 @@ payload:
   - 'docs.superhuman.com'
   - 'coda.io'
   - 'help.coda.io'
+  # Shortwave AI assistant and web app: https://www.shortwave.com/docs/how-tos/desktop/
+  - 'www.shortwave.com'
+  - 'app.shortwave.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
