@@ -958,6 +958,10 @@ payload:
   - 'docs.decagon.ai'
   - 'status.decagon.ai'
   - 'trust.decagon.ai'
+  # Forethought AI customer support and official help center (https://forethought.ai/)
+  - 'forethought.ai'
+  - 'www.forethought.ai'
+  - 'support.forethought.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
