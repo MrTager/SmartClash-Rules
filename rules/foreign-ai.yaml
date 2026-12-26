@@ -1525,6 +1525,11 @@ payload:
   - 'api.notion.com'
   - 'developers.notion.com'
   - 'www.notion.com'
+  # Atlassian Rovo MCP v2 and OAuth: https://support.atlassian.com/atlassian-ai-gateway/docs/authenticate-with-a-service-account/
+  - 'mcp.atlassian.com'
+  - 'auth.atlassian.com'
+  - 'developer.atlassian.com'
+  - 'support.atlassian.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
