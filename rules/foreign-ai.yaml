@@ -1002,6 +1002,17 @@ payload:
   - 'support.replicant.com'
   - 'status.replicant.ai'
   - 'replicant-ai.us.auth0.com'
+  # Kustomer AI, official API and hosted MCP (https://developer.kustomer.com/docs/ai/mcp-server)
+  - 'kustomer.com'
+  - 'www.kustomer.com'
+  - 'developer.kustomer.com'
+  - 'help.kustomer.com'
+  - 'support.kustomer.com'
+  - 'status.kustomer.com'
+  - 'trust.kustomer.com'
+  - 'www.kustomerapp.com'
+  - 'api.kustomerapp.com'
+  - 'server.mcp.kustomerapp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
