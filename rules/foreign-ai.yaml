@@ -1152,6 +1152,16 @@ payload:
   - 'mobile-support.veed.io'
   - 'status.veed.io'
   - 'static-assets.veed.io'
+  # invideo official editor, studio, help, assets and MCP: https://invideo.io/ and https://invideo.io/mcp/ and https://status.invideo.io/
+  - 'invideo.io'
+  - 'www.invideo.io'
+  - 'ai.invideo.io'
+  - 'studio.invideo.io'
+  - 'docs.invideo.io'
+  - 'help.invideo.io'
+  - 'status.invideo.io'
+  - 'web-assets.invideo.io'
+  - 'mcp.invideo.io'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
