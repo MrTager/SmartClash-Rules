@@ -1488,6 +1488,9 @@ payload:
   # Shortwave AI assistant and web app: https://www.shortwave.com/docs/how-tos/desktop/
   - 'www.shortwave.com'
   - 'app.shortwave.com'
+  # Tasklet AI agents and hosted MCP: https://tasklet.ai/learn/mcp
+  - 'tasklet.ai'
+  - 'api.tasklet.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
