@@ -1703,6 +1703,12 @@ payload:
   - 'docs.agent.ai'
   - 'api-lr.agent.ai'
   - 'mcp.agent.ai'
+  # LlamaParse (formerly LlamaCloud) NA/EU consoles and MCP, developer docs: https://developers.llamaindex.ai/llamaparse/general/regions/ ; https://developers.llamaindex.ai/llamaparse/for-agents/mcp/
+  - 'developers.llamaindex.ai'
+  - 'cloud.llamaindex.ai'
+  - 'cloud.eu.llamaindex.ai'
+  - 'mcp.llamaindex.ai'
+  - 'mcp.eu.llamaindex.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
