@@ -1443,6 +1443,11 @@ payload:
   - 'developers.capacities.io'
   - 'docs.capacities.io'
   - 'status.capacities.io'
+  # Taskade AI: https://www.taskade.com/docs/getting-started/api-overview
+  - 'taskade.com'
+  - 'www.taskade.com'
+  - 'help.taskade.com'
+  - 'status.taskade.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
