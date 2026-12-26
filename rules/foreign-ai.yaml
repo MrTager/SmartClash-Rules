@@ -887,6 +887,13 @@ payload:
   - 'app.briefpoint.ai'
   - 'bridge.briefpoint.ai'
   - 'trust.briefpoint.ai'
+  # Pandektes legal AI app, platform API and support: https://pandektes.com/da/product/api
+  - 'pandektes.com'
+  - 'app.pandektes.com'
+  - 'api.pandektes.com'
+  - 'help.pandektes.com'
+  - 'trust.pandektes.com'
+  - 'pandektes.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
