@@ -1261,6 +1261,16 @@ payload:
   - 'help.dubverse.ai'
   - 'audio.dubverse.ai'
   - 'macaque.dubverse.ai'
+  # Deepdub official app and US/EU REST/WebSocket endpoints: https://docs.deepdub.ai/authentication
+  - 'deepdub.ai'
+  - 'app.deepdub.ai'
+  - 'docs.deepdub.ai'
+  - 'restapi.deepdub.ai'
+  - 'restapi.eu.deepdub.ai'
+  - 'wsgw.deepdub.ai'
+  - 'wsgw.eu.deepdub.ai'
+  - 'wss.deepdub.ai'
+  - 'wss.eu.deepdub.ai'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
