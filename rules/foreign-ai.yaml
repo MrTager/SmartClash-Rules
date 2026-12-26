@@ -629,6 +629,11 @@ payload:
   - 'platform.scispace.com'
   - 'api.scispace.com'
   - 'typeset.io'
+  # Paperpal academic AI and remote MCP: https://paperpal.com/academy/guides/paperpal-mcp
+  - 'paperpal.com'
+  - 'edit.paperpal.com'
+  - 'support.paperpal.com'
+  - 'edit-connector.paperpal.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
