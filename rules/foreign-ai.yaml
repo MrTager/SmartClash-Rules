@@ -704,6 +704,11 @@ payload:
   # Nested Knowledge AI evidence-synthesis platform: https://about.nested-knowledge.com/docs/artificial-intelligence-in-nested-knowledge/
   - 'nested-knowledge.com'
   - 'about.nested-knowledge.com'
+  # DistillerSR AI evidence platform (website, login and learning): https://www.distillersr.com/products/distillersrai
+  - 'distillersr.com'
+  - 'www.distillersr.com'
+  - 'v2dis-prod.evidencepartners.com'
+  - 'learn.distillersr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
