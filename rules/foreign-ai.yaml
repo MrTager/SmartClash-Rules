@@ -1520,6 +1520,11 @@ payload:
   - 'account.box.com'
   - 'developer.box.com'
   - 'support.box.com'
+  # Notion AI and hosted MCP: https://developers.notion.com/guides/mcp/get-started-with-mcp
+  - 'mcp.notion.com'
+  - 'api.notion.com'
+  - 'developers.notion.com'
+  - 'www.notion.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
