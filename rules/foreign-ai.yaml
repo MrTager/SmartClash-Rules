@@ -684,6 +684,13 @@ payload:
   - 'app.litmaps.com'
   - 'docs.litmaps.com'
   - 'mcp.litmaps.com'
+  # Semantic Scholar research AI, reader and API: https://webflow.semanticscholar.org/product/semantic-reader
+  - 'semanticscholar.org'
+  - 'www.semanticscholar.org'
+  - 'webflow.semanticscholar.org'
+  - 'api.semanticscholar.org'
+  - 'openreader.semanticscholar.org'
+  - 'pdfs.semanticscholar.org'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
