@@ -1448,6 +1448,13 @@ payload:
   - 'www.taskade.com'
   - 'help.taskade.com'
   - 'status.taskade.com'
+  # ClickUp Brain AI: https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server
+  - 'clickup.com'
+  - 'app.clickup.com'
+  - 'api.clickup.com'
+  - 'mcp.clickup.com'
+  - 'developer.clickup.com'
+  - 'help.clickup.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
