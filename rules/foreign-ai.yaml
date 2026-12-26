@@ -994,6 +994,14 @@ payload:
   - 'trust.observe.ai'
   - 'status.observe.ai'
   - 'cdn.observe.ai'
+  # Replicant conversational AI, support and documented SSO (https://support.replicant.com/articles/1970939949-setting-up-sso-support-for-your-replicant-tenant)
+  - 'replicant.com'
+  - 'www.replicant.com'
+  - 'replicant.ai'
+  - 'www.replicant.ai'
+  - 'support.replicant.com'
+  - 'status.replicant.ai'
+  - 'replicant-ai.us.auth0.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
