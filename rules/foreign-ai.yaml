@@ -1608,6 +1608,12 @@ payload:
   - 'mcp-bridge.gb.controlplane.boomi.com'
   - 'ai-agent-garden.datalake-prod.boomi.com'
   - 'ai-agent-garden.datalake-uk-prod.boomi.com'
+  # Botpress AI agent Cloud, Chat and Desk APIs: https://docs.botpress.com/api-reference/ ; https://docs.botpress.com/api-reference/authentication/ ; https://botpress.com/
+  - 'botpress.com'
+  - 'docs.botpress.com'
+  - 'api.botpress.cloud'
+  - 'chat.botpress.cloud'
+  - 'api.desk.botpress.cloud'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
