@@ -1628,6 +1628,13 @@ payload:
   - 'docs.arcade.dev'
   - 'api.arcade.dev'
   - 'ctl.arcade.dev'
+  # LangChain Docs MCP and LangSmith regional web consoles: https://docs.langchain.com/oss/python/langchain/mcp ; https://docs.langchain.com/langsmith/javascript/managed-agents-deploy
+  - 'docs.langchain.com'
+  - 'smith.langchain.com'
+  - 'eu.smith.langchain.com'
+  - 'apac.smith.langchain.com'
+  - 'aws.smith.langchain.com'
+  - 'azure.smith.langchain.com'
 
   # TwelveLabs video understanding API (https://docs.twelvelabs.io/api-reference/introduction)
   - 'api.twelvelabs.io'
