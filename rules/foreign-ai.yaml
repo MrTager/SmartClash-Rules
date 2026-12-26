@@ -634,6 +634,10 @@ payload:
   - 'edit.paperpal.com'
   - 'support.paperpal.com'
   - 'edit-connector.paperpal.com'
+  # Jenni academic AI editor and help: https://docs.jenni.ai/docs/getting-started/introduction/
+  - 'jenni.ai'
+  - 'app.jenni.ai'
+  - 'docs.jenni.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
