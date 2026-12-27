@@ -2221,6 +2221,11 @@ payload:
   - 'docs.performyard.com'
   - 'api.talent.performyard.com'
   - 'mcp.talent.performyard.com'
+  # Trakstar Perform AI: https://support.perform.trakstar.com/article/1840-ai-features-faq ; https://support.perform.trakstar.com/article/1448-enroll-in-admin-training
+  - 'trakstar.com'
+  - 'www.trakstar.com'
+  - 'app.trakstar.com'
+  - 'support.perform.trakstar.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
