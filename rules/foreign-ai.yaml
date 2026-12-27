@@ -2591,6 +2591,12 @@ payload:
   # Eduaide AI lesson planning and web app: https://www.eduaide.ai/faq ; https://www.eduaide.ai/facts
   - 'eduaide.ai'
   - 'www.eduaide.ai'
+  # Wooclap AI active learning: https://www.wooclap.com/en/ai-policy/ ; https://docs.wooclap.com/en/articles/15563233-how-to-keep-access-to-your-wooclap-account-if-you-log-in-via-sso-moodle-or-a-social-login
+  - 'wooclap.com'
+  - 'www.wooclap.com'
+  - 'app.wooclap.com'
+  - 'auth.wooclap.com'
+  - 'docs.wooclap.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
