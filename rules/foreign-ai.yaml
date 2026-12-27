@@ -2627,6 +2627,13 @@ payload:
   - 'status.classpoint.io'
   - 'classpoint.app'
   - 'www.classpoint.app'
+  # Vevox AI Quiz and documented login, participant and support hosts: https://help.vevox.com/hc/en-us/articles/10106838292765-Use-the-Vevox-AI-Quiz-feature
+  - 'vevox.com'
+  - 'www.vevox.com'
+  - 'login.vevox.com'
+  - 'help.vevox.com'
+  - 'status.vevox.com'
+  - 'vevox.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
