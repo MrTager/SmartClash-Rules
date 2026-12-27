@@ -2674,6 +2674,13 @@ payload:
   - 'blog.busuu.com'
   - 'business.busuu.com'
   - 'status.busuu.com'
+  # Praktika AI language tutor and documented learner onboarding hosts: https://praktika.ai/cookie-policy
+  - 'praktika.ai'
+  - 'app.praktika.ai'
+  - 'start.praktika.ai'
+  - 'go.praktika.ai'
+  - 'learn.praktika.ai'
+  - 'try.praktika.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
