@@ -2796,6 +2796,10 @@ payload:
   # Knowunity AI tutor: https://knowunity.de/ai-tutor
   - 'knowunity.com'
   - 'knowunity.de'
+  # Mindgrasp AI study tools: https://www.mindgrasp.ai/ai-study-tools
+  - 'mindgrasp.ai'
+  - 'www.mindgrasp.ai'
+  - 'app.mindgrasp.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
