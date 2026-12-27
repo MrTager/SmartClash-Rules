@@ -1908,6 +1908,16 @@ payload:
   - 'rest.rchilli.com'
   - 'searchengine.rchilli.com'
   - 'mcp.rchilli.ai'
+  # Textkernel AI parser and Tx Platform: https://developer.textkernel.com/tx-platform/v10/overview/
+  - 'textkernel.com'
+  - 'www.textkernel.com'
+  - 'developer.textkernel.com'
+  - 'developers.textkernel.com'
+  - 'cloud.textkernel.com'
+  - 'api.us.textkernel.com'
+  - 'api.eu.textkernel.com'
+  - 'api.au.textkernel.com'
+  - 'home.textkernel.nl'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
