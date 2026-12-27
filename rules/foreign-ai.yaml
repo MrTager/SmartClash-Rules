@@ -2131,6 +2131,18 @@ payload:
   - 'success.15five.com'
   - 'status.15five.com'
   - 'trust.15five.com'
+  # Betterworks AI first-party application hosts: https://support.betterworks.com/hc/en-us/articles/360055349752-Safelisting
+  - 'www.betterworks.com'
+  - 'support.betterworks.com'
+  - 'app.betterworks.com'
+  - 'eu.betterworks.com'
+  - 'engage.betterworks.com'
+  - 'engage-eu.betterworks.com'
+  - 'engage-web.betterworks.com'
+  - 'engage-insights.betterworks.com'
+  - 'engage-api.betterworks.com'
+  - 'engage-api-insights.betterworks.com'
+  - 'engage-api-auth.betterworks.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
