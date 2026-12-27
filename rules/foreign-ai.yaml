@@ -2761,6 +2761,10 @@ payload:
   - 'api2.speechace.com'
   - 'api4.speechace.com'
   - 'api5.speechace.com'
+  # Language Confidence AI API access: https://docs.languageconfidence.ai/docs/guides/api-key-access
+  - 'languageconfidence.ai'
+  - 'docs.languageconfidence.ai'
+  - 'portal.languageconfidence.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
