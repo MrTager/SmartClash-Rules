@@ -2174,6 +2174,17 @@ payload:
   - 'orgvue.ap-southeast-2.concentra.io'
   - 'orgvue.eu-west-1.concentra.io'
   - 'orgvue.us-east-1.concentra.io'
+  # Qualtrics XM AI and selected official API datacenter hosts: https://developer-docs.qualtrics.com/docs/public-api/instructions/base-url-and-datacenter-ids/
+  - 'qualtrics.com'
+  - 'www.qualtrics.com'
+  - 'api.qualtrics.com'
+  - 'developer-docs.qualtrics.com'
+  - 'developer.qualtrics.com'
+  - 'community.qualtrics.com'
+  - 'ca1.qualtrics.com'
+  - 'co1.qualtrics.com'
+  - 'iad1.qualtrics.com'
+  - 'yul1.qualtrics.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
