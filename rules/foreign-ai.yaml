@@ -2053,6 +2053,14 @@ payload:
   - 'oauth.employmenthero.com'
   - 'mcp.employmenthero.com'
   - 'help.employmenthero.com'
+  # Dayforce AI Assistant and documented production API hosts: https://help.dayforce.com/r/getting-started/Dayforce-AI-Assistant ; https://help.dayforce.com/r/documents/Dayforce-RESTful-Web-Services-Developer-Guide/Integrate-with-the-REST-Service
+  - 'dayforce.com'
+  - 'www.dayforce.com'
+  - 'help.dayforce.com'
+  - 'developers.dayforce.com'
+  - 'devcommunity.dayforce.com'
+  - 'www.dayforcehcm.com'
+  - 'dfid.dayforcehcm.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
