@@ -1098,6 +1098,11 @@ payload:
   - 'changelog.tomorro.com'
   - 'private.tomorro.com'
   - 'export.tomorro.com'
+  # LawDroid legal AI products (official product navigation: https://lawdroid.com/contact-support/ ; https://citecheck.ai/)
+  - 'lawdroid.com'
+  - 'lawanswers.ai'
+  - 'legalinfoassistant.com'
+  - 'citecheck.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
