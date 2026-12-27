@@ -1285,6 +1285,17 @@ payload:
   - 'trust.attention.com'
   - 'app.attention.tech'
   - 'api.attention.tech'
+  # Amplemarket Duo AI and public MCP/REST: https://www.amplemarket.com/integrations/mcp-model-context-protocol
+  - 'amplemarket.com'
+  - 'www.amplemarket.com'
+  - 'app.amplemarket.com'
+  - 'api.amplemarket.com'
+  - 'mcp.amplemarket.com'
+  - 'docs.amplemarket.com'
+  - 'knowledge.amplemarket.com'
+  - 'status.amplemarket.com'
+  - 'trust.amplemarket.com'
+  - 'feedback.amplemarket.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
