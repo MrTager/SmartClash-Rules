@@ -1830,6 +1830,11 @@ payload:
   - 'hirespot.co'
   - 'www.hirespot.co'
   - 'app.hirespot.co'
+  # Kalent AI sourcing and MCP official domains https://kalent.ai/mcp https://docs.kalent.ai/introduction https://data.kalent.ai/api
+  - 'kalent.ai'
+  - 'app.kalent.ai'
+  - 'docs.kalent.ai'
+  - 'data.kalent.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
