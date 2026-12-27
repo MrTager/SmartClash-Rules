@@ -2235,6 +2235,12 @@ payload:
   - 'apidocs.myworkboard.com'
   - 'support.myworkboard.com'
   - 'workboard.statuspage.io'
+  # Engagedly Marissa AI: https://engagedly.com/artificial-intelligence/ ; https://engagedly.github.io/api-docs/guides.html
+  - 'engagedly.com'
+  - 'app.engagedly.com'
+  - 'help.engagedly.com'
+  - 'api.engagedly.com'
+  - 'engagedly.github.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
