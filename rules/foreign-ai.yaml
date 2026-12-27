@@ -2745,6 +2745,9 @@ payload:
   - 'forum.lingq.com'
   # Promova AI tutor: https://promova.com/page/ai-tutor
   - 'promova.com'
+  # SmallTalk2Me AI language practice: https://smalltalk2.me/about
+  - 'smalltalk2.me'
+  - 'app.smalltalk2.me'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
