@@ -1846,6 +1846,14 @@ payload:
   - 'r.my.jobin.cloud'
   - 'docs.jobin.cloud'
   - 'mcp.jobin.cloud'
+  # Kula AI-native ATS and documented API, MCP and support https://www.kula.ai/ https://developers.kula.ai/docs/getting-started/overview https://developers.kula.ai/docs/mcp https://support.kula.ai/articles/6774010914-setting-up-your-public-career-page
+  - 'kula.ai'
+  - 'www.kula.ai'
+  - 'api.kula.ai'
+  - 'mcp.kula.ai'
+  - 'developers.kula.ai'
+  - 'support.kula.ai'
+  - 'careers.kula.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
