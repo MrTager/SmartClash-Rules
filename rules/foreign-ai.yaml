@@ -1622,6 +1622,14 @@ payload:
   - 'app.loxo.co'
   - 'help.loxo.co'
   - 'loxo.readme.io'
+  # Findem AI studio, application and support: https://www.findem.ai/platform
+  - 'findem.ai'
+  - 'www.findem.ai'
+  - 'studio.findem.ai'
+  - 'matches.findem.ai'
+  - 'app-next.findem.io'
+  - 'trust.findem.ai'
+  - 'findem.zendesk.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
