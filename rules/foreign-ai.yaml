@@ -1315,6 +1315,14 @@ payload:
   - 'mcp.cognism.com'
   - 'trust.cognism.com'
   - 'cognism-production.eu.auth0.com'
+  # Wiza AI research and public MCP/REST: https://mcp.wiza.co/usage.html
+  - 'wiza.co'
+  - 'docs.wiza.co'
+  - 'mcp.wiza.co'
+  - 'help.wiza.co'
+  - 'trust.wiza.co'
+  - 'status.wiza.co'
+  - 'feedback.wiza.co'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
