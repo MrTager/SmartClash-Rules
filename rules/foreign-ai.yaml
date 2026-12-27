@@ -2104,6 +2104,20 @@ payload:
   - 'api.latticehq.com'
   - 'api-auth.latticehq.com'
   - 'university.lattice.com'
+  # Culture Amp AI Coach first-party regional hosts: https://support.cultureamp.com/en/articles/7048516-add-culture-amp-to-your-allow-list
+  - 'www.cultureamp.com'
+  - 'support.cultureamp.com'
+  - 'docs.api.cultureamp.com'
+  - 'api.cultureamp.com'
+  - 'id.cultureamp.com'
+  - 'identity.cultureamp.com'
+  - 'identity.eu.cultureamp.com'
+  - 'identity.au.cultureamp.com'
+  - 'assets.cultureamp.com'
+  - 'frontend-app.usw2.prod-us.cultureamp-cdn.com'
+  - 'frontend-app.euw1.prod-eu.cultureamp-cdn.com'
+  - 'frontend-app.ase2.prod-au.cultureamp-cdn.com'
+  - 'status.cultureamp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
