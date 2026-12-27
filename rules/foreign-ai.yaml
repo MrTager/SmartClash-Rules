@@ -1218,6 +1218,17 @@ payload:
   - 'status.clay.com'
   - 'privacy.clay.com'
   - 'agent-docs.clay.com'
+  # ZoomInfo GTM AI and public MCP: https://docs.gtm.ai/docs/connect-to-zoominfo-mcp
+  - 'gtm.ai'
+  - 'docs.gtm.ai'
+  - 'www.zoominfo.com'
+  - 'signup.zoominfo.com'
+  - 'gtm-studio.zoominfo.com'
+  - 'developer.zoominfo.com'
+  - 'docs.zoominfo.com'
+  - 'api.zoominfo.com'
+  - 'mcp.zoominfo.com'
+  - 'status.zoominfo.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
