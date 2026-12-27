@@ -1541,6 +1541,16 @@ payload:
   - 'app.eightfold-wu.ai'
   - 'app.eightfold-ap.ai'
   - 'app.eightfold-ca.ai'
+  # Ashby AI Assistant, hosted MCP and developer API: https://docs.ashbyhq.com/ashby-mcp-server-beta
+  - 'ashbyhq.com'
+  - 'www.ashbyhq.com'
+  - 'app.ashbyhq.com'
+  - 'mcp.ashbyhq.com'
+  - 'api.ashbyhq.com'
+  - 'developers.ashbyhq.com'
+  - 'docs.ashbyhq.com'
+  - 'academy.ashbyhq.com'
+  - 'status.ashbyhq.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
