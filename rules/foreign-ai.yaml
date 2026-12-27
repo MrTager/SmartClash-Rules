@@ -2266,6 +2266,17 @@ payload:
   - 'app.helloezra.com'
   - 'experience.helloezra.com'
   - 'get.helloezra.com'
+  # Torch Spark AI: https://help.torch.io/docs/spark-ai/ ; https://help.torch.io/docs/ip-and-url-allowlist/
+  - 'torch.io'
+  - 'app.torch.io'
+  - 'admin.torch.io'
+  - 'api.prod.torch.io'
+  - 'api.torch.io'
+  - 'assessment.torch.io'
+  - 'coaching.torch.io'
+  - 'insights.torch.io'
+  - 'help.torch.io'
+  - 'coaches.torch.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
