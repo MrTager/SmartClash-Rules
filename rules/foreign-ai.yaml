@@ -2876,6 +2876,10 @@ payload:
   - 'app.feedbackfruits.com'
   - 'help.feedbackfruits.com'
   - 'status.feedbackfruits.com'
+  # Scribo Learning AI writing and documented Literatu migration: https://www.scribolearning.com/blog/news/rebranding
+  - 'www.scribolearning.com'
+  - 'app.scribolearning.com'
+  - 'www.literatu.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
