@@ -2698,6 +2698,12 @@ payload:
   - 'help.elsaspeak.com'
   - 'business-help.elsaspeak.com'
   - 'school-help.elsaspeak.com'
+  # Univerbal AI tutor: https://www.univerbal.app/ (official web and blog links)
+  - 'www.univerbal.app'
+  - 'blog.univerbal.app'
+  - 'go.univerbal.app'
+  - 'chat.univerbal.app'
+  - 'unvrbl.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
