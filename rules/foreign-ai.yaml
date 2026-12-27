@@ -1087,6 +1087,17 @@ payload:
   - 'www.luminance.com'
   - 'api.luminance.com'
   - 'trust.luminance.com'
+  # Tomorro Oro AI (official app/API docs and MCP document download domains: https://help.tomorro.com/en/articles/11850023-graphql-api-documentation ; https://help.tomorro.com/fr/articles/14700985-installation-et-connexion-du-mcp-tomorro)
+  - 'tomorro.com'
+  - 'www.tomorro.com'
+  - 'app.tomorro.com'
+  - 'api.tomorro.com'
+  - 'help.tomorro.com'
+  - 'alpha.developer.tomorro.com'
+  - 'developers.tomorro.com'
+  - 'changelog.tomorro.com'
+  - 'private.tomorro.com'
+  - 'export.tomorro.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
