@@ -1323,6 +1323,13 @@ payload:
   - 'trust.wiza.co'
   - 'status.wiza.co'
   - 'feedback.wiza.co'
+  # AiSDR Ami AI and official MCP beta: https://help.aisdr.com/articles/7297679794-how-to-connect-your-ai-assistant-to-aisdr-via-mcp
+  - 'aisdr.com'
+  - 'app.aisdr.com'
+  - 'api.aisdr.com'
+  - 'help.aisdr.com'
+  - 'trust.aisdr.com'
+  - 'status.aisdr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
