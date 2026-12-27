@@ -2809,6 +2809,12 @@ payload:
   # Studygenie AI tutor: https://studygenie.io/ai-tutor
   - 'studygenie.io'
   - 'app.studygenie.io'
+  # QuestionWell AI educational tools: https://questionwell.org/product
+  - 'questionwell.org'
+  - 'www.questionwell.org'
+  - 'app.questionwell.org'
+  - 'questionwell.ai'
+  - 'app.questionwell.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
