@@ -2871,6 +2871,11 @@ payload:
   # Twee official AI lesson tools and app: https://twee.com/
   - 'twee.com'
   - 'app.twee.com'
+  # FeedbackFruits AI feedback and standalone platform: https://feedbackfruits.com/solutions/automated-feedback
+  - 'feedbackfruits.com'
+  - 'app.feedbackfruits.com'
+  - 'help.feedbackfruits.com'
+  - 'status.feedbackfruits.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
