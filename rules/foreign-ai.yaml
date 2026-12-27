@@ -1630,6 +1630,17 @@ payload:
   - 'app-next.findem.io'
   - 'trust.findem.ai'
   - 'findem.zendesk.com'
+  # Juicebox AI recruiting and MCP: https://docs.juicebox.ai/juicebox-mcp
+  - 'juicebox.ai'
+  - 'www.juicebox.ai'
+  - 'app.juicebox.ai'
+  - 'docs.juicebox.ai'
+  - 'mcp.juicebox.ai'
+  - 'help.juicebox.work'
+  - 'docs.juicebox.work'
+  - 'info.juicebox.ai'
+  - 'trust.juicebox.ai'
+  - 'juicebox-ai.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
