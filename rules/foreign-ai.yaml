@@ -2555,6 +2555,12 @@ payload:
   - 'www.knowt.com'
   - 'knowt.io'
   - 'help.knowt.com'
+  # StudyFetch Sparky AI learning: https://www.studyfetch.com/features/chat ; https://trust.studyfetch.com/ ; https://status.studyfetch.com/
+  - 'studyfetch.com'
+  - 'www.studyfetch.com'
+  - 'sso.studyfetch.com'
+  - 'trust.studyfetch.com'
+  - 'status.studyfetch.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
