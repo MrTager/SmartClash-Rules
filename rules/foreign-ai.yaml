@@ -2550,6 +2550,11 @@ payload:
   - 'static.mentimeter.com'
   - 'images.mentimeter.com'
   - 'images-us.mentimeter.com'
+  # Knowt Kai AI learning: https://knowt.com/ ; https://help.knowt.com/en/articles/10298121-knowt-is-blocked-or-not-loading
+  - 'knowt.com'
+  - 'www.knowt.com'
+  - 'knowt.io'
+  - 'help.knowt.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
