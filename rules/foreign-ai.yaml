@@ -2124,6 +2124,13 @@ payload:
   - 'help.leapsome.com'
   - 'api.leapsome.com'
   - 'site.leapsome.com'
+  # 15Five Amaya AI and MCP production hosts: https://success.15five.com/hc/en-us/articles/56696529866651-15Five-MCP-Feature-Overview
+  - '15five.com'
+  - 'www.15five.com'
+  - 'my.15five.com'
+  - 'success.15five.com'
+  - 'status.15five.com'
+  - 'trust.15five.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
