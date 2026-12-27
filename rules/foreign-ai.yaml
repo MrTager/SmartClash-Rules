@@ -1681,6 +1681,12 @@ payload:
   - 'app.humanly.io'
   - 'app.teamable.com'
   - 'support.teamable.com'
+  # Pinpoint AI recruiting and developer MCP: https://www.pinpointhq.com/pinpoint-ai ; https://developers.pinpointhq.com/docs/mcp
+  - 'pinpointhq.com'
+  - 'www.pinpointhq.com'
+  - 'developers.pinpointhq.com'
+  - 'app.pinpointhq.com'
+  - 'help.pinpoint.support'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
