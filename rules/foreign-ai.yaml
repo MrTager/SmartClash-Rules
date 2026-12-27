@@ -1839,6 +1839,13 @@ payload:
   - 'www.vincere.io'
   - 'help.vincere.io'
   - 'api-portal.vincere.io'
+  # Jobin AI and official login, API and MCP domains https://www.jobin.cloud/features/mcp/ https://docs.jobin.cloud/jobin-mcp https://docs.jobin.cloud/api-reference/requests-and-responses
+  - 'jobin.cloud'
+  - 'www.jobin.cloud'
+  - 'my.jobin.cloud'
+  - 'r.my.jobin.cloud'
+  - 'docs.jobin.cloud'
+  - 'mcp.jobin.cloud'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
