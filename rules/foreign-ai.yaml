@@ -2084,6 +2084,14 @@ payload:
   - 'www.paycom.com'
   - 'paycomonline.net'
   - 'www.paycomonline.net'
+  # UKG Bryte Workforce AI and official developer/auth/status hosts: https://www.ukg.com/products/ukg-workforce-ai ; https://developer.ukg.com/proplatform/reference/post_oauth-token
+  - 'ukg.com'
+  - 'www.ukg.com'
+  - 'developer.ukg.com'
+  - 'community.ukg.com'
+  - 'marketplace.ukg.com'
+  - 'welcome-us.ukg.net'
+  - 'ukgprostatus.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
