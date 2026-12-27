@@ -2891,6 +2891,10 @@ payload:
   - 'edlight.com'
   - 'www.edlight.com'
   - 'app.edlight.com'
+  # Flashka AI study agent and first-party help: https://www.flashka.ai/home/ai-agent ; https://changelog.flashka.ai/en/help/articles/9850041-what-are-ai-credits
+  - 'flashka.ai'
+  - 'www.flashka.ai'
+  - 'changelog.flashka.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
