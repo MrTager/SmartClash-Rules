@@ -1050,6 +1050,12 @@ payload:
   - 'r3.cloud.yellow.ai'
   - 'r4.cloud.yellow.ai'
   - 'r5.cloud.yellow.ai'
+  # Haptik (official conversational AI, Web SDK and staging API: https://docs.haptik.ai/web-sdk/how-to-deploy-a-logged-in-bot-on-my-website ; https://docs.haptik.ai/bot-as-an-api/how-to-createupdate-a-haptik-user-using-api)
+  - 'haptik.ai'
+  - 'www.haptik.ai'
+  - 'docs.haptik.ai'
+  - 'toolassets.haptikapi.com'
+  - 'staging-messenger.haptikapi.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
