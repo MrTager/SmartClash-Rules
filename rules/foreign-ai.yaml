@@ -1660,6 +1660,11 @@ payload:
   - 'login.phenom.com'
   - 'community.phenom.com'
   - 'trust.phenom.com'
+  # Gloat renamed Synq; current site and legacy redirects: https://synq.ai/blog/gloat-is-now-synq
+  - 'gloat.com'
+  - 'www.gloat.com'
+  - 'synq.ai'
+  - 'trust.synq.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
