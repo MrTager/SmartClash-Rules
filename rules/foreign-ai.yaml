@@ -2765,6 +2765,10 @@ payload:
   - 'languageconfidence.ai'
   - 'docs.languageconfidence.ai'
   - 'portal.languageconfidence.ai'
+  # EnglishCentral MiMi AI: https://www.englishcentral.com/support/faq
+  - 'englishcentral.com'
+  - 'www.englishcentral.com'
+  - 'solutions.englishcentral.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
