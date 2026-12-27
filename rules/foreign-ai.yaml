@@ -1692,6 +1692,16 @@ payload:
   - 'help.sapia.ai'
   - 'developer.sapia.ai'
   - 'content.sapia.ai'
+  # Workable AI agents, recruitment and job-search MCP: https://help.workable.com/hc/en-us/articles/39415735712407-Using-the-Workable-MCP-server-to-connect-to-AI-assistant ; https://jobseekers.workable.com/hc/en-us/articles/43637501729303-Using-the-Jobs-by-Workable-MCP-server-to-connect-to-AI-assistant
+  - 'workable.com'
+  - 'www.workable.com'
+  - 'help.workable.com'
+  - 'resources.workable.com'
+  - 'mcp.workable.com'
+  - 'jobs.workable.com'
+  - 'jobseekers.workable.com'
+  - 'workable.readme.io'
+  - 'workable.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
