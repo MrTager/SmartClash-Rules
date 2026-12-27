@@ -1775,6 +1775,11 @@ payload:
   - 'platform.pitchme.co'
   - 'blog.pitchme.co'
   - 'status.pitchme.co'
+  # Skima AI recruitment platform, sign-in and documentation https://skima.ai/ https://docs.skima.ai/docs/Settings
+  - 'skima.ai'
+  - 'www.skima.ai'
+  - 'app.skima.ai'
+  - 'docs.skima.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
