@@ -1476,6 +1476,9 @@ payload:
   - 'support.pipedrive.com'
   - 'learn.pipedrive.com'
   - 'status.pipedrive.com'
+  # Chewie agentic sales platform and sign-in: https://usechewie.ai/
+  - 'usechewie.ai'
+  - 'raven.leadiq.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
