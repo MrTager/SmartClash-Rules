@@ -2868,6 +2868,9 @@ payload:
   # GradeWithAI official AI grading and sign-in: https://www.gradewithai.com/
   - 'gradewithai.com'
   - 'www.gradewithai.com'
+  # Twee official AI lesson tools and app: https://twee.com/
+  - 'twee.com'
+  - 'app.twee.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
