@@ -1131,6 +1131,11 @@ payload:
   - 'apius.sandbox.athennian.com'
   - 'apime.sandbox.athennian.com'
   - 'apieu.sandbox.athennian.com'
+  # Appara legal AI (official portal, current login and help: https://appara.ai/privacy-policy ; https://appara.ai/ ; https://help.appara.ai/en/)
+  - 'appara.ai'
+  - 'app.appara.ai'
+  - 'app2.appara.ai'
+  - 'help.appara.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
