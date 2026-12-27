@@ -2836,6 +2836,9 @@ payload:
   # to teach AI lesson planning: https://to-teach.ai/help/en
   - 'to-teach.ai'
   - 'www.to-teach.ai'
+  # fobizz AI tools for educators: https://fobizz.com/en/the-fobizz-tools-for-schools-and-teaching/
+  - 'fobizz.com'
+  - 'app.fobizz.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
