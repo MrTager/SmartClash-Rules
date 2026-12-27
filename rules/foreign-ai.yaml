@@ -1897,6 +1897,10 @@ payload:
   - 'careers.jobvite.com'
   - 'jobs.jobvite.com'
   - 'status.jobvite.com'
+  # Censia AI workforce intelligence and official developer portal https://www.censia.com/technology/ https://developer.censia.com/censia-apis/list/talent-intelligence https://pages.censia.com/
+  - 'www.censia.com'
+  - 'developer.censia.com'
+  - 'pages.censia.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
