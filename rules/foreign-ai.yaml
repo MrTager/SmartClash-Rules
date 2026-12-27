@@ -2954,6 +2954,14 @@ payload:
   - 'eu.platform.reducto.ai'
   - 'au.platform.reducto.ai'
   - 'api.workflows.reducto.ai'
+  # Extend official document AI Studio and regional SaaS APIs: https://docs.extend.ai/security/deployment-options
+  - 'extend.ai'
+  - 'www.extend.ai'
+  - 'docs.extend.ai'
+  - 'dashboard.extend.ai'
+  - 'api.extend.ai'
+  - 'api.us2.extend.app'
+  - 'api.eu1.extend.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
