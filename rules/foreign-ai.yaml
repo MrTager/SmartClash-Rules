@@ -2793,6 +2793,9 @@ payload:
   - 'remnote.com'
   - 'www.remnote.com'
   - 'help.remnote.com'
+  # Knowunity AI tutor: https://knowunity.de/ai-tutor
+  - 'knowunity.com'
+  - 'knowunity.de'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
