@@ -1665,6 +1665,16 @@ payload:
   - 'www.gloat.com'
   - 'synq.ai'
   - 'trust.synq.ai'
+  # Fountain AI Cue/Orchestra and current unified API: https://developer.fountain.com/reference/authentication
+  - 'fountain.com'
+  - 'www.fountain.com'
+  - 'cue.fountain.com'
+  - 'run.fountain.com'
+  - 'developer.fountain.com'
+  - 'services.fountain.com'
+  - 'support.fountain.com'
+  - 'status.fountain.com'
+  - 'trust.fountain.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
