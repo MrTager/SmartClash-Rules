@@ -1427,6 +1427,12 @@ payload:
   - 'developer.saleshandy.com'
   - 'docs.saleshandy.com'
   - 'trust.saleshandy.com'
+  # 11x Alice / Julian AI agents; official login links https://www.11x.ai/ and https://docs.11x.ai/
+  - '11x.ai'
+  - 'www.11x.ai'
+  - 'alice.11x.ai'
+  - 'julian.11x.ai'
+  - 'docs.11x.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
