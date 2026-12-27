@@ -2634,6 +2634,18 @@ payload:
   - 'help.vevox.com'
   - 'status.vevox.com'
   - 'vevox.app'
+  # Poll Everywhere 2.0 AI polls and documented classic and current hosts: https://support.polleverywhere.com/pe2/create-polls-with-or-without-ai
+  - 'polleverywhere.com'
+  - 'www.polleverywhere.com'
+  - 'app.polleverywhere.com'
+  - 'support.polleverywhere.com'
+  - 'landing.polleverywhere.com'
+  - 'blog.polleverywhere.com'
+  - 'viz.polleverywhere.com'
+  - 'pollev.com'
+  - 'pe.app'
+  - 'pollev-embeds.com'
+  - 'pollev-status.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
