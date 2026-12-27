@@ -1558,6 +1558,16 @@ payload:
   - 'help.hireez.com'
   - 'academy.hireez.com'
   - 'status.hireez.com'
+  # Beamery AI platform, production sign-in and public API: https://beamery.com/mcp
+  - 'beamery.com'
+  - 'www.beamery.com'
+  - 'beamery.eu'
+  - 'login.beamery.com'
+  - 'login.beamery.eu'
+  - 'api.beamery.com'
+  - 'frontier.beamery.com'
+  - 'support.beamery.com'
+  - 'trust.beamery.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
