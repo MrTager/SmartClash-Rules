@@ -1826,6 +1826,10 @@ payload:
   - 'www.dover.com'
   - 'app.dover.com'
   - 'docs.dover.com'
+  # Hirespot Spotter AI recruiting and MCP official domains https://www.hirespot.co/terms-of-service https://www.hirespot.co/mcp
+  - 'hirespot.co'
+  - 'www.hirespot.co'
+  - 'app.hirespot.co'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
