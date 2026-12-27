@@ -2714,6 +2714,10 @@ payload:
   # Langotalk AI tutor: https://www.langotalk.org/download
   - 'langotalk.org'
   - 'www.langotalk.org'
+  # Fluently AI tutor: https://getfluently.app/about and https://app.getfluently.app/
+  - 'getfluently.app'
+  - 'www.getfluently.app'
+  - 'app.getfluently.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
