@@ -1862,6 +1862,11 @@ payload:
   - 'support.hireology.com'
   - 'trust.hireology.com'
   - 'status.hireology.com'
+  # Yardstick AI recruiting, portal and hosted MCP https://yardstick.team/mcp https://yardstick.team/ats-for-humans-and-agents
+  - 'yardstick.team'
+  - 'www.yardstick.team'
+  - 'api.yardstick.team'
+  - 'portal.yardstick.team'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
