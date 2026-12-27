@@ -2202,6 +2202,11 @@ payload:
   - 'developer.perceptyx.com'
   - 'status.us.perceptyx.com'
   - 'status.eu.perceptyx.com'
+  # WorkTango Coach: https://www.worktango.com/worktango-coach ; https://www.worktango.com/login
+  - 'worktango.com'
+  - 'www.worktango.com'
+  - 'app.worktango.com'
+  - 'support.worktango.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
