@@ -2118,6 +2118,12 @@ payload:
   - 'frontend-app.euw1.prod-eu.cultureamp-cdn.com'
   - 'frontend-app.ase2.prod-au.cultureamp-cdn.com'
   - 'status.cultureamp.com'
+  # Leapsome Leapy AI and MCP production hosts: https://help.leapsome.com/hc/en-us/articles/37637705235229-Leapsome-MCP-Model-Context-Protocol
+  - 'leapsome.com'
+  - 'www.leapsome.com'
+  - 'help.leapsome.com'
+  - 'api.leapsome.com'
+  - 'site.leapsome.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
