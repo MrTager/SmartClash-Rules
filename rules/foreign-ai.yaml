@@ -1483,6 +1483,9 @@ payload:
   - 'mcp.hubspot.com'
   # Salesforce Agentforce API and hosted MCP: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/server-urls.html
   - 'api.salesforce.com'
+  # Freshworks Freddy AI developer MCP and dedicated AI support: https://developers.freshworks.com/docs/agentic-dev-tools/mcp-server/
+  - 'mcp.freshworks.dev'
+  - 'freddyaisupport.freshworks.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
