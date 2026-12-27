@@ -2070,6 +2070,15 @@ payload:
   - 'developer.paychex.com'
   - 'api.paychex.com'
   - 'marketplace.paychex.com'
+  # Paycor WISE AI and official production hosts: https://www.paycor.com/hcm-software/intelligent-hcm/wise/ ; https://developers.paycor.com/guides ; https://www.paycor.com/services-support/
+  - 'paycor.com'
+  - 'www.paycor.com'
+  - 'hcm.paycor.com'
+  - 'secure.paycor.com'
+  - 'developers.paycor.com'
+  - 'apis.paycor.com'
+  - 'support.paycor.com'
+  - 'knowledge.paycor.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
