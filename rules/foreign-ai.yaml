@@ -1647,6 +1647,11 @@ payload:
   - 'support.textio.com'
   - 'get.textio.com'
   - 'learn.textio.com'
+  # Lavalier AI interview intelligence: https://lavalier.ai/
+  - 'lavalier.ai'
+  - 'app.lavalier.ai'
+  - 'get.lavalier.ai'
+  - 'support.lavalier.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
