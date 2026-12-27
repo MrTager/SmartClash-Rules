@@ -2830,6 +2830,9 @@ payload:
   # Planit Teachers AI planning: https://planitteachers.ai/about
   - 'planitteachers.ai'
   - 'www.planitteachers.ai'
+  # LessonUp AI educator tools: https://help.lessonup.com/en/articles/11406745-the-ai-tools-in-lessonup
+  - 'www.lessonup.com'
+  - 'help.lessonup.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
