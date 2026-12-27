@@ -1816,6 +1816,11 @@ payload:
   - 'amazinghiring.com'
   - 'search.amazinghiring.com'
   - 'help.amazinghiring.com'
+  # Draup enterprise agentic AI official site, platform and MCP https://draup.com/terms-of-use https://draup.com/talent/data/model-context-protocol
+  - 'draup.com'
+  - 'www.draup.com'
+  - 'platform.draup.com'
+  - 'mcp.draup.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
