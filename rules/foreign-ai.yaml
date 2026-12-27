@@ -2318,6 +2318,17 @@ payload:
   - 'sigmasupport.schoox.com'
   - 'community.schoox.com'
   - 'status.schoox.com'
+  # Absorb Aura AI and regional production integration API: https://support.absorblms.com/hc/en-us/articles/222482188-Getting-Started-with-the-Absorb-Integration-API; tenant-specific MCP addresses excluded.
+  - 'absorblms.com'
+  - 'www.absorblms.com'
+  - 'www.absorbai.com'
+  - 'support.absorblms.com'
+  - 'docs.myabsorb.com'
+  - 'rest.myabsorb.com'
+  - 'rest.myabsorb.ca'
+  - 'rest.myabsorb.eu'
+  - 'rest.myabsorb.com.au'
+  - 'status.absorblms.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
