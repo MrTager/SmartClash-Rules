@@ -1755,6 +1755,15 @@ payload:
   - 'app.getscout.ai'
   - 'docs.getscout.ai'
   - 'policies.getscout.ai'
+  # Breezy Intelligence, MCP and documented API: https://breezy.hr/resources/breezy-updates/mcp-server ; https://developer.breezy.hr/reference/overview
+  - 'breezy.hr'
+  - 'marketing.breezy.hr'
+  - 'app.breezy.hr'
+  - 'help.breezy.hr'
+  - 'developer.breezy.hr'
+  - 'api.breezy.hr'
+  - 'mcp.breezy.hr'
+  - 'status.breezy.hr'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
