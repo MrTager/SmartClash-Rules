@@ -2277,6 +2277,22 @@ payload:
   - 'insights.torch.io'
   - 'help.torch.io'
   - 'coaches.torch.io'
+  # Degreed Maestro AI: https://degreed.com/experience/degreed-maestro/ ; https://developer.degreed.com/docs/getting-started-with-the-api ; https://degreed.zendesk.com/hc/de-de/articles/24197938605724
+  - 'degreed.com'
+  - 'degreed.ai'
+  - 'degreed.app'
+  - 'eu.degreed.com'
+  - 'ca.degreed.com'
+  - 'api.degreed.com'
+  - 'api.eu.degreed.com'
+  - 'api.ca.degreed.com'
+  - 'developer.degreed.com'
+  - 'degreed.zendesk.com'
+  - 'integrations.degreed.com'
+  - 'img.degreed.com'
+  - 'usprod.degreedcdn.com'
+  - 'euprod.degreedcdn.com'
+  - 'caprod.degreedcdn.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
