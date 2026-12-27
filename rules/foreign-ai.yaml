@@ -1939,6 +1939,15 @@ payload:
   - 'help.bamboohr.com'
   - 'status.bamboohr.com'
   - 'trust.bamboohr.com'
+  # Rippling AI public platform and MCP: https://developer.rippling.com/documentation/rippling-platform/mcp-gateway/unified-mcp
+  - 'rippling.com'
+  - 'www.rippling.com'
+  - 'app.rippling.com'
+  - 'developer.rippling.com'
+  - 'help.rippling.com'
+  - 'status.rippling.com'
+  - 'rest.ripplingapis.com'
+  - 'mcpgateway.rippling.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
