@@ -1800,6 +1800,14 @@ payload:
   - 'freshtalent.ai'
   - 'api.freshtalent.ai'
   - 'docs.freshtalent.ai'
+  # Pin AI recruiting official site, app, docs, MCP, trust and status https://www.pin.com/mcp/ https://docs.pin.com/pin-mcp
+  - 'pin.com'
+  - 'www.pin.com'
+  - 'app.pin.com'
+  - 'docs.pin.com'
+  - 'mcp.pin.com'
+  - 'trust.pin.com'
+  - 'status.pin.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
