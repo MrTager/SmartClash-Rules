@@ -2226,6 +2226,15 @@ payload:
   - 'www.trakstar.com'
   - 'app.trakstar.com'
   - 'support.perform.trakstar.com'
+  # WorkBoardAI: https://www.workboard.com/resources/product-updates/gen2-ai-agents ; https://www.workboard.com/developer
+  - 'workboard.com'
+  - 'www.workboard.com'
+  - 'myworkboard.com'
+  - 'www.myworkboard.com'
+  - 'agents.myworkboard.com'
+  - 'apidocs.myworkboard.com'
+  - 'support.myworkboard.com'
+  - 'workboard.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
