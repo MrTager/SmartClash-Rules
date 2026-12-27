@@ -1525,6 +1525,22 @@ payload:
   - 'readme.paradox.ai'
   - 'api.paradox.ai'
   - 'api.eu1.paradox.ai'
+  # Eightfold AI production MCP, OAuth and API: https://docs.eightfold.ai/en_US/mcp/eightfold-mcp-overview
+  - 'eightfold.ai'
+  - 'docs.eightfold.ai'
+  - 'apidocs.eightfold.ai'
+  - 'api.eightfold.ai'
+  - 'apiv2.eightfold.ai'
+  - 'mcp.eightfold.ai'
+  - 'mcp.eightfold-eu.ai'
+  - 'mcp.eightfold-wu.ai'
+  - 'mcp.eightfold-ap.ai'
+  - 'mcp.eightfold-ca.ai'
+  - 'app.eightfold.ai'
+  - 'app.eightfold-eu.ai'
+  - 'app.eightfold-wu.ai'
+  - 'app.eightfold-ap.ai'
+  - 'app.eightfold-ca.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
