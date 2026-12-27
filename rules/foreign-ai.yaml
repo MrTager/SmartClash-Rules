@@ -1172,6 +1172,18 @@ payload:
   - 'status.gong.io'
   - 'academy.gong.io'
   - 'visioneers.gong.io'
+  # Salesloft / Clari AI (combined brand; retained Copilot API): https://www.salesloft.com/clari-salesloft-merger
+  - 'www.salesloft.com'
+  - 'app.salesloft.com'
+  - 'accounts.salesloft.com'
+  - 'api.salesloft.com'
+  - 'developers.salesloft.com'
+  - 'help.salesloft.com'
+  - 'status.salesloft.com'
+  - 'app.clari.com'
+  - 'copilot.clari.com'
+  - 'api-doc.copilot.clari.com'
+  - 'rest-api.copilot.clari.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
