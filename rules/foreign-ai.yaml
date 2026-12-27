@@ -2779,6 +2779,10 @@ payload:
   # Studley AI study tools: https://www.studley.ai/
   - 'studley.ai'
   - 'www.studley.ai'
+  # MathGPT.ai AI tutor: https://www.mathgpt.ai/product/ai-tutor
+  - 'mathgpt.ai'
+  - 'www.mathgpt.ai'
+  - 'app.mathgpt.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
