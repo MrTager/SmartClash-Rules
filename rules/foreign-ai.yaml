@@ -2769,6 +2769,10 @@ payload:
   - 'englishcentral.com'
   - 'www.englishcentral.com'
   - 'solutions.englishcentral.com'
+  # Symbolab AI math learning: https://www.symbolab.com/about
+  - 'symbolab.com'
+  - 'www.symbolab.com'
+  - 'en.symbolab.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
