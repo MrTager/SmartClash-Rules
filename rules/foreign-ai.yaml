@@ -1378,6 +1378,15 @@ payload:
   - 'academy.reply.io'
   - 'status.reply.io'
   - 'trust.reply.io'
+  # Close Chloe AI CRM; official https://close.com/ai and https://developer.close.com/mcp/
+  - 'close.com'
+  - 'www.close.com'
+  - 'app.close.com'
+  - 'api.close.com'
+  - 'mcp.close.com'
+  - 'developer.close.com'
+  - 'help.close.com'
+  - 'status.close.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
