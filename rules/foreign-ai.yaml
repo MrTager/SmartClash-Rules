@@ -1675,6 +1675,12 @@ payload:
   - 'support.fountain.com'
   - 'status.fountain.com'
   - 'trust.fountain.com'
+  # Humanly AI recruiting and Teamable CRM: https://www.humanly.io/
+  - 'humanly.io'
+  - 'www.humanly.io'
+  - 'app.humanly.io'
+  - 'app.teamable.com'
+  - 'support.teamable.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
