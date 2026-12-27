@@ -2916,6 +2916,8 @@ payload:
   # TutorAI official UK AI tutoring and course creation: https://tutorai.me/about-us
   - 'tutorai.me'
   - 'www.tutorai.me'
+  # aiPDF official AI document chat by Lumination: https://aipdf.ai/terms
+  - 'aipdf.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
