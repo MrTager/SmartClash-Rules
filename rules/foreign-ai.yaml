@@ -2457,6 +2457,14 @@ payload:
   - 'whatsnew.learnworlds.com'
   - 'status.learnworlds.com'
   - 'account.learnworlds.com'
+  # Thinkific Thinker AI and official API/MCP hosts: https://developers.thinkific.com/
+  - 'www.thinkific.com'
+  - 'support.thinkific.com'
+  - 'developers.thinkific.com'
+  - 'support.thinkific.dev'
+  - 'api.thinkific.com'
+  - 'mcp.thinkific.com'
+  - 'status.thinkific.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
