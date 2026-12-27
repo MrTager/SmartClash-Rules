@@ -1879,6 +1879,13 @@ payload:
   - 'status.lever.co'
   - 'jobs.lever.co'
   - 'jobs.eu.lever.co'
+  # JazzHR TalentFit, official app, API and help https://www.jazzhr.com/ https://www.resumatorapi.com/v1/ https://www.jazzhr.com/security https://www.employinc.com/wp-content/uploads/2024/11/How-to-Login-to-HireEd-from-JazzHR.pdf
+  - 'jazzhr.com'
+  - 'www.jazzhr.com'
+  - 'app.jazz.co'
+  - 'www.resumatorapi.com'
+  - 'help.jazzhr.com'
+  - 'status.jazzhr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
