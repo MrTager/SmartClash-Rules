@@ -2451,6 +2451,12 @@ payload:
   - 'rise.eu.articulate.com'
   - 'images.articulate.com'
   - 'images.eu.articulate.com'
+  # LearnWorlds AI Assistant / school account and documentation: https://www.learnworlds.com/docs/how-to-create-a-course-with-ai/
+  - 'www.learnworlds.com'
+  - 'support.learnworlds.com'
+  - 'whatsnew.learnworlds.com'
+  - 'status.learnworlds.com'
+  - 'account.learnworlds.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
