@@ -1652,6 +1652,14 @@ payload:
   - 'app.lavalier.ai'
   - 'get.lavalier.ai'
   - 'support.lavalier.ai'
+  # Phenom applied AI, sign-in and public API: https://developer.phenom.com/apiDetail
+  - 'phenom.com'
+  - 'www.phenom.com'
+  - 'developer.phenom.com'
+  - 'api.phenom.com'
+  - 'login.phenom.com'
+  - 'community.phenom.com'
+  - 'trust.phenom.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
