@@ -2918,6 +2918,10 @@ payload:
   - 'www.tutorai.me'
   # aiPDF official AI document chat by Lumination: https://aipdf.ai/terms
   - 'aipdf.ai'
+  # docAnalyzer official document AI, API and service status: https://docanalyzer.ai/docs/connect-with-mcp
+  - 'docanalyzer.ai'
+  - 'api.docanalyzer.ai'
+  - 'status.docanalyzer.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
