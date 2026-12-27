@@ -1886,6 +1886,17 @@ payload:
   - 'www.resumatorapi.com'
   - 'help.jazzhr.com'
   - 'status.jazzhr.com'
+  # Jobvite Talent Fit and official login, API and career services https://help.jobvite.com/s/article/Talent-Fit-in-Jobvite https://help.jobvite.com/s/article/Login-Issues https://careers.jobvite.com/careersite/job_feed_api.html https://status.jobvite.com/
+  - 'jobvite.com'
+  - 'www.jobvite.com'
+  - 'help.jobvite.com'
+  - 'id.jobvite.com'
+  - 'app.jobvite.com'
+  - 'dashboard.app.jobvite.com'
+  - 'api.jobvite.com'
+  - 'careers.jobvite.com'
+  - 'jobs.jobvite.com'
+  - 'status.jobvite.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
