@@ -1038,6 +1038,18 @@ payload:
   - 'boost.elevio.help'
   - 'academy.boost.ai'
   - 'trustcenter.boost.ai'
+  # Yellow.ai (official regional platform and Docs MCP: https://docs.yellow.ai/docs/platform_concepts/channelConfiguration/function-widgets ; https://docs.yellow.ai/docs/nexus/get_started/docs-mcp-server)
+  - 'yellow.ai'
+  - 'www.yellow.ai'
+  - 'docs.yellow.ai'
+  - 'app.yellow.ai'
+  - 'nexus.yellow.ai'
+  - 'cloud.yellow.ai'
+  - 'r1.cloud.yellow.ai'
+  - 'r2.cloud.yellow.ai'
+  - 'r3.cloud.yellow.ai'
+  - 'r4.cloud.yellow.ai'
+  - 'r5.cloud.yellow.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
