@@ -2730,6 +2730,10 @@ payload:
   - 'help.jumpspeak.com'
   # Lingolette AI tutor: https://lingolette.com/
   - 'lingolette.com'
+  # Mondly AI Conversations: https://explore.mondly.com/free-vs-premium
+  - 'www.mondly.com'
+  - 'app.mondly.com'
+  - 'explore.mondly.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
