@@ -1387,6 +1387,14 @@ payload:
   - 'developer.close.com'
   - 'help.close.com'
   - 'status.close.com'
+  # Attio agentic AI CRM; official https://attio.com/ and https://docs.attio.com/mcp/overview
+  - 'attio.com'
+  - 'www.attio.com'
+  - 'app.attio.com'
+  - 'api.attio.com'
+  - 'mcp.attio.com'
+  - 'docs.attio.com'
+  - 'status.attio.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
