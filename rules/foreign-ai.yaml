@@ -1970,6 +1970,12 @@ payload:
   - 'support.personio.de'
   - 'status.personio.de'
   - 'marketplace.personio.com'
+  # Paylocity AI and developer documentation MCP: https://developer.paylocity.com/integrations/v2026-10-20/docs/integration-assistant-mcp
+  - 'www.paylocity.com'
+  - 'developer.paylocity.com'
+  - 'access.paylocity.com'
+  - 'api.paylocity.com'
+  - 'dc1prodgwext.paylocity.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
