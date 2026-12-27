@@ -1918,6 +1918,18 @@ payload:
   - 'api.eu.textkernel.com'
   - 'api.au.textkernel.com'
   - 'home.textkernel.nl'
+  # Lightcast AI analytics and MCP: https://docs.lightcast.io/lc-mcp/docs/mcp-architecture
+  - 'lightcast.io'
+  - 'www.lightcast.io'
+  - 'docs.lightcast.io'
+  - 'docs.lightcast.dev'
+  - 'kb.lightcast.io'
+  - 'status.lightcast.io'
+  - 'analyst.lightcast.io'
+  - 'api.lightcast.io'
+  - 'mcp.ai.api.lightcast.io'
+  - 'auth.emsicloud.com'
+  - 'lens.emsiservices.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
