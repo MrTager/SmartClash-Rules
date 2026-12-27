@@ -1608,6 +1608,14 @@ payload:
   - 'app2.greenhouse.io'
   - 'support.greenhouse.io'
   - 'developers.greenhouse.io'
+  # BrightHire AI recruiting and MCP: https://help.brighthire.ai/en/articles/14808753-brighthire-mcp
+  - 'brighthire.com'
+  - 'www.brighthire.com'
+  - 'brighthire.ai'
+  - 'www.brighthire.ai'
+  - 'app.brighthire.ai'
+  - 'help.brighthire.ai'
+  - 'status.brighthire.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
