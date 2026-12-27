@@ -2194,6 +2194,14 @@ payload:
   - 'trust.medallia.com'
   - 'cdn.medallia.com'
   - 'cdn.appsol.medallia.com'
+  # Perceptyx Anywhere AI and commercial regional hosts: https://perceptyxhelp.freshdesk.com/support/solutions/articles/63000282703-perceptyx-global-tech-specs
+  - 'perceptyx.com'
+  - 'www.perceptyx.com'
+  - 'go.perceptyx.com'
+  - 'eu.perceptyx.com'
+  - 'developer.perceptyx.com'
+  - 'status.us.perceptyx.com'
+  - 'status.eu.perceptyx.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
