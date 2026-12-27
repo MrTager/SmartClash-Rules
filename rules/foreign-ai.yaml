@@ -1867,6 +1867,18 @@ payload:
   - 'www.yardstick.team'
   - 'api.yardstick.team'
   - 'portal.yardstick.team'
+  # Lever AI Talent Fit and official global/EU production hosts https://help.lever.co/s/article/Talent-Fit-in-Lever https://hire.lever.co/developer/documentation https://github.com/lever/postings-api
+  - 'lever.co'
+  - 'www.lever.co'
+  - 'hire.lever.co'
+  - 'hire.eu.lever.co'
+  - 'api.lever.co'
+  - 'api.eu.lever.co'
+  - 'auth.lever.co'
+  - 'help.lever.co'
+  - 'status.lever.co'
+  - 'jobs.lever.co'
+  - 'jobs.eu.lever.co'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
