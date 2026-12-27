@@ -1162,6 +1162,16 @@ payload:
   - 'status.jiminny.com'
   - 'docs.jiminny.com'
   - 'mcp.jiminny.com'
+  # Gong Revenue AI and public MCP: https://help.gong.io/docs/enable-supported-ai-tools-for-gong
+  - 'gong.io'
+  - 'www.gong.io'
+  - 'app.gong.io'
+  - 'help.gong.io'
+  - 'mcp.gong.io'
+  - 'trust.gong.io'
+  - 'status.gong.io'
+  - 'academy.gong.io'
+  - 'visioneers.gong.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
