@@ -2097,6 +2097,13 @@ payload:
   - 'docs.visier.com'
   - 'help.visier.com'
   - 'status.visier.com'
+  # Lattice AI and MCP production hosts: https://help.lattice.com/en-us/articles/15810611-set-up-a-custom-lattice-mcp-server
+  - 'lattice.com'
+  - 'www.lattice.com'
+  - 'help.lattice.com'
+  - 'api.latticehq.com'
+  - 'api-auth.latticehq.com'
+  - 'university.lattice.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
