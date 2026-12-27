@@ -2241,6 +2241,20 @@ payload:
   - 'help.engagedly.com'
   - 'api.engagedly.com'
   - 'engagedly.github.io'
+  # BetterUp AI coaching and MCP: https://support.betterup.com/hc/en-us/articles/360050630932-Network-Configuration-Guide-Email-Video-AI-Coaching ; https://www.betterup.com/blog/betterup-mcp-server
+  - 'betterup.com'
+  - 'www.betterup.com'
+  - 'support.betterup.com'
+  - 'grow.betterup.com'
+  - 'app.betterup.co'
+  - 'app.betterup.eu'
+  - 'ai-internal.betterup.co'
+  - 'ai-internal.betterup.eu'
+  - 'cdn.betterup.co'
+  - 'email.betterup.co'
+  - 'email.betterup.eu'
+  - 'mcp.betterup.co'
+  - 'betterup.zendesk.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
