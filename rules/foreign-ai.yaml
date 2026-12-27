@@ -1976,6 +1976,16 @@ payload:
   - 'access.paylocity.com'
   - 'api.paylocity.com'
   - 'dc1prodgwext.paylocity.com'
+  # ADP Assist and API Central MCP platform: https://www.adp.com/what-we-offer/integrations/api-central
+  - 'adp.com'
+  - 'www.adp.com'
+  - 'signin.adp.com'
+  - 'developers.adp.com'
+  - 'api-central.adp.com'
+  - 'api.adp.com'
+  - 'accounts.adp.com'
+  - 'apps.adp.com'
+  - 'adpapps.adp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
