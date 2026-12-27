@@ -2597,6 +2597,18 @@ payload:
   - 'app.wooclap.com'
   - 'auth.wooclap.com'
   - 'docs.wooclap.com'
+  # Kahoot AI tools and MCP: https://kahoot.com/ai-tools/ ; https://support.kahoot.com/hc/en-us/articles/36770398743581-How-to-connect-ChatGPT-Claude-and-other-AI-Assistants-to-Kahoot-using-the-MCP-Server
+  - 'kahoot.com'
+  - 'support.kahoot.com'
+  - 'status.kahoot.com'
+  - 'access-2.kahoot.com'
+  - 'kahoot.it'
+  - 'create.kahoot.it'
+  - 'game.kahoot.it'
+  - 'play.kahoot.it'
+  - 'assets-cdn.kahoot.it'
+  - 'apis.kahoot.it'
+  - 'mcp.kahoot.it'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
