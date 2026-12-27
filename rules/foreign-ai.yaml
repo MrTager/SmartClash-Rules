@@ -2654,6 +2654,9 @@ payload:
   - 'www.wooflash.com'
   - 'app.wooflash.com'
   - 'docs.wooflash.com'
+  # Chalkie AI teacher lesson planning and application: https://chalkie.ai/en/features/chalkie-for-chatgpt
+  - 'chalkie.ai'
+  - 'app.chalkie.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
