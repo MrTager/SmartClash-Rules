@@ -1641,6 +1641,12 @@ payload:
   - 'info.juicebox.ai'
   - 'trust.juicebox.ai'
   - 'juicebox-ai.statuspage.io'
+  # Textio AI feedback and recruiting: https://support.textio.com/s/article/Logging-into-Textio-Lift
+  - 'textio.com'
+  - 'www.textio.com'
+  - 'support.textio.com'
+  - 'get.textio.com'
+  - 'learn.textio.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
