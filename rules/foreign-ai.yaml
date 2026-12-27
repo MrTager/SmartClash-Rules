@@ -1255,6 +1255,16 @@ payload:
   - 'app.commonroom.io'
   - 'api.commonroom.io'
   - 'mcp.commonroom.io'
+  # Unify AI GTM and public MCP: https://www.unifygtm.com/integrations/codex
+  - 'unifygtm.com'
+  - 'www.unifygtm.com'
+  - 'app.unifygtm.com'
+  - 'auth.unifygtm.com'
+  - 'api.unifygtm.com'
+  - 'mcp.unifygtm.com'
+  - 'docs.unifygtm.com'
+  - 'support.unifygtm.com'
+  - 'trust.unifygtm.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
