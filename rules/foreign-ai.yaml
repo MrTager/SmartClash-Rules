@@ -2028,6 +2028,15 @@ payload:
   - 'one.papayaglobal.com'
   - 'papayasupport360.papayaglobal.com'
   - 'support.papayaglobal.com'
+  # G-P Gia AI and official MCP/API hosts: https://www.globalization-partners.com/gia/ ; https://developer.g-p.com/guides/mcp-guide ; https://developer.g-p.com/guides/quick-start
+  - 'g-p.com'
+  - 'www.g-p.com'
+  - 'globalization-partners.com'
+  - 'www.globalization-partners.com'
+  - 'ai.g-p.com'
+  - 'developer.g-p.com'
+  - 'api.g-p.com'
+  - 'idp.globalization-partners.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
