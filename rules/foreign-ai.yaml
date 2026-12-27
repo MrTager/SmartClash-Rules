@@ -1576,6 +1576,14 @@ payload:
   - 'docs.seekout.com'
   - 'support.seekout.com'
   - 'trust.seekout.com'
+  # Metaview AI recruiting and hosted MCP: https://mcp-skills.metaview.ai/
+  - 'metaview.ai'
+  - 'www.metaview.ai'
+  - 'app.metaview.ai'
+  - 'mcp.metaview.ai'
+  - 'mcp-skills.metaview.ai'
+  - 'support.metaview.ai'
+  - 'trust.metaview.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
