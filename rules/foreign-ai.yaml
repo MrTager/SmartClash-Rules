@@ -1495,6 +1495,18 @@ payload:
   - 'mcp.zoho.ae'
   - 'mcp.zoho.sa'
   - 'mcp.zohocloud.ca'
+  # Moveworks AI regional production and docs hosts: https://docs.moveworks.com/api-reference/overview
+  - 'api.moveworks.ai'
+  - 'api.am-ca-central.moveworks.ai'
+  - 'api.am-eu-central.moveworks.ai'
+  - 'api.am-ap-southeast.moveworks.ai'
+  - 'api.jp.moveworks.com'
+  - 'api.uk.moveworks.com'
+  - 'api.prod4.us.moveworks.com'
+  - 'api.prod3.us.moveworks.com'
+  - 'my.am-eu-central.moveworks.com'
+  - 'docs.moveworks.com'
+  - 'help.moveworks.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
