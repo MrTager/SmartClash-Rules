@@ -2213,6 +2213,14 @@ payload:
   - 'app.joinassembly.com'
   - 'admin.joinassembly.com'
   - 'my.joinassembly.com'
+  # PerformYard AI and MCP: https://www.performyard.com/mcp ; https://docs.performyard.com/docs/using-the-limit-and-offset-query-params
+  - 'performyard.com'
+  - 'www.performyard.com'
+  - 'talent.performyard.com'
+  - 'support.performyard.com'
+  - 'docs.performyard.com'
+  - 'api.talent.performyard.com'
+  - 'mcp.talent.performyard.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
