@@ -1197,6 +1197,16 @@ payload:
   - 'developers.outreach.io'
   - 'support.outreach.io'
   - 'status.outreach.io'
+  # Apollo AI GTM and public MCP: https://docs.apollo.io/docs/apollo-mcp
+  - 'apollo.io'
+  - 'www.apollo.io'
+  - 'app.apollo.io'
+  - 'api.apollo.io'
+  - 'mcp.apollo.io'
+  - 'docs.apollo.io'
+  - 'knowledge.apollo.io'
+  - 'trust.apollo.io'
+  - 'status.apollo.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
