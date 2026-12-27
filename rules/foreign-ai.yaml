@@ -2929,6 +2929,9 @@ payload:
   # PDF.ai official document AI and API documentation: https://api.pdf.ai/quick-start
   - 'pdf.ai'
   - 'api.pdf.ai'
+  # Documind official document AI web app (apex redirects to www): https://www.documind.chat/
+  - 'documind.chat'
+  - 'www.documind.chat'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
