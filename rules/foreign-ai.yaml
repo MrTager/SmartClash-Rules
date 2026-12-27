@@ -2573,6 +2573,15 @@ payload:
   - 'app.briskteaching.com'
   - 'mcp.briskteaching.com'
   - 'status.briskteaching.com'
+  # Curipod teacher-controlled AI feedback: https://curipod.com/connectivity-issues ; https://help.curipod.com/en/articles/163391-curipod-s-status-incidents-and-downtime
+  - 'curipod.com'
+  - 'api.curipod.com'
+  - 'api-live.curipod.com'
+  - 'curi.live'
+  - 'images-cdn.curipod.com'
+  - 'help.curipod.com'
+  - 'status.curipod.com'
+  - 'curipod.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
