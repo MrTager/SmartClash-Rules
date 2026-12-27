@@ -2079,6 +2079,11 @@ payload:
   - 'apis.paycor.com'
   - 'support.paycor.com'
   - 'knowledge.paycor.com'
+  # Paycom IWant AI and official desktop login hosts: https://www.paycom.com/software/iwant/ ; https://investors.paycom.com/news/news-details/2025/Paycom-unveils-IWant-Command-driven-AI-engine-with-accurate-rapid-results/default.aspx
+  - 'paycom.com'
+  - 'www.paycom.com'
+  - 'paycomonline.net'
+  - 'www.paycomonline.net'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
