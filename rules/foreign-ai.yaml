@@ -2946,6 +2946,14 @@ payload:
   - 'docs.docupipe.ai'
   - 'app.docupipe.ai'
   - 'www.docupanda.io'
+  # Reducto official document AI Studio, regional APIs and hosted MCP: https://docs.reducto.ai/mcp-server
+  - 'reducto.ai'
+  - 'docs.reducto.ai'
+  - 'studio.reducto.ai'
+  - 'platform.reducto.ai'
+  - 'eu.platform.reducto.ai'
+  - 'au.platform.reducto.ai'
+  - 'api.workflows.reducto.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
