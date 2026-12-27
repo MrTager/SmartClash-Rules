@@ -2022,6 +2022,12 @@ payload:
   - 'api.oysterhr.com'
   - 'mcp.oysterhr.com'
   - 'support.oysterhr.com'
+  # Papaya One and official AI workforce/support hosts: https://www.papayaglobal.com/knowledge-base/ ; https://www.papayaglobal.com/privacy/ ; https://one.papayaglobal.com/
+  - 'papayaglobal.com'
+  - 'www.papayaglobal.com'
+  - 'one.papayaglobal.com'
+  - 'papayasupport360.papayaglobal.com'
+  - 'support.papayaglobal.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
