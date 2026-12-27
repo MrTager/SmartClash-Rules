@@ -2691,6 +2691,13 @@ payload:
   - 'support.languatalk.com'
   # Gliglish AI language teacher web application: https://gliglish.com/about
   - 'gliglish.com'
+  # ELSA AI: https://elsaspeak.com/en/speech-analyzer and official FAQ/help links
+  - 'elsaspeak.com'
+  - 'speechanalyzer.elsaspeak.com'
+  - 'blog.elsaspeak.com'
+  - 'help.elsaspeak.com'
+  - 'business-help.elsaspeak.com'
+  - 'school-help.elsaspeak.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
