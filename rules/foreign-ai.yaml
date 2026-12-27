@@ -2739,6 +2739,10 @@ payload:
   - 'www.readlang.com'
   - 'blog.readlang.com'
   - 'forum.readlang.com'
+  # LingQ Lynx AI tutor: https://www.lingq.com/blog/lingq-7/
+  - 'lingq.com'
+  - 'www.lingq.com'
+  - 'forum.lingq.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
