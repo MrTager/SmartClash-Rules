@@ -1749,6 +1749,12 @@ payload:
   - 'help.crelate.com'
   - 'mcp.crelate.com'
   - 'status.crelate.com'
+  # Scout AI recruiting, app and assistant connection guides: https://getscout.ai/ ; https://docs.getscout.ai/integrations/ai-assistants.html
+  - 'getscout.ai'
+  - 'www.getscout.ai'
+  - 'app.getscout.ai'
+  - 'docs.getscout.ai'
+  - 'policies.getscout.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
