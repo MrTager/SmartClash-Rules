@@ -2724,6 +2724,10 @@ payload:
   - 'app.speak.com'
   - 'help.speak.com'
   - 'status.speak.com'
+  # Jumpspeak AI tutor: https://help.jumpspeak.com/en/articles/14668724-5-1-what-is-the-ai-tutor
+  - 'jumpspeak.com'
+  - 'www.jumpspeak.com'
+  - 'help.jumpspeak.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
