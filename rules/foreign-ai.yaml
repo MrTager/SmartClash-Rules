@@ -2387,6 +2387,16 @@ payload:
   - 'api.litmos.com'
   - 'api.litmos.com.au'
   - 'api.litmoseu.com'
+  # Thrive Learning Kiki AI and explicitly documented production API hosts: https://docs.thrivelearning.com/apidocs; tenant MCP and staging excluded.
+  - 'thrivelearning.com'
+  - 'www.thrivelearning.com'
+  - 'docs.thrivelearning.com'
+  - 'trust.thrivelearning.com'
+  - 'status.thrivelearning.com'
+  - 'public.api.learn.link'
+  - 'public.api.mea.learn.tech'
+  - 'user.api.learn.link'
+  - 'user.api.mea.learn.tech'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
