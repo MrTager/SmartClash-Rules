@@ -2488,6 +2488,14 @@ payload:
   - 'app.7taps.com'
   - 'cdn.7taps.com'
   - 'cdn1.7taps.com'
+  # Skillsoft Percipio AI / CAISY and US/EU APIs: https://learn.microsoft.com/en-us/viva/learning/configure-skillsoft-content-source
+  - 'skillsoft.com'
+  - 'www.skillsoft.com'
+  - 'documentation.skillsoft.com'
+  - 'community.skillsoft.com'
+  - 'developer.percipio.com'
+  - 'api.percipio.com'
+  - 'dew1-api.percipio.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
