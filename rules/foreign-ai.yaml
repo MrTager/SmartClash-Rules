@@ -1957,6 +1957,19 @@ payload:
   - 'mcp.hibob.com'
   - 'help.hibob.com'
   - 'community.hibob.com'
+  # Personio AI and central MCP: https://support.personio.de/hc/en-us/articles/38314656674333-Set-up-the-Personio-MCP-server
+  - 'personio.com'
+  - 'www.personio.com'
+  - 'app.personio.com'
+  - 'personio.de'
+  - 'www.personio.de'
+  - 'personio.ai'
+  - 'www.personio.ai'
+  - 'developer.personio.de'
+  - 'api.personio.de'
+  - 'support.personio.de'
+  - 'status.personio.de'
+  - 'marketplace.personio.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
