@@ -1730,6 +1730,10 @@ payload:
   - 'reach.wellfound.com'
   - 'help.wellfound.com'
   - 'status.wellfound.com'
+  # Recruiterflow AIRA AI and MCP, login and documented API hosts: https://recruiterflow.com/blog/recruiterflow-api-use-cases/ ; https://recruiterflow.com/api
+  - 'recruiterflow.com'
+  - 'help.recruiterflow.com'
+  - 'api.recruiterflow.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
