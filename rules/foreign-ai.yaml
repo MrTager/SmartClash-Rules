@@ -2329,6 +2329,14 @@ payload:
   - 'rest.myabsorb.eu'
   - 'rest.myabsorb.com.au'
   - 'status.absorblms.com'
+  # TalentLMS TalentCraft AI and official service front doors: https://www.talentlms.com/talentcraft; tenant-specific API domains excluded.
+  - 'talentlms.com'
+  - 'www.talentlms.com'
+  - 'app.talentlms.com'
+  - 'help.talentlms.com'
+  - 'developers.talentlms.io'
+  - 'market.talentlms.com'
+  - 'status.talentlms.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
