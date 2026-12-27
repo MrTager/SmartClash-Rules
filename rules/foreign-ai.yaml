@@ -2293,6 +2293,13 @@ payload:
   - 'usprod.degreedcdn.com'
   - 'euprod.degreedcdn.com'
   - 'caprod.degreedcdn.com'
+  # Docebo AI learning: https://www.docebo.com/ai-info/ ; https://developer.docebo.com/docs/getting-started-with-the-docebo-mcp-server
+  - 'docebo.com'
+  - 'www.docebo.com'
+  - 'help.docebo.com'
+  - 'developer.docebo.com'
+  - 'community.docebo.com'
+  - 'status.docebo.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
