@@ -1113,6 +1113,10 @@ payload:
   - 'clientapi.pactly.ai'
   - 'staging-api.pactly.com'
   - 'status.pactly.com'
+  # MinuteBox AI (official application login and new MCP announcement, account-specific endpoint not published: https://www.minutebox.com/blog/introducing-minutebox-mcp/)
+  - 'minutebox.com'
+  - 'www.minutebox.com'
+  - 'app.minutebox.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
