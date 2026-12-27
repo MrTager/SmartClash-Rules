@@ -1465,6 +1465,17 @@ payload:
   - 'app.ocean.io'
   - 'api.ocean.io'
   - 'status.ocean.io'
+  # Pipedrive AI / native MCP; official https://support.pipedrive.com/en/article/mcp-chatgpt
+  - 'pipedrive.com'
+  - 'www.pipedrive.com'
+  - 'app.pipedrive.com'
+  - 'api.pipedrive.com'
+  - 'oauth.pipedrive.com'
+  - 'mcp.pipedrive.ai'
+  - 'developers.pipedrive.com'
+  - 'support.pipedrive.com'
+  - 'learn.pipedrive.com'
+  - 'status.pipedrive.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
