@@ -2657,6 +2657,15 @@ payload:
   # Chalkie AI teacher lesson planning and application: https://chalkie.ai/en/features/chalkie-for-chatgpt
   - 'chalkie.ai'
   - 'app.chalkie.ai'
+  # CENTURY GENai and documented platform network hosts: https://knowledge.century.tech/technical-requirements
+  - 'www.century.tech'
+  - 'app.century.tech'
+  - 'api.century.tech'
+  - 'cdn.glo.century.tech'
+  - 'support.century.tech'
+  - 'help.century.tech'
+  - 'knowledge.century.tech'
+  - 'api.ctek.cloud'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
