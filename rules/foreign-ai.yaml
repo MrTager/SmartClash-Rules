@@ -2166,6 +2166,14 @@ payload:
   - 'app.charthop.com'
   - 'api.charthop.com'
   - 'status.charthop.com'
+  # Orgvue Henshaw AI production regions: https://support.orgvue.com/hc/en-us/articles/360013653397-Orgvue-URLs-and-changing-Orgvue-version
+  - 'orgvue.com'
+  - 'www.orgvue.com'
+  - 'support.orgvue.com'
+  - 'trust.orgvue.com'
+  - 'orgvue.ap-southeast-2.concentra.io'
+  - 'orgvue.eu-west-1.concentra.io'
+  - 'orgvue.us-east-1.concentra.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
