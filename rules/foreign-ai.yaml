@@ -2827,6 +2827,9 @@ payload:
   - 'almanack.ai'
   - 'www.almanack.ai'
   - 'app.almanack.ai'
+  # Planit Teachers AI planning: https://planitteachers.ai/about
+  - 'planitteachers.ai'
+  - 'www.planitteachers.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
