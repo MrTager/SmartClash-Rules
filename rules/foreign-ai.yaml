@@ -1367,6 +1367,17 @@ payload:
   - 'help.lemlist.com'
   - 'trust.lemlist.com'
   - 'status.lempire.com'
+  # Reply Jason AI SDR; official https://reply.io/ and https://docs.reply.io/mcp/overview
+  - 'reply.io'
+  - 'run.reply.io'
+  - 'api.reply.io'
+  - 'mcp.reply.io'
+  - 'agents.reply.io'
+  - 'docs.reply.io'
+  - 'support.reply.io'
+  - 'academy.reply.io'
+  - 'status.reply.io'
+  - 'trust.reply.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
