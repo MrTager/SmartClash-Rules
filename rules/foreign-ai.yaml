@@ -1433,6 +1433,14 @@ payload:
   - 'alice.11x.ai'
   - 'julian.11x.ai'
   - 'docs.11x.ai'
+  # UserGems Gem-E AI agents; official https://www.usergems.com/ and https://help.usergems.com/article/mcp-chatgpt
+  - 'usergems.com'
+  - 'www.usergems.com'
+  - 'app.usergems.com'
+  - 'api.usergems.com'
+  - 'mcp.usergems.com'
+  - 'help.usergems.com'
+  - 'trust.usergems.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
