@@ -1512,6 +1512,12 @@ payload:
   - 'eu.agent.workday.com'
   - 'odp.agent.workday.com'
   - 'developer.workday.com'
+  # Sana from Workday AI agents and Learn: https://sanalabs.com/
+  - 'sanalabs.com'
+  - 'sana.ai'
+  - 'docs.sana.ai'
+  - 'support.sana.ai'
+  - 'help.sana.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
