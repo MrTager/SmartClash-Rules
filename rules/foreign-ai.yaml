@@ -2371,6 +2371,12 @@ payload:
   - 'www.cypherlearning.com'
   - 'status.cypherlearning.com'
   - 'cypherlearning.zohodesk.com'
+  # Rise Up AI and Forge MCP production: https://helpdesk.riseup.ai/hc/en-us/articles/41122151615122-Connect-Rise-Up-to-ChatGPT; customer portals and preproduction excluded.
+  - 'riseup.ai'
+  - 'www.riseup.ai'
+  - 'helpdesk.riseup.ai'
+  - 'api.riseup.ai'
+  - 'agents.forgelearning.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
