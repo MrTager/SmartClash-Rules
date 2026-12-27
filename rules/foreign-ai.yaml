@@ -1103,6 +1103,16 @@ payload:
   - 'lawanswers.ai'
   - 'legalinfoassistant.com'
   - 'citecheck.ai'
+  # Pactly Assist (official applications, MCP production/staging, status: https://www.pactly.com/help/ai-assist/02-mcp-setup ; https://www.pactly.com/trust)
+  - 'pactly.com'
+  - 'www.pactly.com'
+  - 'app.pactly.com'
+  - 'app.pactly.ai'
+  - 'my.pactly.com'
+  - 'assist.pactly.com'
+  - 'clientapi.pactly.ai'
+  - 'staging-api.pactly.com'
+  - 'status.pactly.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
