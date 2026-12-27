@@ -1507,6 +1507,11 @@ payload:
   - 'my.am-eu-central.moveworks.com'
   - 'docs.moveworks.com'
   - 'help.moveworks.com'
+  # Workday Agent-Ready MCP gateways and developer platform: https://developer.workday.com/mcp/quick-start
+  - 'us.agent.workday.com'
+  - 'eu.agent.workday.com'
+  - 'odp.agent.workday.com'
+  - 'developer.workday.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
