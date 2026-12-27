@@ -1441,6 +1441,14 @@ payload:
   - 'mcp.usergems.com'
   - 'help.usergems.com'
   - 'trust.usergems.com'
+  # LeadIQ AI / MCP; official https://leadiq.com/ and https://developer.leadiq.com/
+  - 'leadiq.com'
+  - 'www.leadiq.com'
+  - 'account.leadiq.com'
+  - 'api.leadiq.com'
+  - 'mcp.leadiq.com'
+  - 'developer.leadiq.com'
+  - 'data.leadiq.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
