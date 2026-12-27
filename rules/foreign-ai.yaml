@@ -2505,6 +2505,14 @@ payload:
   - 'lms-catalog-api.datacamp.com'
   - 'trust.datacamp.com'
   - 'status.datacamp.com'
+  # Pluralsight Iris AI and official GraphQL/MCP: https://www.pluralsight.com/resources/blog/ai-and-data/pluralsight-mcp-amazon-kiro
+  - 'www.pluralsight.com'
+  - 'app.pluralsight.com'
+  - 'help.pluralsight.com'
+  - 'developer.pluralsight.com'
+  - 'paas-api.pluralsight.com'
+  - 'integrations-api.pluralsight.com'
+  - 'mcp.pluralsight.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
