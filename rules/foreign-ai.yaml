@@ -2150,6 +2150,15 @@ payload:
   - 'identity.quantumworkplace.com'
   - 'auth.quantumworkplace.com'
   - 'trust.quantumworkplace.com'
+  # Workleap Agent MCP and OAuth/API hosts: https://help.workleap.com/en/articles/16218976-use-the-workleap-agent-in-claude-chatgpt-and-other-ai-tools-mcp
+  - 'workleap.com'
+  - 'help.workleap.com'
+  - 'api.ai.workleap.com'
+  - 'backend.workleap.com'
+  - 'api.management.workleap.com'
+  - 'api.workleap.com'
+  - 'docs.api.workleap.com'
+  - 'status.workleap.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
