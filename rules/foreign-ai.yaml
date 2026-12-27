@@ -1518,6 +1518,13 @@ payload:
   - 'docs.sana.ai'
   - 'support.sana.ai'
   - 'help.sana.ai'
+  # Paradox Olivia AI public production and documentation: https://readme.paradox.ai/reference/authentication
+  - 'paradox.ai'
+  - 'www.paradox.ai'
+  - 'olivia.paradox.ai'
+  - 'readme.paradox.ai'
+  - 'api.paradox.ai'
+  - 'api.eu1.paradox.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
