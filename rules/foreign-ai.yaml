@@ -2880,6 +2880,13 @@ payload:
   - 'www.scribolearning.com'
   - 'app.scribolearning.com'
   - 'www.literatu.com'
+  # Writable HMH AI feedback and official first-party network hosts: https://www.writable.com/ai/ ; https://intercom.help/writable/en/articles/3996459-what-domains-must-be-allowed-to-access-writable
+  - 'writable.com'
+  - 'www.writable.com'
+  - 'app.writable.com'
+  - 'app.getwritable.com'
+  - 'static.writable.com'
+  - 'status.writable.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
