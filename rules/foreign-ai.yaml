@@ -2708,6 +2708,9 @@ payload:
   - 'loora.ai'
   - 'loora.com'
   - 'www.loora.com'
+  # LingoLooper AI language practice: https://www.lingolooper.com/terms
+  - 'lingolooper.com'
+  - 'www.lingolooper.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
