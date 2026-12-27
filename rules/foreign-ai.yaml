@@ -1808,6 +1808,10 @@ payload:
   - 'mcp.pin.com'
   - 'trust.pin.com'
   - 'status.pin.com'
+  # Noon AI recruiting official site and dedicated MCP host https://www.noon.ai/ https://www.noon.ai/integrations/chatgpt
+  - 'noon.ai'
+  - 'www.noon.ai'
+  - 'noon.fly.dev'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
