@@ -2428,6 +2428,13 @@ payload:
   - 'gateway.elucidat.com'
   - 'learner-gateway.elucidat.com'
   - 'learner-identity.elucidat.com'
+  # Confirm Learn:Up (WorkRamp) AI assistant and regional APIs: https://developers.workramp.com/reference/getting-started
+  - 'www.workramp.com'
+  - 'help.workramp.com'
+  - 'developers.workramp.com'
+  - 'app.workramp.com'
+  - 'app.eu.workramp.com'
+  - 'trust.workramp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
