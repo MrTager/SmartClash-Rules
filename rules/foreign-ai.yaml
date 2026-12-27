@@ -2800,6 +2800,12 @@ payload:
   - 'mindgrasp.ai'
   - 'www.mindgrasp.ai'
   - 'app.mindgrasp.ai'
+  # Turbolearn (formerly Turbo AI): https://www.turbo.ai/blog/turbo-ai-is-now-turbolearn
+  - 'turbo.ai'
+  - 'www.turbo.ai'
+  - 'turbolearn.ai'
+  - 'www.turbolearn.ai'
+  - 'assets.api-turbo.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
