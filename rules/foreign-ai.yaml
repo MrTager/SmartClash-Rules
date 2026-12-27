@@ -2895,6 +2895,9 @@ payload:
   - 'flashka.ai'
   - 'www.flashka.ai'
   - 'changelog.flashka.ai'
+  # Scholarly official AI study app and browser access: https://scholarly.so/about
+  - 'scholarly.so'
+  - 'www.scholarly.so'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
