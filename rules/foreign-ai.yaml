@@ -1948,6 +1948,15 @@ payload:
   - 'status.rippling.com'
   - 'rest.ripplingapis.com'
   - 'mcpgateway.rippling.com'
+  # HiBob AI and OAuth MCP: https://apidocs.hibob.com/docs/hibob-mcp-connector
+  - 'hibob.com'
+  - 'www.hibob.com'
+  - 'app.hibob.com'
+  - 'apidocs.hibob.com'
+  - 'api.hibob.com'
+  - 'mcp.hibob.com'
+  - 'help.hibob.com'
+  - 'community.hibob.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
