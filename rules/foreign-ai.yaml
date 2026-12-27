@@ -1584,6 +1584,13 @@ payload:
   - 'mcp-skills.metaview.ai'
   - 'support.metaview.ai'
   - 'trust.metaview.ai'
+  # Recruit CRM AI agents, hosted MCP and analytics: https://help.recruitcrm.io/en/articles/14485570-recruit-crm-mcp-model-context-protocol
+  - 'recruitcrm.io'
+  - 'app.recruitcrm.io'
+  - 'agent.recruitcrm.io'
+  - 'analytics.recruitcrm.io'
+  - 'api.recruitcrm.io'
+  - 'help.recruitcrm.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
