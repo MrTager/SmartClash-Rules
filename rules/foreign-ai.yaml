@@ -1418,6 +1418,15 @@ payload:
   - 'status.lightfield.app'
   # Day AI GTM agents; canonical MCP on apex https://day.ai/mcp
   - 'day.ai'
+  # Saleshandy AI / MCP; official https://developer.saleshandy.com/api-reference/mcp
+  - 'saleshandy.com'
+  - 'www.saleshandy.com'
+  - 'my.saleshandy.com'
+  - 'open-api.saleshandy.com'
+  - 'mcp.saleshandy.com'
+  - 'developer.saleshandy.com'
+  - 'docs.saleshandy.com'
+  - 'trust.saleshandy.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
