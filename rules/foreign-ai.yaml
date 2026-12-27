@@ -1568,6 +1568,14 @@ payload:
   - 'frontier.beamery.com'
   - 'support.beamery.com'
   - 'trust.beamery.com'
+  # SeekOut AI recruiting and hosted MCP: https://www.seekout.com/blog/seekout-now-in-amazon-quick/
+  - 'seekout.com'
+  - 'www.seekout.com'
+  - 'app.seekout.io'
+  - 'seekout-search-mcp.seekout.io'
+  - 'docs.seekout.com'
+  - 'support.seekout.com'
+  - 'trust.seekout.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
