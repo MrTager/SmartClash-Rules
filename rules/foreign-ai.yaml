@@ -1238,6 +1238,17 @@ payload:
   - 'revcity.6sense.com'
   - 'status.6sense.com'
   - 'learn.6sense.com'
+  # Demandbase AI and public MCP: https://developer.demandbase.com/docs/custom-mcp-clients
+  - 'demandbase.com'
+  - 'www.demandbase.com'
+  - 'web.demandbase.com'
+  - 'developer.demandbase.com'
+  - 'support.demandbase.com'
+  - 'gateway.demandbase.com'
+  - 'api.demandbase.com'
+  - 'status.demandbase.com'
+  - 'community.demandbase.com'
+  - 'trust.demandbase.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
