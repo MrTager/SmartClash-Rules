@@ -2540,6 +2540,16 @@ payload:
   - 'partnersuccess.udemy.com'
   - 'api.udemy.com'
   - 'account.udemy.com'
+  # Mentimeter AI presentations and MCP: https://www.mentimeter.com/requirements ; https://claude.com/marketplace/connectors/menti
+  - 'www.mentimeter.com'
+  - 'help.mentimeter.com'
+  - 'ai.mentimeter.com'
+  - 'www.menti.com'
+  - 'api.mentimeter.com'
+  - 'api-us.mentimeter.com'
+  - 'static.mentimeter.com'
+  - 'images.mentimeter.com'
+  - 'images-us.mentimeter.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
