@@ -2037,6 +2037,13 @@ payload:
   - 'developer.g-p.com'
   - 'api.g-p.com'
   - 'idp.globalization-partners.com'
+  # Humaans AI Companion, Athena and official MCP/API: https://humaans.io/mcp ; https://docs.humaans.io/api/ ; https://withathena.ai/
+  - 'humaans.io'
+  - 'app.humaans.io'
+  - 'docs.humaans.io'
+  - 'mcp.humaans.ai'
+  - 'withathena.ai'
+  - 'athena.humaans.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
