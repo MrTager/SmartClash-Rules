@@ -1147,6 +1147,12 @@ payload:
   - 'boardable.com'
   - 'app.boardable.com'
   - 'docs.boardable.com'
+  # OnBoard AI Assist (official application, help, trust and website: https://www.onboardmeetings.com/websiteprivacy/ ; https://www.onboardmeetings.com/ai-info/)
+  - 'www.onboardmeetings.com'
+  - 'app.onboardmeetings.com'
+  - 'help.onboardmeetings.com'
+  - 'trust.onboardmeetings.com'
+  - 'onboardmeetings.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
