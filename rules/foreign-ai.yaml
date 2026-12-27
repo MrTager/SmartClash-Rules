@@ -2482,6 +2482,12 @@ payload:
   - 'help.kajabi.com'
   - 'feedback.kajabi.com'
   - 'status.kajabi.com'
+  # 7taps AI Copilot and required first-party web hosts: https://help.7taps.com/en/articles/12885063-network-access-requirements-for-7taps
+  - 'www.7taps.com'
+  - 'help.7taps.com'
+  - 'app.7taps.com'
+  - 'cdn.7taps.com'
+  - 'cdn1.7taps.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
