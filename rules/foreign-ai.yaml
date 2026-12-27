@@ -2300,6 +2300,15 @@ payload:
   - 'developer.docebo.com'
   - 'community.docebo.com'
   - 'status.docebo.com'
+  # 360Learning AI and MCP: https://360learning.com/product/mcp/ ; https://360learning.readme.io/docs/getting-started-with-mcp
+  - '360learning.com'
+  - 'website.360learning.com'
+  - 'app.360learning.com'
+  - 'app.us.360learning.com'
+  - 'support.360learning.com'
+  - 'api.360learning.com'
+  - '360learning.readme.io'
+  - 'status.360learning.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
