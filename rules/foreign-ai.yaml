@@ -2524,6 +2524,12 @@ payload:
   - 'help.codecademy.com'
   - 'external-production.codecademy.com'
   - 'cdn-production.codecademy.com'
+  # Coursera Coach and official Enterprise API/MCP: https://dev.coursera.com/get-started
+  - 'www.coursera.org'
+  - 'blog.coursera.org'
+  - 'www.coursera.support'
+  - 'dev.coursera.com'
+  - 'api.coursera.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
