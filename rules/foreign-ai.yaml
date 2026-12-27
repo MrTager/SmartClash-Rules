@@ -1788,6 +1788,10 @@ payload:
   - 'knowledge.turbohire.co'
   - 'turbohire.atlassian.net'
   - 'turbohire.statuspage.io'
+  # Hirevire AI screening and MCP official site and app https://hirevire.com/ https://hirevire.com/helpdesk/connect-an-ai-agent-to-hirevire-via-mcp-v6ym6
+  - 'hirevire.com'
+  - 'www.hirevire.com'
+  - 'app.hirevire.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
