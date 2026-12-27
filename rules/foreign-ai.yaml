@@ -1713,6 +1713,17 @@ payload:
   - 'api.recruitee.com'
   - 'docs.recruitee.com'
   - 'support.recruitee.com'
+  # Teamtailor AI Co-pilot, MCP and regional API: https://support.teamtailor.com/en/articles/15842409-connect-an-ai-assistant-to-teamtailor-using-mcp ; https://support.teamtailor.com/en/articles/5963369-use-our-teamtailor-api
+  - 'teamtailor.com'
+  - 'www.teamtailor.com'
+  - 'app.teamtailor.com'
+  - 'support.teamtailor.com'
+  - 'mcp.teamtailor.com'
+  - 'docs.teamtailor.com'
+  - 'api.teamtailor.com'
+  - 'api.na.teamtailor.com'
+  - 'api.au.teamtailor.com'
+  - 'status.teamtailor.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
