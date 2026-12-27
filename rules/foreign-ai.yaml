@@ -2359,6 +2359,14 @@ payload:
   - 'developer.disprz.com'
   - 'apidocs-in.disprz.com'
   - 'status.disprz.com'
+  # Cezanne Learning (formerly Learn Amp) Volt AI, login and vendor learning documentation: https://knowledge.learnamp.com/; parent payroll domains and customer portals excluded.
+  - 'www.learnamp.com'
+  - 'developers.learnamp.com'
+  - 'knowledge.learnamp.com'
+  - 'learnamp.atlassian.net'
+  - 'cezanne-hr.atlassian.net'
+  - 'customer.support.learnamp.com'
+  - 'amplifyacademy.learnamp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
