@@ -2465,6 +2465,14 @@ payload:
   - 'api.thinkific.com'
   - 'mcp.thinkific.com'
   - 'status.thinkific.com'
+  # Teachable AI course tools and official developer API: https://docs.teachable.com/docs/requests
+  - 'teachable.com'
+  - 'www.teachable.com'
+  - 'support.teachable.com'
+  - 'docs.teachable.com'
+  - 'developers.teachable.com'
+  - 'changelog.teachable.com'
+  - 'u.teachable.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
