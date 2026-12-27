@@ -1056,6 +1056,14 @@ payload:
   - 'docs.haptik.ai'
   - 'toolassets.haptikapi.com'
   - 'staging-messenger.haptikapi.com'
+  # Conversica (official dashboard, universal login and API: https://help.conversica.com/hc/en-us/articles/360048601712-Conversica-API-Integration-Manual ; https://help.conversica.com/hc/en-us/community/posts/14050851704603-Introducing-Universal-Login)
+  - 'conversica.com'
+  - 'www.conversica.com'
+  - 'help.conversica.com'
+  - 'my.conversica.com'
+  - 'login.conversica.com'
+  - 'integrations-api.conversica.com'
+  - 'trust.conversica.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
