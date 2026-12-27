@@ -1812,6 +1812,10 @@ payload:
   - 'noon.ai'
   - 'www.noon.ai'
   - 'noon.fly.dev'
+  # AmazingHiring AI technical talent sourcing and production API https://amazinghiring.com/ https://help.amazinghiring.com/help/article/search-api-en
+  - 'amazinghiring.com'
+  - 'search.amazinghiring.com'
+  - 'help.amazinghiring.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
