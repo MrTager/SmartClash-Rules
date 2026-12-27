@@ -2337,6 +2337,13 @@ payload:
   - 'developers.talentlms.io'
   - 'market.talentlms.com'
   - 'status.talentlms.com'
+  # LearnUpon Agentic LMS and MCP documentation: https://support.learnupon.com/hc/en-us/articles/37963295658141-Connecting-AI-tools-to-LearnUpon; tenant API and shared CDN excluded.
+  - 'learnupon.com'
+  - 'www.learnupon.com'
+  - 'support.learnupon.com'
+  - 'docs.learnupon.com'
+  - 'learnupon.net'
+  - 'learnupon.zendesk.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
