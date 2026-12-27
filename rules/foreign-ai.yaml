@@ -1249,6 +1249,12 @@ payload:
   - 'status.demandbase.com'
   - 'community.demandbase.com'
   - 'trust.demandbase.com'
+  # Common Room AI and public MCP: https://www.commonroom.io/docs/using-common-room/mcp-server/
+  - 'commonroom.io'
+  - 'www.commonroom.io'
+  - 'app.commonroom.io'
+  - 'api.commonroom.io'
+  - 'mcp.commonroom.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
