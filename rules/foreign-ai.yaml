@@ -1770,6 +1770,11 @@ payload:
   - 'app.mega.hr'
   - 'blog.megahr.com'
   - 'integrations.mega.hr'
+  # PitchMe AI recruitment data platform, sign-in, blog and status https://pitchme.co/ https://pitchme.co/docs
+  - 'pitchme.co'
+  - 'platform.pitchme.co'
+  - 'blog.pitchme.co'
+  - 'status.pitchme.co'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
