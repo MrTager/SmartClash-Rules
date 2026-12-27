@@ -2962,6 +2962,13 @@ payload:
   - 'api.extend.ai'
   - 'api.us2.extend.app'
   - 'api.eu1.extend.ai'
+  # Rossum official AI document processing, registration, API guides and US host: https://elis.app.rossum.ai/api/docs/openapi/guides/overview/
+  - 'rossum.ai'
+  - 'rossum.app'
+  - 'app.rossum.ai'
+  - 'elis.app.rossum.ai'
+  - 'knowledge-base.rossum.ai'
+  - 'us.app.rossum.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
