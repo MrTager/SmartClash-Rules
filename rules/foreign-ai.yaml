@@ -1032,6 +1032,12 @@ payload:
   - 'trust.gladly.com'
   - 'gladly.statuspage.io'
   - 'mcp.us-1.gladly.com'
+  # boost.ai conversational AI and official documentation (https://boost.ai/)
+  - 'boost.ai'
+  - 'www.boost.ai'
+  - 'boost.elevio.help'
+  - 'academy.boost.ai'
+  - 'trustcenter.boost.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
