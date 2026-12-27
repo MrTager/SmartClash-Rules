@@ -2753,6 +2753,14 @@ payload:
   - 'www.getpronounce.com'
   - 'app.getpronounce.com'
   - 'mcp.getpronounce.com'
+  # Speechace AI assessment API regions: https://docs.speechace.com/?version=latest
+  - 'www.speechace.com'
+  - 'api-docs.speechace.com'
+  - 'docs.speechace.com'
+  - 'api.speechace.co'
+  - 'api2.speechace.com'
+  - 'api4.speechace.com'
+  - 'api5.speechace.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
