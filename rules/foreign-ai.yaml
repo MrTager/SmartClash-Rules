@@ -2686,6 +2686,9 @@ payload:
   - 'www.talkpal.ai'
   - 'app.talkpal.ai'
   - 'business.talkpal.ai'
+  # Langua AI language tutor and official support: https://languatalk.com/ai-language-tutor
+  - 'languatalk.com'
+  - 'support.languatalk.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
