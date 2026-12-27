@@ -2260,6 +2260,12 @@ payload:
   - 'www.coachhub.com'
   - 'app.coachhub.com'
   - 'dashboard.coachhub.com'
+  # EZRA Cai AI coaching: https://www.helloezra.com/faqs ; https://www.helloezra.com/why-ezra ; https://experience.helloezra.com/login
+  - 'helloezra.com'
+  - 'www.helloezra.com'
+  - 'app.helloezra.com'
+  - 'experience.helloezra.com'
+  - 'get.helloezra.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
