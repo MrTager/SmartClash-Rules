@@ -2734,6 +2734,11 @@ payload:
   - 'www.mondly.com'
   - 'app.mondly.com'
   - 'explore.mondly.com'
+  # Readlang AI language assistance: https://readlang.com/features
+  - 'readlang.com'
+  - 'www.readlang.com'
+  - 'blog.readlang.com'
+  - 'forum.readlang.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
