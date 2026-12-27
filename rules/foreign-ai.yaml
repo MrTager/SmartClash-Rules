@@ -1064,6 +1064,17 @@ payload:
   - 'login.conversica.com'
   - 'integrations-api.conversica.com'
   - 'trust.conversica.com'
+  # LivePerson (official KnowledgeAI regional API and domain discovery: https://developers.liveperson.com/knowledgeai-external-apis-getting-started.html ; https://developers.liveperson.com/agent-domain-domain-api.html)
+  - 'liveperson.com'
+  - 'www.liveperson.com'
+  - 'developers.liveperson.com'
+  - 'community.liveperson.com'
+  - 'status.liveperson.com'
+  - 'authentication.liveperson.net'
+  - 'api.liveperson.net'
+  - 'us.livepersonapis.com'
+  - 'emea.livepersonapis.com'
+  - 'apac.livepersonapis.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
