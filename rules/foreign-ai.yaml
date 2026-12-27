@@ -2435,6 +2435,22 @@ payload:
   - 'app.workramp.com'
   - 'app.eu.workramp.com'
   - 'trust.workramp.com'
+  # Articulate 360 AI / Nova US and EU official endpoints: https://www.articulatesupport.com/article/Articulate-360-Network-Endpoints
+  - 'articulate.com'
+  - 'www.articulate.com'
+  - 'www.articulatesupport.com'
+  - 'community.articulate.com'
+  - 'access.articulate.com'
+  - 'api.articulate.com'
+  - 'api.eu.articulate.com'
+  - 'frontline.articulate.com'
+  - 'frontline.eu.articulate.com'
+  - 'mcp.articulate.com'
+  - 'mcp.eu.articulate.com'
+  - 'rise.articulate.com'
+  - 'rise.eu.articulate.com'
+  - 'images.articulate.com'
+  - 'images.eu.articulate.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
