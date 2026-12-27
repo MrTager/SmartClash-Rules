@@ -2833,6 +2833,9 @@ payload:
   # LessonUp AI educator tools: https://help.lessonup.com/en/articles/11406745-the-ai-tools-in-lessonup
   - 'www.lessonup.com'
   - 'help.lessonup.com'
+  # to teach AI lesson planning: https://to-teach.ai/help/en
+  - 'to-teach.ai'
+  - 'www.to-teach.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
