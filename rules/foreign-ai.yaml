@@ -1702,6 +1702,17 @@ payload:
   - 'jobseekers.workable.com'
   - 'workable.readme.io'
   - 'workable.statuspage.io'
+  # Tellent Intelligence and Recruitee AI hiring: https://tellent.com/ai ; https://docs.recruitee.com/reference/getting-started
+  - 'tellent.com'
+  - 'www.tellent.com'
+  - 'app.tellent.com'
+  - 'auth.tellent.com'
+  - 'support.tellent.com'
+  - 'recruitee.com'
+  - 'app.recruitee.com'
+  - 'api.recruitee.com'
+  - 'docs.recruitee.com'
+  - 'support.recruitee.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
