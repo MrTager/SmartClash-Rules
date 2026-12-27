@@ -1835,6 +1835,10 @@ payload:
   - 'app.kalent.ai'
   - 'docs.kalent.ai'
   - 'data.kalent.ai'
+  # Access Vincere Evo official AI, support and developer portal https://www.vincere.io/ai-recruitment-software/ https://help.vincere.io/en/articles/10998216-use-the-digital-assistant-for-support https://api-portal.vincere.io/
+  - 'www.vincere.io'
+  - 'help.vincere.io'
+  - 'api-portal.vincere.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
