@@ -2718,6 +2718,12 @@ payload:
   - 'getfluently.app'
   - 'www.getfluently.app'
   - 'app.getfluently.app'
+  # Speak AI tutor: https://www.speak.com/ and https://status.speak.com/
+  - 'speak.com'
+  - 'www.speak.com'
+  - 'app.speak.com'
+  - 'help.speak.com'
+  - 'status.speak.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
