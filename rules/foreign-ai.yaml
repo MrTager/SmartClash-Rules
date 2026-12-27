@@ -2044,6 +2044,15 @@ payload:
   - 'mcp.humaans.ai'
   - 'withathena.ai'
   - 'athena.humaans.io'
+  # Employment Hero AI and official MCP/API: https://employmenthero.com/ai/ ; https://developer.employmenthero.com/api-references/authentication ; https://help.employmenthero.com/hc/en-au/articles/18874363173775-Connect-Employment-Hero-to-Claude-using-the-MCP-connector
+  - 'employmenthero.com'
+  - 'www.employmenthero.com'
+  - 'secure.employmenthero.com'
+  - 'developer.employmenthero.com'
+  - 'api.employmenthero.com'
+  - 'oauth.employmenthero.com'
+  - 'mcp.employmenthero.com'
+  - 'help.employmenthero.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
