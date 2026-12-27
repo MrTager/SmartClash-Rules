@@ -2377,6 +2377,16 @@ payload:
   - 'helpdesk.riseup.ai'
   - 'api.riseup.ai'
   - 'agents.forgelearning.com'
+  # Litmos AI and published regional API hosts: https://support.litmos.com/s/article/What-do-I-need-to-consider-when-creating-or-changing-my-Litmos-sub-domain; tenant portals excluded.
+  - 'litmos.com'
+  - 'www.litmos.com'
+  - 'www2.litmos.com'
+  - 'go.litmos.com'
+  - 'support.litmos.com'
+  - 'litmoscorp.my.site.com'
+  - 'api.litmos.com'
+  - 'api.litmos.com.au'
+  - 'api.litmoseu.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
