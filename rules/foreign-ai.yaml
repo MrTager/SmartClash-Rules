@@ -2518,6 +2518,12 @@ payload:
   - 'app.oreilly.com'
   - 'learning.oreilly.com'
   - 'api.oreilly.com'
+  # Codecademy AI Learning Assistant and first-party platform: https://help.codecademy.com/hc/en-us/articles/220441848-Connection-Lost-in-Codecademy-s-Learning-Environment
+  - 'codecademy.com'
+  - 'www.codecademy.com'
+  - 'help.codecademy.com'
+  - 'external-production.codecademy.com'
+  - 'cdn-production.codecademy.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
