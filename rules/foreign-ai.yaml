@@ -2473,6 +2473,15 @@ payload:
   - 'developers.teachable.com'
   - 'changelog.teachable.com'
   - 'u.teachable.com'
+  # Kajabi Cofounder AI and official API/MCP: https://help.kajabi.com/en/articles/17175695-connect-kajabi-to-claude-or-chatgpt
+  - 'kajabi.com'
+  - 'www.kajabi.com'
+  - 'app.kajabi.com'
+  - 'api.kajabi.com'
+  - 'mcp.kajabi.com'
+  - 'help.kajabi.com'
+  - 'feedback.kajabi.com'
+  - 'status.kajabi.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
