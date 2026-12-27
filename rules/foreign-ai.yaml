@@ -2530,6 +2530,16 @@ payload:
   - 'www.coursera.support'
   - 'dev.coursera.com'
   - 'api.coursera.com'
+  # Udemy AI Assistant and official GraphQL/MCP: https://business.udemy.com/spotlight/ai-enabled-learning/
+  - 'www.udemy.com'
+  - 'business.udemy.com'
+  - 'support.udemy.com'
+  - 'success.udemy.com'
+  - 'business-support.udemy.com'
+  - 'partnersupport.udemy.com'
+  - 'partnersuccess.udemy.com'
+  - 'api.udemy.com'
+  - 'account.udemy.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
