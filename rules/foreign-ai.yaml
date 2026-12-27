@@ -1930,6 +1930,15 @@ payload:
   - 'mcp.ai.api.lightcast.io'
   - 'auth.emsicloud.com'
   - 'lens.emsiservices.com'
+  # BambooHR AI public service hosts (customer MCP subdomains excluded): https://documentation.bamboohr.com/docs/mcp-server
+  - 'bamboohr.com'
+  - 'www.bamboohr.com'
+  - 'app.bamboohr.com'
+  - 'documentation.bamboohr.com'
+  - 'developers.bamboohr.com'
+  - 'help.bamboohr.com'
+  - 'status.bamboohr.com'
+  - 'trust.bamboohr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
