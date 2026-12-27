@@ -2014,6 +2014,14 @@ payload:
   - 'code.factorialhr.com'
   - 'help.factorialhr.com'
   - 'status.factorialhr.com'
+  # Oyster official MCP and production hosts: https://docs.oysterhr.com/docs/oyster-mcp-overview ; https://docs.oysterhr.com/docs/build-an-oyster-integration-without-code
+  - 'oysterhr.com'
+  - 'www.oysterhr.com'
+  - 'app.oysterhr.com'
+  - 'docs.oysterhr.com'
+  - 'api.oysterhr.com'
+  - 'mcp.oysterhr.com'
+  - 'support.oysterhr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
