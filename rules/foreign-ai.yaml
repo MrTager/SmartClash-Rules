@@ -1330,6 +1330,15 @@ payload:
   - 'help.aisdr.com'
   - 'trust.aisdr.com'
   - 'status.aisdr.com'
+  # Artisan Ava/Aaron AI: https://www.artisan.co/blog/artisan-launches-ava-2-0-first-autonomous-ai-bdr
+  - 'artisan.co'
+  - 'www.artisan.co'
+  - 'dashboard.artisan.co'
+  - 'app.artisan.co'
+  - 'help.artisan.co'
+  - 'support.artisan.co'
+  - 'status.artisan.co'
+  - 'trust.artisan.co'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
