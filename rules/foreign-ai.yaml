@@ -2159,6 +2159,13 @@ payload:
   - 'api.workleap.com'
   - 'docs.api.workleap.com'
   - 'status.workleap.com'
+  # ChartHop AI Pro official application and API hosts: https://www.charthop.com/modules/ai-pro
+  - 'charthop.com'
+  - 'www.charthop.com'
+  - 'docs.charthop.com'
+  - 'app.charthop.com'
+  - 'api.charthop.com'
+  - 'status.charthop.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
