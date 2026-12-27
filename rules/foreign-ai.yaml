@@ -2351,6 +2351,14 @@ payload:
   - 'cornerstoneondemand.my.site.com'
   - 'csod.dev'
   - 'marketplace.csod.com'
+  # Disprz Turo AI and vendor API documentation: https://disprz.ai/turo; customer portals and shared infrastructure excluded.
+  - 'disprz.ai'
+  - 'www.disprz.ai'
+  - 'disprz.com'
+  - 'www.disprz.com'
+  - 'developer.disprz.com'
+  - 'apidocs-in.disprz.com'
+  - 'status.disprz.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
