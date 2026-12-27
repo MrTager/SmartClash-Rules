@@ -1117,6 +1117,20 @@ payload:
   - 'minutebox.com'
   - 'www.minutebox.com'
   - 'app.minutebox.com'
+  # Athennian Intelligence (official regional production/sandbox APIs: https://developers.athennian.com/ ; https://www.athennian.com/privacy-policy)
+  - 'athennian.com'
+  - 'www.athennian.com'
+  - 'help.athennian.com'
+  - 'status.athennian.com'
+  - 'developers.athennian.com'
+  - 'api.athennian.com'
+  - 'api.us.athennian.com'
+  - 'api.me.athennian.com'
+  - 'api.eu.athennian.com'
+  - 'api.sandbox.athennian.com'
+  - 'apius.sandbox.athennian.com'
+  - 'apime.sandbox.athennian.com'
+  - 'apieu.sandbox.athennian.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
