@@ -2898,6 +2898,8 @@ payload:
   # Scholarly official AI study app and browser access: https://scholarly.so/about
   - 'scholarly.so'
   - 'www.scholarly.so'
+  # Knowledgie official AI research assistant and sign-in: https://www.knowledgie.com/
+  - 'www.knowledgie.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
