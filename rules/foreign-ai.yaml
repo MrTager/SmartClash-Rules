@@ -1296,6 +1296,15 @@ payload:
   - 'status.amplemarket.com'
   - 'trust.amplemarket.com'
   - 'feedback.amplemarket.com'
+  # Lusha AI intelligence and public MCP/REST: https://docs.lusha.com/mcp/overview
+  - 'lusha.com'
+  - 'www.lusha.com'
+  - 'auth.lusha.com'
+  - 'dashboard.lusha.com'
+  - 'docs.lusha.com'
+  - 'api.lusha.com'
+  - 'mcp.lusha.com'
+  - 'status.lusha.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
