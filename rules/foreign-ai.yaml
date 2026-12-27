@@ -2397,6 +2397,17 @@ payload:
   - 'public.api.mea.learn.tech'
   - 'user.api.learn.link'
   - 'user.api.mea.learn.tech'
+  # Easygenerator EasyAI and documented fixed authoring/course endpoints: https://help.easygenerator.com/en/articles/19120587-security-and-network-requirements; media, coaching and shared providers excluded.
+  - 'www.easygenerator.com'
+  - 'help.easygenerator.com'
+  - 'trust.easygenerator.com'
+  - 'live.easygenerator.com'
+  - 'auth.easygenerator.com'
+  - 'elearning.easygenerator.com'
+  - 'elearning-package.easygenerator.com'
+  - 'live-api.easygenerator.com'
+  - 'assets.easygenerator.com'
+  - 'fonts-storage.easygenerator.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
