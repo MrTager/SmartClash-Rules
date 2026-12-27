@@ -2367,6 +2367,10 @@ payload:
   - 'cezanne-hr.atlassian.net'
   - 'customer.support.learnamp.com'
   - 'amplifyacademy.learnamp.com'
+  # CYPHER Learning Agent AI and official support/status: https://www.cypherlearning.com/contact-support; unique customer portal URLs excluded.
+  - 'www.cypherlearning.com'
+  - 'status.cypherlearning.com'
+  - 'cypherlearning.zohodesk.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
