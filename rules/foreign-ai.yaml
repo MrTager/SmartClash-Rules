@@ -1271,6 +1271,13 @@ payload:
   - 'go.regie.ai'
   - 'app.regie.ai'
   - 'portal.regie.ai'
+  # Warmly AI and public MCP/REST: https://www.warmly.ai/launches/warmly-mcp-and-api-are-live
+  - 'warmly.ai'
+  - 'www.warmly.ai'
+  - 'help.warmly.ai'
+  - 'security.warmly.ai'
+  - 'opps.getwarmly.com'
+  - 'opps-api.getwarmly.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
