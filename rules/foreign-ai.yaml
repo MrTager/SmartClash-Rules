@@ -2783,6 +2783,12 @@ payload:
   - 'mathgpt.ai'
   - 'www.mathgpt.ai'
   - 'app.mathgpt.ai'
+  # StudySmarter AI study tutor: https://www.studysmarter.co.uk/ai/
+  - 'studysmarter.co.uk'
+  - 'www.studysmarter.co.uk'
+  - 'studysmarter.de'
+  - 'www.studysmarter.de'
+  - 'app.studysmarter.de'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
