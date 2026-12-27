@@ -1305,6 +1305,16 @@ payload:
   - 'api.lusha.com'
   - 'mcp.lusha.com'
   - 'status.lusha.com'
+  # Cognism official AI MCP and API: https://docs.cognism.com/docs/mcp-server
+  - 'cognism.com'
+  - 'www.cognism.com'
+  - 'platform.cognism.com'
+  - 'docs.cognism.com'
+  - 'help.cognism.com'
+  - 'api.cognism.com'
+  - 'mcp.cognism.com'
+  - 'trust.cognism.com'
+  - 'cognism-production.eu.auth0.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
