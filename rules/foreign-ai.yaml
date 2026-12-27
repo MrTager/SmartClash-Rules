@@ -2588,6 +2588,9 @@ payload:
   - 'app.diffit.me'
   - 'support.diffit.me'
   - 'api.diffit.me'
+  # Eduaide AI lesson planning and web app: https://www.eduaide.ai/faq ; https://www.eduaide.ai/facts
+  - 'eduaide.ai'
+  - 'www.eduaide.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
