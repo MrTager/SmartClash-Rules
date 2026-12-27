@@ -2513,6 +2513,11 @@ payload:
   - 'paas-api.pluralsight.com'
   - 'integrations-api.pluralsight.com'
   - 'mcp.pluralsight.com'
+  # O'Reilly Answers / Expert and Search MCP: https://learning.oreilly.com/apidocs/mcp/expert/
+  - 'www.oreilly.com'
+  - 'app.oreilly.com'
+  - 'learning.oreilly.com'
+  - 'api.oreilly.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
