@@ -1143,6 +1143,10 @@ payload:
   - 'support.boardintelligence.com'
   - 'trust.boardintelligence.com'
   - 'login.boardiq.co.uk'
+  # Boardable AI (official application and AI help: https://boardable.com/ai/ ; https://docs.boardable.com/knowledge/boardable.ai-overview)
+  - 'boardable.com'
+  - 'app.boardable.com'
+  - 'docs.boardable.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
