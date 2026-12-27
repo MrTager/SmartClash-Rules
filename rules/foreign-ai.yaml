@@ -1348,6 +1348,16 @@ payload:
   - 'mcp.smartlead.ai'
   - 'helpcenter.smartlead.ai'
   - 'help.smartlead.ai'
+  # Instantly AI Copilot and public MCP/REST: https://developer.instantly.ai/mcp/introduction
+  - 'instantly.ai'
+  - 'www.instantly.ai'
+  - 'app.instantly.ai'
+  - 'api.instantly.ai'
+  - 'mcp.instantly.ai'
+  - 'developer.instantly.ai'
+  - 'help.instantly.ai'
+  - 'trust.instantly.ai'
+  - 'feedback.instantly.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
