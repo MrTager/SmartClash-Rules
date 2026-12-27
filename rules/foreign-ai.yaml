@@ -2344,6 +2344,13 @@ payload:
   - 'docs.learnupon.com'
   - 'learnupon.net'
   - 'learnupon.zendesk.com'
+  # Cornerstone Workforce AI and developer portal: https://www.cornerstoneondemand.com/company/news-room/press-releases/ai-ready-workforces-start-here-the-next-evolution-of-cornerstone-galaxy-at-hr-tech-2025/; tenant API and government environments excluded.
+  - 'cornerstoneondemand.com'
+  - 'www.cornerstoneondemand.com'
+  - 'community.cornerstoneondemand.com'
+  - 'cornerstoneondemand.my.site.com'
+  - 'csod.dev'
+  - 'marketplace.csod.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
