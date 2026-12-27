@@ -1082,6 +1082,11 @@ payload:
   - 'food.houndify.com'
   - 'www.soundhound.com'
   - 'support.soundhound.com'
+  # Luminance contract intelligence (official API and trust center: https://api.luminance.com/swagger-docs ; https://trust.luminance.com/faq)
+  - 'luminance.com'
+  - 'www.luminance.com'
+  - 'api.luminance.com'
+  - 'trust.luminance.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
