@@ -2003,6 +2003,17 @@ payload:
   - 'gateway.remote.com'
   - 'support.remote.com'
   - 'status.remote.com'
+  # Factorial One official AI/MCP and production hosts: https://apidoc.factorialhr.com/docs/mcp-server ; https://apidoc.factorialhr.com/docs/oauth-2 ; https://status.factorialhr.com/
+  - 'factorial.com'
+  - 'factorialhr.com'
+  - 'app.factorialhr.com'
+  - 'apidoc.factorialhr.com'
+  - 'api.factorialhr.com'
+  - 'id.factorialhr.com'
+  - 'mcp.factorialhr.com'
+  - 'code.factorialhr.com'
+  - 'help.factorialhr.com'
+  - 'status.factorialhr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
