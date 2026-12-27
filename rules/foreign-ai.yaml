@@ -2092,6 +2092,11 @@ payload:
   - 'marketplace.ukg.com'
   - 'welcome-us.ukg.net'
   - 'ukgprostatus.statuspage.io'
+  # Visier Vee AI and official public docs/support/status: https://www.visier.com/trust/ai-faqs/ ; https://docs.visier.com/developer/agents/mcp/mcp-overview.htm ; https://www.visier.com/trust/trust-assurance-faqs/
+  - 'www.visier.com'
+  - 'docs.visier.com'
+  - 'help.visier.com'
+  - 'status.visier.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
