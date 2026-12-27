@@ -1265,6 +1265,12 @@ payload:
   - 'docs.unifygtm.com'
   - 'support.unifygtm.com'
   - 'trust.unifygtm.com'
+  # RegieGO and RegieOne AI: https://regie.ai/
+  - 'regie.ai'
+  - 'www.regie.ai'
+  - 'go.regie.ai'
+  - 'app.regie.ai'
+  - 'portal.regie.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
