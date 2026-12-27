@@ -1591,6 +1591,14 @@ payload:
   - 'analytics.recruitcrm.io'
   - 'api.recruitcrm.io'
   - 'help.recruitcrm.io'
+  # Manatal AI recruiting, public API and help: https://developers.manatal.com/reference/getting-started
+  - 'manatal.com'
+  - 'www.manatal.com'
+  - 'app.manatal.com'
+  - 'api.manatal.com'
+  - 'developers.manatal.com'
+  - 'support.manatal.com'
+  - 'status.manatal.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
