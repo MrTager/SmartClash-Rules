@@ -2185,6 +2185,15 @@ payload:
   - 'co1.qualtrics.com'
   - 'iad1.qualtrics.com'
   - 'yul1.qualtrics.com'
+  # Medallia AI official site, docs and reporting asset hosts: https://docs.medallia.com/en/medallia-experience-cloud/integration/trusted-connections/medallia-experience-cloud-ip-addresses-and-host-names
+  - 'medallia.com'
+  - 'www.medallia.com'
+  - 'docs.medallia.com'
+  - 'developer.medallia.com'
+  - 'help.medallia.com'
+  - 'trust.medallia.com'
+  - 'cdn.medallia.com'
+  - 'cdn.appsol.medallia.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
