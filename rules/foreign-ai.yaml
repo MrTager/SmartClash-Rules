@@ -2842,6 +2842,10 @@ payload:
   # Edcafe AI interactive learning: https://www.edcafe.ai/
   - 'www.edcafe.ai'
   - 'app.edcafe.ai'
+  # Class Companion AI tutor and feedback: https://classcompanion.com/
+  - 'classcompanion.com'
+  - 'www.classcompanion.com'
+  - 'help.classcompanion.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
