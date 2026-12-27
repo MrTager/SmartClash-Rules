@@ -2681,6 +2681,11 @@ payload:
   - 'go.praktika.ai'
   - 'learn.praktika.ai'
   - 'try.praktika.ai'
+  # Talkpal AI language tutor and official consumer and business platforms: https://talkpal.ai/terms-and-conditions/
+  - 'talkpal.ai'
+  - 'www.talkpal.ai'
+  - 'app.talkpal.ai'
+  - 'business.talkpal.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
