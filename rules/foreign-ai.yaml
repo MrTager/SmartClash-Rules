@@ -2143,6 +2143,13 @@ payload:
   - 'engage-api.betterworks.com'
   - 'engage-api-insights.betterworks.com'
   - 'engage-api-auth.betterworks.com'
+  # Quantum Workplace Cue AI official site and authentication hosts: https://help.quantumworkplace.com/quantum-workplaces-ai-policy
+  - 'quantumworkplace.com'
+  - 'www.quantumworkplace.com'
+  - 'help.quantumworkplace.com'
+  - 'identity.quantumworkplace.com'
+  - 'auth.quantumworkplace.com'
+  - 'trust.quantumworkplace.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
