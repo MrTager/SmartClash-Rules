@@ -1449,6 +1449,16 @@ payload:
   - 'mcp.leadiq.com'
   - 'developer.leadiq.com'
   - 'data.leadiq.com'
+  # Seamless AI / MCP; official https://seamless.ai/ and https://docs.seamless.ai/mcp/quickstart
+  - 'seamless.ai'
+  - 'www.seamless.ai'
+  - 'login.seamless.ai'
+  - 'api.seamless.ai'
+  - 'mcp.seamless.ai'
+  - 'docs.seamless.ai'
+  - 'help.seamless.ai'
+  - 'status.seamless.ai'
+  - 'www.seamlessaistatus.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
