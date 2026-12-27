@@ -1724,6 +1724,12 @@ payload:
   - 'api.na.teamtailor.com'
   - 'api.au.teamtailor.com'
   - 'status.teamtailor.com'
+  # Wellfound AI recruiting and separate Reach MCP: https://help.wellfound.com/article/1219-connect-wellfound-to-your-ai-assistant ; https://help.wellfound.com/article/1221-connect-wellfound-reach-to-your-ai-assistant
+  - 'wellfound.com'
+  - 'www.wellfound.com'
+  - 'reach.wellfound.com'
+  - 'help.wellfound.com'
+  - 'status.wellfound.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
