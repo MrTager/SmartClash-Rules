@@ -2849,6 +2849,8 @@ payload:
   # TeachAid AI curriculum planning: https://www.teachaid.ca/
   - 'www.teachaid.ca'
   - 'app.teachaid.ca'
+  # EduZen AI tutor: https://eduzen.ai/
+  - 'eduzen.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
