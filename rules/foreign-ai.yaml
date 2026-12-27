@@ -2743,6 +2743,8 @@ payload:
   - 'lingq.com'
   - 'www.lingq.com'
   - 'forum.lingq.com'
+  # Promova AI tutor: https://promova.com/page/ai-tutor
+  - 'promova.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
