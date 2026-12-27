@@ -1184,6 +1184,19 @@ payload:
   - 'copilot.clari.com'
   - 'api-doc.copilot.clari.com'
   - 'rest-api.copilot.clari.com'
+  # Outreach agentic AI and public MCP: https://support.outreach.io/support/solutions/articles/159000429132-ask-outreach-via-chatgpt
+  - 'outreach.io'
+  - 'www.outreach.io'
+  - 'outreach.ai'
+  - 'www.outreach.ai'
+  - 'web.outreach.io'
+  - 'accounts.outreach.io'
+  - 'login.outreach.io'
+  - 'apps.outreach.io'
+  - 'api.outreach.io'
+  - 'developers.outreach.io'
+  - 'support.outreach.io'
+  - 'status.outreach.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
