@@ -2862,6 +2862,9 @@ payload:
   - 'www.essaygrader.ai'
   - 'app.essaygrader.ai'
   - 'help.essaygrader.ai'
+  # CoGrader official AI grading and linked app: https://cograder.com/ai-grader/
+  - 'cograder.com'
+  - 'app.cograder.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
