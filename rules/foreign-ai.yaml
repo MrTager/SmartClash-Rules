@@ -1821,6 +1821,11 @@ payload:
   - 'www.draup.com'
   - 'platform.draup.com'
   - 'mcp.draup.com'
+  # Dover AI hiring, official web app and MCP documentation https://www.dover.com/ai https://docs.dover.com/integrations/mcp-server/
+  - 'dover.com'
+  - 'www.dover.com'
+  - 'app.dover.com'
+  - 'docs.dover.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
