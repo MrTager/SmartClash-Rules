@@ -1780,6 +1780,14 @@ payload:
   - 'www.skima.ai'
   - 'app.skima.ai'
   - 'docs.skima.ai'
+  # TurboHire AI recruitment official site, login, dedicated help and status https://turbohire.co/ https://turbohire.statuspage.io/
+  - 'turbohire.co'
+  - 'www.turbohire.co'
+  - 'new.turbohire.co'
+  - 'app.turbohire.co'
+  - 'knowledge.turbohire.co'
+  - 'turbohire.atlassian.net'
+  - 'turbohire.statuspage.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
