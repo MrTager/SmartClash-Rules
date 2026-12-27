@@ -1395,6 +1395,15 @@ payload:
   - 'mcp.attio.com'
   - 'docs.attio.com'
   - 'status.attio.com'
+  # folk AI CRM; official https://www.folk.app/crm-for-agents and https://developer.folk.app/mcp/connect
+  - 'folk.app'
+  - 'www.folk.app'
+  - 'app.folk.app'
+  - 'api.folk.app'
+  - 'mcp.folk.app'
+  - 'developer.folk.app'
+  - 'help.folk.app'
+  - 'status.folk.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
