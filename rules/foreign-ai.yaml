@@ -2582,6 +2582,12 @@ payload:
   - 'help.curipod.com'
   - 'status.curipod.com'
   - 'curipod.statuspage.io'
+  # Diffit AI teaching and MCP: https://web.diffit.me/diffit-in-claude-for-k12 ; https://claude.com/marketplace/plugins/diffit
+  - 'diffit.me'
+  - 'web.diffit.me'
+  - 'app.diffit.me'
+  - 'support.diffit.me'
+  - 'api.diffit.me'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
