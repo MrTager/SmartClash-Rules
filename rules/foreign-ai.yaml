@@ -1764,6 +1764,12 @@ payload:
   - 'api.breezy.hr'
   - 'mcp.breezy.hr'
   - 'status.breezy.hr'
+  # Mega HR Megan AI official site, login, blog and integration webhook https://www.megahr.com/ https://support.greenhouse.io/hc/en-us/articles/41891430258971-MegaHR-integration
+  - 'megahr.com'
+  - 'www.megahr.com'
+  - 'app.mega.hr'
+  - 'blog.megahr.com'
+  - 'integrations.mega.hr'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
