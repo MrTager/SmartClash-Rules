@@ -1687,6 +1687,11 @@ payload:
   - 'developers.pinpointhq.com'
   - 'app.pinpointhq.com'
   - 'help.pinpoint.support'
+  # Sapia AI interview platform, help, API docs and official legal resources: https://sapia.ai/platform/ ; https://help.sapia.ai/en/articles/3615353-can-we-integrate-sapia-ai-with-our-ats-hris-or-custom-integration
+  - 'sapia.ai'
+  - 'help.sapia.ai'
+  - 'developer.sapia.ai'
+  - 'content.sapia.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
