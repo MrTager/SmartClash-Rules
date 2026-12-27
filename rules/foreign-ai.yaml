@@ -1734,6 +1734,13 @@ payload:
   - 'recruiterflow.com'
   - 'help.recruiterflow.com'
   - 'api.recruiterflow.com'
+  # JobAdder Adder Intelligence, production app and API support: https://jobadder.com/platform/adder-intelligence ; https://jobadder.com/resources/developer-tools
+  - 'jobadder.com'
+  - 'rms.jobadder.com'
+  - 'api.jobadder.com'
+  - 'support.jobadder.com'
+  - 'status.jobadder.com'
+  - 'jobadderapi.zendesk.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
