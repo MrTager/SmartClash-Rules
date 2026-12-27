@@ -1741,6 +1741,14 @@ payload:
   - 'support.jobadder.com'
   - 'status.jobadder.com'
   - 'jobadderapi.zendesk.com'
+  # Crelate AI recruiting, API and MCP: https://www.crelate.com/ai ; https://help.crelate.com/en/articles/16775112-setting-up-your-crelate-mcp-connection
+  - 'crelate.com'
+  - 'www.crelate.com'
+  - 'app.crelate.com'
+  - 'auth.crelate.com'
+  - 'help.crelate.com'
+  - 'mcp.crelate.com'
+  - 'status.crelate.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
