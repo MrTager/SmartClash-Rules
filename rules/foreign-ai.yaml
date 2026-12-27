@@ -1792,6 +1792,10 @@ payload:
   - 'hirevire.com'
   - 'www.hirevire.com'
   - 'app.hirevire.com'
+  # Sprad Atlas AI hiring and official login hosts https://sprad.io/ https://sprad.io/login https://sprad.io/ai-agents
+  - 'sprad.io'
+  - 'recruiting.sprad.io'
+  - 'login.sprad.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
