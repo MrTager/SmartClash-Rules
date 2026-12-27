@@ -2255,6 +2255,11 @@ payload:
   - 'email.betterup.eu'
   - 'mcp.betterup.co'
   - 'betterup.zendesk.com'
+  # CoachHub AIMY AI coach: https://www.coachhub.com/aimy ; https://www.coachhub.com/platform-privacy-policy
+  - 'coachhub.com'
+  - 'www.coachhub.com'
+  - 'app.coachhub.com'
+  - 'dashboard.coachhub.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
