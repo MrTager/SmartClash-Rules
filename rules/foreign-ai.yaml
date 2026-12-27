@@ -1075,6 +1075,13 @@ payload:
   - 'us.livepersonapis.com'
   - 'emea.livepersonapis.com'
   - 'apac.livepersonapis.com'
+  # SoundHound Houndify voice AI (official SDK and support: https://github.com/soundhound/houndify-sdk-go/blob/master/houndify_client.go ; https://support.soundhound.com/hc/en-us/articles/23435230960659-FAQs-and-Support)
+  - 'houndify.com'
+  - 'www.houndify.com'
+  - 'api.houndify.com'
+  - 'food.houndify.com'
+  - 'www.soundhound.com'
+  - 'support.soundhound.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
