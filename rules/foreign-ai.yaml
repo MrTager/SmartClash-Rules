@@ -1404,6 +1404,18 @@ payload:
   - 'developer.folk.app'
   - 'help.folk.app'
   - 'status.folk.app'
+  # Lightfield AI CRM; official https://lightfield.com/ and https://docs.lightfield.app/getting-started/mcp-quickstart/
+  - 'lightfield.com'
+  - 'www.lightfield.com'
+  - 'lightfield.app'
+  - 'www.lightfield.app'
+  - 'crm.lightfield.app'
+  - 'api.lightfield.app'
+  - 'mcp.lightfield.app'
+  - 'api.stytch.lightfield.app'
+  - 'docs.lightfield.app'
+  - 'support.lightfield.app'
+  - 'status.lightfield.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
