@@ -1986,6 +1986,14 @@ payload:
   - 'accounts.adp.com'
   - 'apps.adp.com'
   - 'adpapps.adp.com'
+  # Deel AI and production MCP: https://developer.deel.com/mcp/authorization
+  - 'deel.com'
+  - 'www.deel.com'
+  - 'app.deel.com'
+  - 'developer.deel.com'
+  - 'api.letsdeel.com'
+  - 'help.letsdeel.com'
+  - 'status.deel.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
