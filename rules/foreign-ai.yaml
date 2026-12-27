@@ -2776,6 +2776,9 @@ payload:
   # Quizgecko AI course generation: https://quizgecko.com/api-docs/
   - 'quizgecko.com'
   - 'api.quizgecko.com'
+  # Studley AI study tools: https://www.studley.ai/
+  - 'studley.ai'
+  - 'www.studley.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
