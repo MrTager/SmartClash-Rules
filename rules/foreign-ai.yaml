@@ -2619,6 +2619,14 @@ payload:
   - 'quizizz.com'
   - 'joinmyquiz.com'
   - 'quizizz.app.link'
+  # ClassPoint AI quizzes and insights: https://www.classpoint.io/blog/ways-to-use-classpoint ; https://www.classpoint.io/blog/classpoint-web-app
+  - 'classpoint.io'
+  - 'www.classpoint.io'
+  - 'app.classpoint.io'
+  - 'cdn.classpoint.io'
+  - 'status.classpoint.io'
+  - 'classpoint.app'
+  - 'www.classpoint.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
