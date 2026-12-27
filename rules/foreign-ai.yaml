@@ -1153,6 +1153,15 @@ payload:
   - 'help.onboardmeetings.com'
   - 'trust.onboardmeetings.com'
   - 'onboardmeetings.com'
+  # Jiminny AI conversation intelligence (US/EU app and MCP): https://help.jiminny.com/en/articles/15292810-jiminny-mcp
+  - 'jiminny.com'
+  - 'app.jiminny.com'
+  - 'app.jiminny.eu'
+  - 'help.jiminny.com'
+  - 'trust.jiminny.com'
+  - 'status.jiminny.com'
+  - 'docs.jiminny.com'
+  - 'mcp.jiminny.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
