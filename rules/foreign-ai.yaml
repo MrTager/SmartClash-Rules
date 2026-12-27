@@ -2857,6 +2857,11 @@ payload:
   - 'guides.gradescope.com'
   - 'cdn.gradescope.com'
   - 'gradescope.statuspage.io'
+  # EssayGrader AI grading: https://help.essaygrader.ai/en-us/article/how-does-essaygrader-work-m05caw/
+  - 'essaygrader.ai'
+  - 'www.essaygrader.ai'
+  - 'app.essaygrader.ai'
+  - 'help.essaygrader.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
