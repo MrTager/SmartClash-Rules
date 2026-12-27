@@ -2309,6 +2309,15 @@ payload:
   - 'api.360learning.com'
   - '360learning.readme.io'
   - 'status.360learning.com'
+  # Schoox AI and MCP: https://www.schoox.com/features/schoox-mcp/ ; https://sigmasupport.schoox.com/hc/en-us/articles/41926140439575-Enabling-the-Public-MCP-Model-Context-Protocol-Server
+  - 'schoox.com'
+  - 'www.schoox.com'
+  - 'app.schoox.com'
+  - 'api.schoox.com'
+  - 'support.schoox.com'
+  - 'sigmasupport.schoox.com'
+  - 'community.schoox.com'
+  - 'status.schoox.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
