@@ -2061,6 +2061,15 @@ payload:
   - 'devcommunity.dayforce.com'
   - 'www.dayforcehcm.com'
   - 'dfid.dayforcehcm.com'
+  # Paychex WISE AI, official login and API: https://www.paychex.com/ai ; https://www.paychex.com/security/notice/be-aware-of-fake-paychex-flex-login-pages ; https://developer.paychex.com/documentation
+  - 'paychex.com'
+  - 'www.paychex.com'
+  - 'myapps.paychex.com'
+  - 'paychexflex.com'
+  - 'www.paychexflex.com'
+  - 'developer.paychex.com'
+  - 'api.paychex.com'
+  - 'marketplace.paychex.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
