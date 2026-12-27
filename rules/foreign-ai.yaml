@@ -1229,6 +1229,15 @@ payload:
   - 'api.zoominfo.com'
   - 'mcp.zoominfo.com'
   - 'status.zoominfo.com'
+  # 6sense RevvyAI and public MCP: https://support.6sense.com/docs/6sense-model-context-protocol-mcp-1
+  - '6sense.com'
+  - 'www.6sense.com'
+  - 'api.6sense.com'
+  - 'login.6sense.com'
+  - 'support.6sense.com'
+  - 'revcity.6sense.com'
+  - 'status.6sense.com'
+  - 'learn.6sense.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
