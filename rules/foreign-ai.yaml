@@ -1339,6 +1339,15 @@ payload:
   - 'support.artisan.co'
   - 'status.artisan.co'
   - 'trust.artisan.co'
+  # Smartlead AI assistant and MCP/REST: https://helpcenter.smartlead.ai/en/articles/300-smartlead-mcp-server
+  - 'smartlead.ai'
+  - 'www.smartlead.ai'
+  - 'app.smartlead.ai'
+  - 'api.smartlead.ai'
+  - 'server.smartlead.ai'
+  - 'mcp.smartlead.ai'
+  - 'helpcenter.smartlead.ai'
+  - 'help.smartlead.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
