@@ -2934,6 +2934,10 @@ payload:
   - 'www.documind.chat'
   # PDFPeer official Canadian document AI service: https://pdfpeer.com/privacy
   - 'pdfpeer.com'
+  # DocuChat official AI document chatbot web app and guides: https://docs.docuchat.io/getting-started
+  - 'www.docuchat.io'
+  - 'docs.docuchat.io'
+  - 'app.docuchat.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
