@@ -2496,6 +2496,15 @@ payload:
   - 'developer.percipio.com'
   - 'api.percipio.com'
   - 'dew1-api.percipio.com'
+  # DataCamp AI Tutor and learning API: https://support.datacamp.com/en-us/articles/17599057-datacamp-system-requirements
+  - 'datacamp.com'
+  - 'www.datacamp.com'
+  - 'app.datacamp.com'
+  - 'support.datacamp.com'
+  - 'system-check.datacamp.com'
+  - 'lms-catalog-api.datacamp.com'
+  - 'trust.datacamp.com'
+  - 'status.datacamp.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
