@@ -2748,6 +2748,11 @@ payload:
   # SmallTalk2Me AI language practice: https://smalltalk2.me/about
   - 'smalltalk2.me'
   - 'app.smalltalk2.me'
+  # Pronounce AI coach and MCP: https://www.getpronounce.com/ai-assistants
+  - 'getpronounce.com'
+  - 'www.getpronounce.com'
+  - 'app.getpronounce.com'
+  - 'mcp.getpronounce.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
