@@ -1207,6 +1207,17 @@ payload:
   - 'knowledge.apollo.io'
   - 'trust.apollo.io'
   - 'status.apollo.io'
+  # Clay AI GTM and public MCP/OAuth hosts: https://university.clay.com/docs/connect-to-clay-mcp
+  - 'clay.com'
+  - 'www.clay.com'
+  - 'app.clay.com'
+  - 'api.clay.com'
+  - 'university.clay.com'
+  - 'community.clay.com'
+  - 'trust.clay.com'
+  - 'status.clay.com'
+  - 'privacy.clay.com'
+  - 'agent-docs.clay.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
