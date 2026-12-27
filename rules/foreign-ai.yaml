@@ -1854,6 +1854,14 @@ payload:
   - 'developers.kula.ai'
   - 'support.kula.ai'
   - 'careers.kula.ai'
+  # Hireology AI hiring, app, account service and support https://www.hireology.com/ai https://www.hireology.com/customer-hub https://www.hireology.com/trust-security https://status.hireology.com/
+  - 'hireology.com'
+  - 'www.hireology.com'
+  - 'app.hireology.com'
+  - 'api.hireology.com'
+  - 'support.hireology.com'
+  - 'trust.hireology.com'
+  - 'status.hireology.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
