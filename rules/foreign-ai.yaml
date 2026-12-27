@@ -2609,6 +2609,16 @@ payload:
   - 'assets-cdn.kahoot.it'
   - 'apis.kahoot.it'
   - 'mcp.kahoot.it'
+  # Wayground AI (formerly Quizizz) and official migration: https://help.wayground.com/support/solutions/articles/158000411434-domains-and-email-addresses-to-safelist-for-wayground-formerly-quizizz-
+  - 'wayground.com'
+  - 'www.wayground.com'
+  - 'help.wayground.com'
+  - 'support.wayground.com'
+  - 'forbusiness-help.wayground.com'
+  - 'socket.wayground.com'
+  - 'quizizz.com'
+  - 'joinmyquiz.com'
+  - 'quizizz.app.link'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
