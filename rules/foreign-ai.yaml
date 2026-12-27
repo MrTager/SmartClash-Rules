@@ -1136,6 +1136,13 @@ payload:
   - 'app.appara.ai'
   - 'app2.appara.ai'
   - 'help.appara.ai'
+  # Board Intelligence AI (Report Writer and currently linked Lucia login: https://www.boardintelligence.com/report-writer ; https://www.boardintelligence.com/board-portal-log-in)
+  - 'boardintelligence.com'
+  - 'www.boardintelligence.com'
+  - 'help.boardintelligence.com'
+  - 'support.boardintelligence.com'
+  - 'trust.boardintelligence.com'
+  - 'login.boardiq.co.uk'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
