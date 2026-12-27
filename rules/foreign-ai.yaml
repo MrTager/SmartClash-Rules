@@ -2941,6 +2941,11 @@ payload:
   # PdfGPT official AI PDF workspace and operator terms: https://www.pdfgpt.io/terms-and-condition
   - 'pdfgpt.io'
   - 'www.pdfgpt.io'
+  # DocuPipe document AI production API and former website redirect: https://docs.docupipe.ai/reference/getting-started-with-docupipe
+  - 'www.docupipe.ai'
+  - 'docs.docupipe.ai'
+  - 'app.docupipe.ai'
+  - 'www.docupanda.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
