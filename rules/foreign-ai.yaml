@@ -1901,6 +1901,13 @@ payload:
   - 'www.censia.com'
   - 'developer.censia.com'
   - 'pages.censia.com'
+  # RChilli AI recruitment APIs and MCP: https://docs.rchilli.com/kc/MCP_tools
+  - 'www.rchilli.com'
+  - 'docs.rchilli.com'
+  - 'myaccount.rchilli.com'
+  - 'rest.rchilli.com'
+  - 'searchengine.rchilli.com'
+  - 'mcp.rchilli.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
