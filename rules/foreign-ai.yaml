@@ -2561,6 +2561,11 @@ payload:
   - 'sso.studyfetch.com'
   - 'trust.studyfetch.com'
   - 'status.studyfetch.com'
+  # Gizmo AI Tutor and MCP: https://www.gizmo.ai/privacy/details/ ; https://help.gizmo.ai/en/articles/13011417-how-does-the-ai-tutor-work
+  - 'gizmo.ai'
+  - 'www.gizmo.ai'
+  - 'help.gizmo.ai'
+  - 'mcp.gizmo.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
