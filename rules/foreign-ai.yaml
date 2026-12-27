@@ -1599,6 +1599,15 @@ payload:
   - 'developers.manatal.com'
   - 'support.manatal.com'
   - 'status.manatal.com'
+  # Greenhouse AI and hosted MCP: https://support.greenhouse.io/hc/en-us/articles/52096319906971-Set-up-Greenhouse-MCP-with-supported-AI-tools
+  - 'greenhouse.com'
+  - 'www.greenhouse.com'
+  - 'mcp.greenhouse.io'
+  - 'mcp.us.greenhouse.io'
+  - 'app.greenhouse.io'
+  - 'app2.greenhouse.io'
+  - 'support.greenhouse.io'
+  - 'developers.greenhouse.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
