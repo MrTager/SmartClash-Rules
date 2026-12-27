@@ -1994,6 +1994,15 @@ payload:
   - 'api.letsdeel.com'
   - 'help.letsdeel.com'
   - 'status.deel.com'
+  # Remote Agent and production MCP: https://developer.remote.com/docs/quick-start-guide-2
+  - 'remote.com'
+  - 'www.remote.com'
+  - 'employ.remote.com'
+  - 'developer.remote.com'
+  - 'mcp.remote.com'
+  - 'gateway.remote.com'
+  - 'support.remote.com'
+  - 'status.remote.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
