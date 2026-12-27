@@ -2969,6 +2969,10 @@ payload:
   - 'elis.app.rossum.ai'
   - 'knowledge-base.rossum.ai'
   - 'us.app.rossum.ai'
+  # Doxis AI.dp (formerly Klippa DocHorizon) official platform/API: https://dochorizon.klippa.com/docs/api/tutorial
+  - 'www.klippa.com'
+  - 'dochorizon.klippa.com'
+  - 'www.doxis.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
