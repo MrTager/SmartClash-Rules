@@ -287,6 +287,12 @@ payload:
   - 'www.qanswer.ai'
   - 'app.qanswer.ai'
   - 'doc.qanswer.ai'
+  # amber AI (Germany): https://amber.de/en/product/amberai/ and https://helpcenter.amber.de/en/collections/5572526-api-and-automations
+  - 'amber.de'
+  - 'app.amber.de'
+  - 'helpcenter.amber.de'
+  - 'roadmap.amber.de'
+  - 'developers.ambersearch.de'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
