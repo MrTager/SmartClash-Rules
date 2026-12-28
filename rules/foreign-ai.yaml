@@ -3384,6 +3384,9 @@ payload:
   - 'guardrails-jp-1.quilr.ai'
   - 'guardrails-europe-1.quilr.ai'
   - 'docs.quilrai.dev'
+  # CArouter Canadian hosted inference and first-party status: https://carouter.ai/docs
+  - 'carouter.ai'
+  - 'status.carouter.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
