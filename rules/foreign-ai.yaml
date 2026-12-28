@@ -3289,6 +3289,10 @@ payload:
   # Loynd Norway-hosted AI inference and playground: https://loynd.no/en/developers/
   - 'loynd.no'
   - 'api.loynd.no'
+  # JuiceFactory Swedish hosted inference and portal: https://juicefactory.ai/
+  - 'juicefactory.ai'
+  - 'api.juicefactory.ai'
+  - 'portal.juicefactory.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
