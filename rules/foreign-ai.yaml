@@ -552,6 +552,11 @@ payload:
   - 'platform.klang.ai'
   - 'docs.platform.klang.ai'
   - 'api.platform.klang.ai'
+  # AmiVoice (Japan Advanced Media public speech recognition API): https://docs.amivoice.com/en/amivoice-api/reference/async-http
+  - 'acp.amivoice.com'
+  - 'docs.amivoice.com'
+  - 'acp-api.amivoice.com'
+  - 'acp-api-async.amivoice.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
