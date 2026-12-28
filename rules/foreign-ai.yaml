@@ -3311,6 +3311,8 @@ payload:
   # Berget AI Swedish inference and key console: https://docs.berget.ai/quickstart
   - 'api.berget.ai'
   - 'console.berget.ai'
+  # Infomaniak Euria Swiss AI assistant: https://www.infomaniak.com/en/euria
+  - 'euria.infomaniak.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
