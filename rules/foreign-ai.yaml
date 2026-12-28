@@ -3235,6 +3235,10 @@ payload:
   - 'gateway.yottalabs.ai'
   - 'console.yottalabs.ai'
   - 'docs.yottalabs.ai'
+  # Sference managed AI inference and console: https://sference.com/docs/quickstart
+  - 'sference.com'
+  - 'api.sference.com'
+  - 'app.sference.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
