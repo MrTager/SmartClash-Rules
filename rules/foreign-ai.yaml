@@ -3022,6 +3022,8 @@ payload:
   - 'vantage-us.abbyy.com'
   - 'vantage-eu.abbyy.com'
   - 'vantage-au.abbyy.com'
+  # Unstructured Transform v2 AI document extraction: https://docs.unstructured.io/transform/first-request
+  - 'transform.unstructured.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
