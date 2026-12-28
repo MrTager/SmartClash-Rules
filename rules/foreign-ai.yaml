@@ -385,6 +385,9 @@ payload:
   - 'app.lector.ai'
   - 'legal.app.lector.ai'
   - 'llm.lector.ai'
+  # Aidenhof Document AI (Sweden): https://aidenhof.se/docs/documentapi/environment_test
+  - 'document-api.aidenhof.se'
+  - 'dev-document-api.aidenhof.se'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
