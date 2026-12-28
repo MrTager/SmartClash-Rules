@@ -3279,6 +3279,13 @@ payload:
   - 'heabsy.com'
   - 'api.heabsy.com'
   - 'platform.heabsy.com'
+  # SovInfra inference, console, Arena redirect and status: https://sovinfra.ai/
+  - 'sovinfra.ai'
+  - 'api.sovinfra.ai'
+  - 'app.sovinfra.ai'
+  - 'arena.sovinfra.ai'
+  - 'status.sovinfra.ai'
+  - 'status.sovinfra.cloud'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
