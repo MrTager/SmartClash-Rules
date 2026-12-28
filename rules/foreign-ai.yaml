@@ -272,6 +272,10 @@ payload:
   - 'platform.yep.com'
   # ADITO German AI Runtime dedicated endpoint: https://platform.help.adito.de/docs/how-to-guides/ai/
   - 'ai.adito.cloud'
+  # PaperOffice AI (EU): https://paperoffice.com/en/developer/getting-started/
+  - 'app.paperoffice.ai'
+  - 'api.paperoffice.ai'
+  - 'mcp.paperoffice.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
