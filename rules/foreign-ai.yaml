@@ -747,6 +747,9 @@ payload:
   - 'account.pocketalk.com'
   - 'live.pocketalk.com'
   - 'pocketalk.my.site.com'
+  # Preferred Networks PLaMo Translate (unified web app and official legacy redirect)
+  - 'translate.preferredai.jp'
+  - 'app.translate.preferredai.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
