@@ -810,6 +810,10 @@ payload:
   - 'cloud.voicetext.jp'
   - 'api.voicetext.jp'
   - 'docs.readspeaker.com'
+  # AITuberKit AI character platform (official hosted demo, docs and product site)
+  - 'aituberkit.com'
+  - 'docs.aituberkit.com'
+  - 'promotion.aituberkit.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
