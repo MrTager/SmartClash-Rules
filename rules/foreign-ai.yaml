@@ -867,6 +867,9 @@ payload:
   # Fictionary AI-assisted story editing and current StoryTeller app
   - 'fictionary.co'
   - 'app.fictionary.co'
+  # Snowfox AI invoice automation official product and documentation
+  - 'snowfox.ai'
+  - 'www.snowfox.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
