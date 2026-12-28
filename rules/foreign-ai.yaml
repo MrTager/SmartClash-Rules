@@ -581,6 +581,12 @@ payload:
   - 'api.tiro.ooo'
   - 'mcp.tiro.ooo'
   - 'ax.tiro.ooo'
+  # ReturnZero VITO speech recognition, developer console and batch API: https://www.vito.ai/ and https://developers.rtzr.ai/docs/en/stt-file/
+  - 'www.vito.ai'
+  - 'inapp.vito.ai'
+  - 'developers.rtzr.ai'
+  - 'openapi.vito.ai'
+  - 'blog.rtzr.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
