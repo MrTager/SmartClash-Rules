@@ -3046,6 +3046,11 @@ payload:
   - 'api.docugami.com'
   - 'api-docs.docugami.com'
   - 'help.docugami.com'
+  # DocDigitizer document AI extraction: https://developers.docdigitizer.com/docs/first-api-call
+  - 'www.docdigitizer.com'
+  - 'developers.docdigitizer.com'
+  - 'api.docdigitizer.com'
+  - 'customerportal.docdigitizer.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
