@@ -319,6 +319,9 @@ payload:
   - 'www.gemina.co'
   - 'api.gemina.co'
   - 'console.gemina.co'
+  # Claix (Spain): https://www.claix.dev/documentation/mcp and https://www.claix.dev/documentation/schemas/get-schemas
+  - 'claix.dev'
+  - 'www.claix.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
