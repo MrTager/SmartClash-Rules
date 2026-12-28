@@ -3033,6 +3033,13 @@ payload:
   - 'ade.landing.ai'
   - 'ade.eu-west-1.landing.ai'
   - 'api.ade.eu-west-1.landing.ai'
+  # super.AI document processing Flows and REST API: https://super.ai/flows and https://api.super.ai/
+  - 'super.ai'
+  - 'flows.super.ai'
+  - 'docs.flows.super.ai'
+  - 'docs.super.ai'
+  - 'api.super.ai'
+  - 'api.prod-eu.super.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
