@@ -765,6 +765,9 @@ payload:
   # Next Labs Readable AI PDF translation (official web app and product help)
   - 'readable.jp'
   - 'about.readable.jp'
+  # Mantra Engine AI manga localization and Riatsu AI meeting translation (official hosts)
+  - 'mantra.co.jp'
+  - 'api-ai-translate.topcloud-japan.co.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
