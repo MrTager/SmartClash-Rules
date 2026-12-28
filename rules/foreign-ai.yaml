@@ -3157,6 +3157,9 @@ payload:
   - 'api.infercom.ai'
   - 'docs.infercom.ai'
   - 'cloud.infercom.ai'
+  # Xinference Australia hosted Model API: https://xinference.co/models/deepseek-api
+  - 'xinference.co'
+  - 'cloud.xinference.co'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
