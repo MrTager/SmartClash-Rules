@@ -500,6 +500,11 @@ payload:
   - 'status.sakana.ai'
   # Sakana Marlin research app (Japan): https://sakana.ai/marlin/
   - 'marlin.sakana.ai'
+  # PKSHA ChatAgent (Japan): https://aisaas.pkshatech.com/chatbot/ ; https://learn.microsoft.com/en-us/entra/identity/saas-apps/pksha-chatagent-tutorial
+  - 'www.pkshatech.com'
+  - 'aisaas.pkshatech.com'
+  - 'admin.workplace.bedore.jp'
+  - 'login.admin.workplace.bedore.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
