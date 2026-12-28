@@ -240,6 +240,11 @@ payload:
   - 'aws.ai.mongodb.com'
   # Heroku Managed Inference and Agents US API: https://devcenter.heroku.com/articles/openai-compatibility-chat-completions
   - 'us.inference.heroku.com'
+  # Orq.ai Dutch AI gateway/CLI: https://docs.orq.ai/ai-gateway/get-started/introduction ; https://orq.ai/legal/privacy
+  - 'orq.ai'
+  - 'docs.orq.ai'
+  - 'my.orq.ai'
+  - 'cli.orq.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
