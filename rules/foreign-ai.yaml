@@ -658,6 +658,11 @@ payload:
   - 'speakingtest.ringleplus.com'
   - 'elasolution.com'
   - 'www.elasolution.com'
+  # SELVAS AI SpeechBox and CloudAPI: https://apiservice.selvasai.com/main/ https://cloud.selvasai.com/front/docs
+  - 'www.selvasai.com'
+  - 'apiservice.selvasai.com'
+  - 'apiservice-demo.selvasai.com'
+  - 'cloud.selvasai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
