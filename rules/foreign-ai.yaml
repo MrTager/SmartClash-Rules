@@ -3293,6 +3293,11 @@ payload:
   - 'juicefactory.ai'
   - 'api.juicefactory.ai'
   - 'portal.juicefactory.ai'
+  # AxForge hosted AI inference and developer console: https://dev.axforge.ai/docs/quickstart/
+  - 'axforge.ai'
+  - 'api.axforge.ai'
+  - 'dev.axforge.ai'
+  - 'console.axforge.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
