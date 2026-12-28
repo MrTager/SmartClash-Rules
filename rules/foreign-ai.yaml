@@ -3024,6 +3024,10 @@ payload:
   - 'vantage-au.abbyy.com'
   # Unstructured Transform v2 AI document extraction: https://docs.unstructured.io/transform/first-request
   - 'transform.unstructured.io'
+  # Eden AI gateway console and official docs: https://www.edenai.co/docs/v3/integrations/openai-sdk-python
+  - 'edenai.co'
+  - 'www.edenai.co'
+  - 'app.edenai.run'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
