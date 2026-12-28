@@ -715,6 +715,10 @@ payload:
   - 'api.wovn.io'
   - 'api-docs.wovn.io'
   - 'status.wovn.io'
+  # Rozetta Onyaku AI meeting translation / minutes and dedicated support: https://rozetta-square.jp/navi/7220/
+  - 'onyaku.info'
+  - 'onyaku.zendesk.com'
+  - 'rozetta-square.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
