@@ -282,6 +282,11 @@ payload:
   - 'console.swissdocai.ch'
   - 'api.swissdocai.ch'
   - 'ocr.swissdocai.ch'
+  # QAnswer (France): https://www.qanswer.ai/platform/apis and https://doc.qanswer.ai/en/docs/developers/introduction
+  - 'qanswer.ai'
+  - 'www.qanswer.ai'
+  - 'app.qanswer.ai'
+  - 'doc.qanswer.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
