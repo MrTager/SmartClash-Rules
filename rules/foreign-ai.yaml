@@ -3451,6 +3451,8 @@ payload:
   - 'playground.opentyphoon.ai'
   - 'vision.opentyphoon.ai'
   - 'apps.opentyphoon.ai'
+  # AI Hub coding API (Malaysia): https://ai-hub.my/docs/
+  - 'ai-hub.my'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
