@@ -527,6 +527,16 @@ payload:
   - 'rimo.app'
   - 'guide.rimo.app'
   - 'mcp.rimo.app'
+  # YOMEL (Japan PKSHA Infinity AI meeting assistant): https://support.ai.yomel.co/hc/ja/articles/18101115985433
+  - 'ai.yomel.co'
+  - 'auth.yomel.co'
+  - 'web.yomel.co'
+  - 'api.yomel.co'
+  - 'sync.yomel.co'
+  - 'download.yomel.co'
+  - 'support-cc.ai.yomel.co'
+  - 'support.ai.yomel.co'
+  - 'portal.yomel.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
