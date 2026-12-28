@@ -3353,6 +3353,9 @@ payload:
   - 'datago.id'
   # IONext Indonesia managed model inference: https://ionext.ai/en/signals/api-kompatibel-openai-indonesia
   - 'inference.ionext.ai'
+  # Tuna US hosted model inference and documentation: https://tuna.ai/docs/quickstart
+  - 'api-us.tuna.ai'
+  - 'tuna.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
