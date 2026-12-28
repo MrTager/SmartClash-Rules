@@ -3117,6 +3117,9 @@ payload:
   - 'mcp.inference.net'
   - 'docs.inference.net'
   - 'inference.net'
+  # Hyperstack AI Studio hosted inference: https://docs.hyperstack.cloud/docs/api-reference/section-ai-studio/
+  - 'console.hyperstack.cloud'
+  - 'docs.hyperstack.cloud'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
