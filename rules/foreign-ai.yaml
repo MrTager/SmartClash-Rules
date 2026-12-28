@@ -844,6 +844,9 @@ payload:
   - 'player2.game'
   - 'api.player2.game'
   - 'blog.player2.game'
+  # GladeCore (US on-device AI SDK website and documentation)
+  - 'www.gladecore.com'
+  - 'docs.gladecore.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
