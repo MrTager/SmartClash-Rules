@@ -3356,6 +3356,9 @@ payload:
   # Tuna US hosted model inference and documentation: https://tuna.ai/docs/quickstart
   - 'api-us.tuna.ai'
   - 'tuna.ai'
+  # Bitdeer AI Singapore hosted inference API and developer reference: https://developers.bitdeer.ai/docs/api
+  - 'api-inference.bitdeer.ai'
+  - 'developers.bitdeer.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
