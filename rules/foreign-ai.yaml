@@ -3514,6 +3514,15 @@ payload:
   - 'inference.hindsight.ai'
   - 'images.hindsight.ai'
   - 'status.hindsight.ai'
+  # GreenPT Dutch AI cloud and regional inference: https://greenpt.com/api ; https://www.greenpt.com/blog/greenpt-eu-us-regions
+  - 'greenpt.com'
+  - 'www.greenpt.com'
+  - 'api.greenpt.ai'
+  - 'api.eu.greenpt.ai'
+  - 'api.us.greenpt.ai'
+  - 'docs.greenpt.ai'
+  - 'account.greenpt.ai'
+  - 'apps.greenpt.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
