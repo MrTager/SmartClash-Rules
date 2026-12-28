@@ -587,6 +587,13 @@ payload:
   - 'developers.rtzr.ai'
   - 'openapi.vito.ai'
   - 'blog.rtzr.ai'
+  # Klleon AI digital human Studio and versioned SDKs: https://docs.klleon.k1.klleon.io/en/guide/getting-started.html and https://docs.klleon.io/docs/setup/getting-started
+  - 'klleon.io'
+  - 'docs.klleon.io'
+  - 'docs.klleon.k1.klleon.io'
+  - 'www.studio.klleon.io'
+  - 'klleon.k1.klleon.io'
+  - 'web.sdk.klleon.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
