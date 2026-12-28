@@ -3396,6 +3396,8 @@ payload:
   - 'api.cql.ca'
   - 'app.cql.ca'
   - 'cql.ca'
+  # AiCompute Australia hosted model inference: https://api.aicompute.au/
+  - 'api.aicompute.au'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
