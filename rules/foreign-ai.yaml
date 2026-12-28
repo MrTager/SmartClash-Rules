@@ -3494,6 +3494,8 @@ payload:
   # Answira (Czech Republic): https://www.answira.ai/inference/
   - 'answira.ai'
   - 'www.answira.ai'
+  # Infrasutra AI Gateway: https://infrasutra.com/ai-gateway/
+  - 'llm.infrasutra.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
