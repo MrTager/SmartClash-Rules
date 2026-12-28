@@ -620,6 +620,9 @@ payload:
   - 'optimization.netspresso.ai'
   - 'benchmark.netspresso.ai'
   - 'nota-netspresso.github.io'
+  # Sionic AI OpenGateway model routing console and API: https://opengateway.ai/docs/reference/guides/overview and https://opengateway.ai/legal/terms-of-service
+  - 'opengateway.ai'
+  - 'apis.opengateway.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
