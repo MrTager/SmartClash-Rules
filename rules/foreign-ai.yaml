@@ -388,6 +388,14 @@ payload:
   # Aidenhof Document AI (Sweden): https://aidenhof.se/docs/documentapi/environment_test
   - 'document-api.aidenhof.se'
   - 'dev-document-api.aidenhof.se'
+  # Staple AI (Singapore/APAC and Europe, no China instance): https://www.staple.ai/ ; https://docs.staple.ai/api-reference/v1/documents/scan-asynchronous-document
+  - 'staple.ai'
+  - 'www.staple.ai'
+  - 'docs.staple.ai'
+  - 'app.staple.io'
+  - 'app-eu.staple.io'
+  - 'api.staple.io'
+  - 'api-gateway.staple.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
