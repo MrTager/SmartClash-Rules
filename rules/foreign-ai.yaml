@@ -2973,6 +2973,12 @@ payload:
   - 'www.klippa.com'
   - 'dochorizon.klippa.com'
   - 'www.doxis.com'
+  # Docsumo official document AI web/API and hosted MCP: https://support.docsumo.com/docs/mcp-introduction
+  - 'docsumo.com'
+  - 'www.docsumo.com'
+  - 'support.docsumo.com'
+  - 'app.docsumo.com'
+  - 'mcp.docsumo.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
