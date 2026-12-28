@@ -3335,6 +3335,9 @@ payload:
   - 'cloud.tuas.ai'
   # 1Inference Indonesian AI gateway: https://1inference.com/en
   - 'api.1inference.com'
+  # Inferbase Indian AI gateway and account: https://inferbase.ai/docs/getting-started/quickstart ; https://inferbase.ai/terms
+  - 'api.inferbase.ai'
+  - 'inferbase.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
