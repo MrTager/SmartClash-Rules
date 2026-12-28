@@ -330,6 +330,10 @@ payload:
   - 'kontobee.com'
   - 'app.kontobee.com'
   - 'bookkeeping.eagle-doc.com'
+  # Zerodoc AI document extraction: https://www.zerodoc.io/docs
+  - 'zerodoc.io'
+  - 'www.zerodoc.io'
+  - 'api.zerodoc.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
