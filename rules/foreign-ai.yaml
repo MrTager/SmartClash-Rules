@@ -2998,6 +2998,15 @@ payload:
   - 'app.docparser.com'
   - 'help.docparser.com'
   - 'status.docparser.com'
+  # Mindee V1/V2 document AI platforms: https://docs.mindee.com/ and https://status.mindee.com/
+  - 'mindee.com'
+  - 'www.mindee.com'
+  - 'docs.mindee.com'
+  - 'app.mindee.com'
+  - 'status.mindee.com'
+  - 'api.mindee.net'
+  - 'platform.mindee.com'
+  - 'platform.mindee.net'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
