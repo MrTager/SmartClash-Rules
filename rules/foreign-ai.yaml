@@ -597,6 +597,11 @@ payload:
   # Saltlux LUXIA Cloud Korean LLM platform and inference bridge: https://www.saltlux.com/ko/platform/luxia and https://platform.luxiacloud.com/docs/quickstart
   - 'platform.luxiacloud.com'
   - 'bridge.luxiacloud.com'
+  # Goover AI research agent, public report viewer and official product pages: https://intro.goover.ai/en/ and https://insight.goover.ai/
+  - 'goover.ai'
+  - 'intro.goover.ai'
+  - 'insight.goover.ai'
+  - 'seo.goover.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
