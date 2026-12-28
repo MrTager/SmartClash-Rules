@@ -852,6 +852,9 @@ payload:
   # NovLore (Italy AI writing assistant and authentication)
   - 'novlore.com'
   - 'auth.novlore.com'
+  # Storyloft (US AI-assisted book editor and application)
+  - 'storyloft.app'
+  - 'my.storyloft.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
