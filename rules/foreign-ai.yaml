@@ -614,6 +614,12 @@ payload:
   - 'help.wrtn.ai'
   - 'login.wrtn.ai'
   - 'fe-web-assets.static.wrtn.ai'
+  # Nota AI NetsPresso model optimization, account, benchmark and SDK docs: https://netspresso.ai/ and https://github.com/Nota-NetsPresso/PyNetsPresso
+  - 'netspresso.ai'
+  - 'account.netspresso.ai'
+  - 'optimization.netspresso.ai'
+  - 'benchmark.netspresso.ai'
+  - 'nota-netspresso.github.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
