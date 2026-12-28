@@ -361,6 +361,9 @@ payload:
   - 'mcp.byteit.ai'
   # Quick-Extract document AI platform and API: https://quick-extract.com/about
   - 'quick-extract.com'
+  # Scandora document AI and first-party API: https://scandora.eu/privacy
+  - 'scandora.eu'
+  - 'api.scandora.eu'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
