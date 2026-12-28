@@ -293,6 +293,9 @@ payload:
   - 'helpcenter.amber.de'
   - 'roadmap.amber.de'
   - 'developers.ambersearch.de'
+  # vragen.ai (Netherlands): https://www.vragen.ai/en/docs/searching-via-the-api/
+  - 'www.vragen.ai'
+  - 'app.vragen.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
