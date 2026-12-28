@@ -369,6 +369,10 @@ payload:
   - 'api.scankit.io'
   # PVYai sovereign AI API: https://docs.pvy.swiss/en/pvyapps/pvyai/pvyai-agent/getting-started-with-PVYai-Agent
   - 'ai-api.pvy.swiss'
+  # noima AI document extraction, app and REST API: https://noima.io/docs/adding-documents/
+  - 'noima.io'
+  - 'app.noima.io'
+  - 'api.noima.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
