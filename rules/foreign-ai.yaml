@@ -861,6 +861,9 @@ payload:
   - 'docs.shyeditor.com'
   # Authors A.I. Marlowe manuscript analysis and author dashboard
   - 'authors.ai'
+  # AutoCrit AI writing analysis and member dashboard
+  - 'www.autocrit.com'
+  - 'dashboard.autocrit.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
