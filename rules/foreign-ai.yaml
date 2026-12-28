@@ -3367,6 +3367,11 @@ payload:
   - 'backend.sovereigneg.com'
   - 'sovereigneg.com'
   - 'www.sovereigneg.com'
+  # Zaguan Norway AI gateway, documentation and status: https://www.zaguanai.com/docs/api
+  - 'api.zaguanai.com'
+  - 'zaguanai.com'
+  - 'www.zaguanai.com'
+  - 'status.zaguanai.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
