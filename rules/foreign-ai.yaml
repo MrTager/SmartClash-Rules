@@ -701,6 +701,10 @@ payload:
   - 'www.yaraku.com'
   - 'translate.yaraku.com'
   - 'pages.yaraku.com'
+  # Mirai Translate Japan: AI translation, Plus app and AI video subtitles: https://miraitranslate.com/
+  - 'miraitranslate.com'
+  - 'plus.miraitranslate.com'
+  - 'videotrans.miraitranslate.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
