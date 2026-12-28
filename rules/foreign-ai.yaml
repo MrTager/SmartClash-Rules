@@ -412,6 +412,14 @@ payload:
   - 'api.prod.asgt.visma.ai'
   # CostPocket DIGI AI OCR (Estonia): https://digi.costpocket.com/docs/
   - 'digi.costpocket.com'
+  # T-Systems AI Foundation Services (legacy and old API are active until 2027-01-31): https://docs.llmhub.t-systems.net/api-transition/
+  - 'docs.llmhub.t-systems.net'
+  - 'llm-server.ai.t-systems.net'
+  - 'portal.ai.t-systems.net'
+  - 'llm-server.llmhub.t-systems.net'
+  - 'llm-server.legacy.ai.t-systems.net'
+  - 'apikey.llmhub.t-systems.net'
+  - 'uptime.llmhub.t-systems.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
