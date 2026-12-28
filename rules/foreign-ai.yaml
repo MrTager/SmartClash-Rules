@@ -3203,6 +3203,11 @@ payload:
   - 'docs.lyceum.technology'
   - 'dashboard.lyceum.technology'
   - 'status.lyceum.technology'
+  # AINative Studio Agent Cloud inference API and docs: https://doc.ainative.studio/docs/agent-cloud/inference/
+  - 'ainative.studio'
+  - 'api.ainative.studio'
+  - 'doc.ainative.studio'
+  - 'docs.ainative.studio'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
