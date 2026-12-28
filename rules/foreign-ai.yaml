@@ -505,6 +505,9 @@ payload:
   - 'aisaas.pkshatech.com'
   - 'admin.workplace.bedore.jp'
   - 'login.admin.workplace.bedore.jp'
+  # JAPAN AI Agent and Chat (Japan): https://japan-ai.co.jp/downloads/
+  - 'japan-ai.co.jp'
+  - 'app.japan-ai.co.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
