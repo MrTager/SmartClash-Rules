@@ -3457,6 +3457,11 @@ payload:
   - 'valefront.com'
   - 'dash.valefront.com'
   - 'llm.valefront.com'
+  # IC Lueur AI gateway (Thailand): https://www.ic-lueur.ai/docs/
+  - 'www.ic-lueur.ai'
+  - 'app.ic-lueur.ai'
+  - 'api.ic-lueur.ai'
+  - 'mcp.ic-lueur.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
