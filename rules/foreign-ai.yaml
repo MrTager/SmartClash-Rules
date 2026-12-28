@@ -609,6 +609,11 @@ payload:
   - 'www.ploonet.com'
   - 'studio.ploonet.com'
   - 'workcenter.ploonet.com'
+  # Wrtn AI assistant, support and first-party web account assets: https://help.wrtn.ai/ and https://openai.com/index/wrtn/
+  - 'wrtn.ai'
+  - 'help.wrtn.ai'
+  - 'login.wrtn.ai'
+  - 'fe-web-assets.static.wrtn.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
