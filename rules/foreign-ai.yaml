@@ -849,6 +849,9 @@ payload:
   - 'docs.gladecore.com'
   # Yobabook (Swiss AI interactive fiction website)
   - 'www.yobabook.com'
+  # NovLore (Italy AI writing assistant and authentication)
+  - 'novlore.com'
+  - 'auth.novlore.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
