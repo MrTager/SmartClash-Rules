@@ -768,6 +768,11 @@ payload:
   # Mantra Engine AI manga localization and Riatsu AI meeting translation (official hosts)
   - 'mantra.co.jp'
   - 'api-ai-translate.topcloud-japan.co.jp'
+  # Preferred Networks PLaMo API and Chat (current API and documented active legacy endpoint)
+  - 'plamo.preferredai.jp'
+  - 'docs.plamo.preferredai.jp'
+  - 'api.platform.preferredai.jp'
+  - 'platform.preferredai.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
