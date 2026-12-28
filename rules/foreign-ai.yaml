@@ -594,6 +594,9 @@ payload:
   - 'www.studio.klleon.io'
   - 'klleon.k1.klleon.io'
   - 'web.sdk.klleon.io'
+  # Saltlux LUXIA Cloud Korean LLM platform and inference bridge: https://www.saltlux.com/ko/platform/luxia and https://platform.luxiacloud.com/docs/quickstart
+  - 'platform.luxiacloud.com'
+  - 'bridge.luxiacloud.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
