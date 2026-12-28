@@ -3275,6 +3275,10 @@ payload:
   - 'api.konduit.eu'
   - 'docs.konduit.eu'
   - 'console.konduit.eu'
+  # Heabsy hosted inference and developer console: https://heabsy.com/platform
+  - 'heabsy.com'
+  - 'api.heabsy.com'
+  - 'platform.heabsy.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
