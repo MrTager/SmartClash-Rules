@@ -3331,6 +3331,8 @@ payload:
   - 'panel.dinference.com'
   # Bali LLM Indonesian hosted inference: https://balillm.ai/
   - 'api.balillm.ai'
+  # Tuas Singapore model API and account: https://tuas.ai/
+  - 'cloud.tuas.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
