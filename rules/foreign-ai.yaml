@@ -508,6 +508,14 @@ payload:
   # JAPAN AI Agent and Chat (Japan): https://japan-ai.co.jp/downloads/
   - 'japan-ai.co.jp'
   - 'app.japan-ai.co.jp'
+  # Allganize Alli (Japan): https://docs.allganize.ai/api-reference/ja-1/alli-api ; https://docs.allganize.ai/alliyzgaido/settings/javascript-sdkv2-integration
+  - 'www.allganize.ai'
+  - 'docs.allganize.ai'
+  - 'guide.allganize.ai'
+  - 'app.alli.ai'
+  - 'backend.alli.ai'
+  - 'backend-ja.alli.ai'
+  - 'sdk.alli.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
