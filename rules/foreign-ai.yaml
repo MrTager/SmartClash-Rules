@@ -3253,6 +3253,11 @@ payload:
   # Polarise Drive inference and Rise chat workspace: https://polarise.eu/rise
   - 'api.model-gateway.polarise.app'
   - 'rise.polarise.app'
+  # EUrouter inference gateway and official web/status: https://www.eurouter.ai/docs/quickstart
+  - 'eurouter.ai'
+  - 'www.eurouter.ai'
+  - 'api.eurouter.ai'
+  - 'status.eurouter.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
