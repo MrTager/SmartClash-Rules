@@ -3473,6 +3473,10 @@ payload:
   - 'api.fikraapi.co.ke'
   # Taifa AI (Kenya): https://ai.rcfi.co.ke/
   - 'ai.rcfi.co.ke'
+  # Geek Hub (Mexico/US): https://geekhub.mx/en/llm-gateway
+  - 'geekhub.mx'
+  - 'app.geekhub.mx'
+  - 'api.geekhub.mx'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
