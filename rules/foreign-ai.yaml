@@ -373,6 +373,12 @@ payload:
   - 'noima.io'
   - 'app.noima.io'
   - 'api.noima.io'
+  # Invofox document AI, app, API and MCP documentation: https://developers.invofox.com/documentation/integrating-invofox
+  - 'invofox.com'
+  - 'www.invofox.com'
+  - 'app.invofox.com'
+  - 'api.invofox.com'
+  - 'developers.invofox.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
