@@ -3403,6 +3403,17 @@ payload:
   - 'www.locai.com.au'
   # Code Squirrel Australia dedicated model inference: https://www.codesquirrel.com.au/australian-ai-provider/api/
   - 'llm.codesquirrel.com.au'
+  # ToothFairyAI official regional inference, platform API and MCP: https://docs.toothfairyai.com/tfcode/next/config
+  - 'ai.toothfairyai.com'
+  - 'ais.toothfairyai.com'
+  - 'ai.eu.toothfairyai.com'
+  - 'ais.eu.toothfairyai.com'
+  - 'ai.us.toothfairyai.com'
+  - 'ais.us.toothfairyai.com'
+  - 'api.toothfairyai.com'
+  - 'mcp.toothfairyai.com'
+  - 'docs.toothfairyai.com'
+  - 'toothfairyai.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
