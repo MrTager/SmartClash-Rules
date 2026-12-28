@@ -820,6 +820,9 @@ payload:
   # Cotomo AI conversational characters (official site and browser app)
   - 'cotomo.ai'
   - 'app.cotomo.ai'
+  # Kyarapu (Wrtn) AI character chat (official web service and account/policy host)
+  - 'kyarapu.com'
+  - 'login.kyarapu.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
