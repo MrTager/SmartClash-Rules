@@ -641,6 +641,14 @@ payload:
   - 'aidt.qanda.ai'
   - 'qandahelp.qanda.ai'
   - 'membership-webview.qanda.ai'
+  # Socra AI (formerly Riiid), Santa AI tutoring: https://corp.socra.ai/en/stories/24
+  - 'socra.ai'
+  - 'corp.socra.ai'
+  - 'kr.aitutorsanta.com'
+  - 'ai.aitutorsanta.com'
+  - 'support.aitutorsanta.com'
+  - 'support.riiid.co'
+  - 'shop.aitutorsanta.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
