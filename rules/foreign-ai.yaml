@@ -3164,6 +3164,10 @@ payload:
   - 'scx.ai'
   - 'api.scx.ai'
   - 'platform.scx.ai'
+  # ILaaS application and individual inference APIs: https://www.ilaas.fr/services-inference/
+  - 'www.ilaas.fr'
+  - 'llm.ilaas.fr'
+  - 'devllm.ilaas.fr'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
