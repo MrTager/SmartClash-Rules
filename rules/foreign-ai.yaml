@@ -3250,6 +3250,9 @@ payload:
   - 'api-sherlock.cloudferro.com'
   # evroc Think shared model inference API: https://docs.evroc.com/products/think/shared-models.html
   - 'models.think.evroc.com'
+  # Polarise Drive inference and Rise chat workspace: https://polarise.eu/rise
+  - 'api.model-gateway.polarise.app'
+  - 'rise.polarise.app'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
