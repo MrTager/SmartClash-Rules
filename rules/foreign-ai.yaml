@@ -3073,6 +3073,11 @@ payload:
   - 'api.airparser.com'
   - 'help.airparser.com'
   - 'mcp.airparser.com'
+  # Extracta LABS AI document extraction: https://docs.extracta.ai/data-extraction-api/api-endpoints-data-extraction/1.-create-extraction ; https://extracta.ai/
+  - 'extracta.ai'
+  - 'app.extracta.ai'
+  - 'api.extracta.ai'
+  - 'docs.extracta.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
