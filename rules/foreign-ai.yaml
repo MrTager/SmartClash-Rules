@@ -602,6 +602,9 @@ payload:
   - 'intro.goover.ai'
   - 'insight.goover.ai'
   - 'seo.goover.ai'
+  # Callabo AI meeting transcription and REST API: https://callabo.ai/en and https://callabo.ai/en/developers/quickstart
+  - 'callabo.ai'
+  - 'api.callabo.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
