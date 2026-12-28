@@ -349,6 +349,11 @@ payload:
   - 'www.cambrion.ai'
   - 'docs.cambrion.ai'
   - 'trust.cambrion.ai'
+  # Talonic document AI, API, app and hosted MCP: https://talonic.com/agents
+  - 'talonic.com'
+  - 'api.talonic.com'
+  - 'app.talonic.com'
+  - 'mcp.talonic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
