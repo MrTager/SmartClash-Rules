@@ -521,6 +521,8 @@ payload:
   # Tifana AI Sakura (Japan; root redirects to www): https://www.tifana.ai/
   - 'tifana.ai'
   - 'www.tifana.ai'
+  # AI Gijiroku Toreru-kun (Japan): https://gijirokukun.com/auth/login/
+  - 'gijirokukun.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
