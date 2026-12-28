@@ -433,6 +433,13 @@ payload:
   # SmartOCR (Japan Infordio): https://www.smartocr.jp/solution/api/ ; https://www.smartocr.jp/news/news_version.html
   - 'www.smartocr.jp'
   - 'app.smartocr.jp'
+  # AI inside Japan / DX Suite and Leapnet: https://developer.inside.ai/ja/docs/dx-suite-api/index.html ; https://inside.ai/news/2026/0513_leapnet/
+  - 'inside.ai'
+  - 'developer.inside.ai'
+  - 'help-dxsuite.inside.ai'
+  - 'help-dxsuite-classic.inside.ai'
+  - 'dx-suite.com'
+  - 'leapnet.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
