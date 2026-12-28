@@ -420,6 +420,13 @@ payload:
   - 'llm-server.legacy.ai.t-systems.net'
   - 'apikey.llmhub.t-systems.net'
   - 'uptime.llmhub.t-systems.net'
+  # Corepin (South Korea AI3): https://privacy.corepin.ai/docs/quickstart ; https://corepin.ai/
+  - 'corepin.ai'
+  - 'api.corepin.ai'
+  - 'dlp.corepin.ai'
+  - 'privacy.corepin.ai'
+  - 'mental.corepin.ai'
+  - 'moderation.corepin.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
