@@ -3308,6 +3308,9 @@ payload:
   - 'api.staik.se'
   # Sunrise Swiss model inference: https://documentation.ai.sunrise.ch/maas/
   - 'maas.ai.sunrise.ch'
+  # Berget AI Swedish inference and key console: https://docs.berget.ai/quickstart
+  - 'api.berget.ai'
+  - 'console.berget.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
