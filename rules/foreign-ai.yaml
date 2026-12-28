@@ -462,6 +462,11 @@ payload:
   - 'api.dxocr.com'
   - 'storage.dxocr.com'
   - 'setting.dxocr.com'
+  # User Local ChatAI, support chatbot, and AI textmining sign-in (Japan): https://chat-ai.userlocal.jp/ ; https://textmining.userlocal.jp/
+  - 'chat-ai.userlocal.jp'
+  - 'chatbot.userlocal.jp'
+  - 'textmining.userlocal.jp'
+  - 'auth.userlocal.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
