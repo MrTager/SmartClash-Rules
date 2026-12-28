@@ -3028,6 +3028,11 @@ payload:
   - 'edenai.co'
   - 'www.edenai.co'
   - 'app.edenai.run'
+  # LandingAI ADE current consoles and EU API: https://docs.landing.ai/dpt3/eu and https://docs.landing.ai/dpt3/agentic-api-key
+  - 'docs.landing.ai'
+  - 'ade.landing.ai'
+  - 'ade.eu-west-1.landing.ai'
+  - 'api.ade.eu-west-1.landing.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
