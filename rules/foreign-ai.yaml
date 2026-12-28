@@ -732,6 +732,9 @@ payload:
   - 'tts.mimi.fd.ai'
   - 'tra.mimi.fd.ai'
   - 'asr.mimi.fd.ai'
+  # Kawamura International XMAT Japan AI translation workspace and help: https://help.xmat.work/TOU/XmatTerms.html
+  - 'services.xmat.work'
+  - 'help.xmat.work'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
