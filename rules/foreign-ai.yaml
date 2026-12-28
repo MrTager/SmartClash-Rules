@@ -3138,6 +3138,11 @@ payload:
   - 'connect.spheron.ai'
   - 'app.spheron.ai'
   - 'docs.spheron.network'
+  # Wafer inference API and coding-agent docs: https://docs.wafer.ai/serverless/coding-agents
+  - 'www.wafer.ai'
+  - 'pass.wafer.ai'
+  - 'app.wafer.ai'
+  - 'docs.wafer.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
