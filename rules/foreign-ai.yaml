@@ -847,6 +847,8 @@ payload:
   # GladeCore (US on-device AI SDK website and documentation)
   - 'www.gladecore.com'
   - 'docs.gladecore.com'
+  # Yobabook (Swiss AI interactive fiction website)
+  - 'www.yobabook.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
