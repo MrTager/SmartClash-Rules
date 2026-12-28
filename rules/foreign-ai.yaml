@@ -516,6 +516,8 @@ payload:
   - 'backend.alli.ai'
   - 'backend-ja.alli.ai'
   - 'sdk.alli.ai'
+  # CLINKS Knowleful Chat (Japan): https://www.knowleful.ai/
+  - 'www.knowleful.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
