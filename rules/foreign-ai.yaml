@@ -653,6 +653,11 @@ payload:
   - 'epop.ai'
   - 'www.plang.ai'
   - 'saymore.co.kr'
+  # Ringle AI learning and EDUTEM ELA AI API: https://www.ringleplus.com/en/aitutor https://elasolution.com/service
+  - 'www.ringleplus.com'
+  - 'speakingtest.ringleplus.com'
+  - 'elasolution.com'
+  - 'www.elasolution.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
