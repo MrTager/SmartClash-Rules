@@ -3213,6 +3213,10 @@ payload:
   - 'www.indicstack.ai'
   - 'api.indicstack.ai'
   - 'console.indicstack.ai'
+  # IndieRouter India-hosted inference and chat console: https://indierouter.ai/docs/
+  - 'indierouter.ai'
+  - 'api.indierouter.ai'
+  - 'app.indierouter.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
