@@ -3120,6 +3120,8 @@ payload:
   # Hyperstack AI Studio hosted inference: https://docs.hyperstack.cloud/docs/api-reference/section-ai-studio/
   - 'console.hyperstack.cloud'
   - 'docs.hyperstack.cloud'
+  # Vultr Serverless Inference API: https://docs.vultr.com/how-to-use-vultr-serverless-inference-in-nodejs
+  - 'api.vultrinference.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
