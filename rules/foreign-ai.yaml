@@ -3110,6 +3110,9 @@ payload:
   - 'docaiapi.subgradientlabs.com'
   # Abscode hosted Document AI extraction API: https://abscode.com/developers/docs/document-ai/
   - 'api.abscode.com'
+  # Modal hosted Model API regional inference gateways: https://modal.com/docs/guide/endpoint-integrations
+  - 'inference.us-west.modal.direct'
+  - 'inference.eu-west.modal.direct'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
