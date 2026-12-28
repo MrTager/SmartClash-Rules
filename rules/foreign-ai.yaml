@@ -686,6 +686,13 @@ payload:
   - 'www.vogl.ai'
   - 'support.vogl.ai'
   - 'w.fltcdn.net'
+  # XL8 MediaCAT and EventCAT AI translation: https://www.xl8.ai/documentations
+  - 'www.xl8.ai'
+  - 'api.xl8.ai'
+  - 'api-web.xl8.ai'
+  - 'mediacat.xl8.ai'
+  - 'status.xl8.ai'
+  - 'www.eventcat.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
