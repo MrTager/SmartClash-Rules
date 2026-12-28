@@ -3427,6 +3427,10 @@ payload:
   - 'www.anoman.io'
   - 'app.anoman.io'
   - 'api.anoman.io'
+  # Avibi AI gateway (Vietnam): https://avibi.ai/blog/openai-sdk-base-url/
+  - 'avibi.ai'
+  - 'api.avibi.ai'
+  - 'gateway.avibi.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
