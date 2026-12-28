@@ -3496,6 +3496,12 @@ payload:
   - 'www.answira.ai'
   # Infrasutra AI Gateway: https://infrasutra.com/ai-gateway/
   - 'llm.infrasutra.com'
+  # Bunyan Inference Hub (Saudi Arabia): https://wiki.bunyan.ai/reference/api/
+  - 'bunyan.ai'
+  - 'wiki.bunyan.ai'
+  - 'api.bunyan.ai'
+  - 'app.bunyan.ai'
+  - 'inference-v2.bunyan.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
