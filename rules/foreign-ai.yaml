@@ -570,6 +570,10 @@ payload:
   - 'minu.page'
   - 'notes.minu.page'
   - 'api.minu.page'
+  # daglo (South Korea Action Power AI transcription and NLP API): https://daglo.ai/d/developers
+  - 'daglo.ai'
+  - 'developers.daglo.ai'
+  - 'apis.daglo.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
