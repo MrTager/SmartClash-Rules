@@ -396,6 +396,11 @@ payload:
   - 'app-eu.staple.io'
   - 'api.staple.io'
   - 'api-gateway.staple.io'
+  # CORA / Finland: https://hellocora.co/docs/mcp-connect-assistants ; https://hellocora.co/privacy
+  - 'getcora.co'
+  - 'www.getcora.co'
+  - 'hellocora.co'
+  - 'hellocora.eu'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
