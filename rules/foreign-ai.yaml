@@ -3345,6 +3345,8 @@ payload:
   - 'api.augureai.ca'
   - 'chat.augureai.ca'
   - 'mcp.augureai.ca'
+  # Vatan hosted AI gateway and MCP: https://gateway.vatan.one/docs/docs/ ; https://gateway.vatan.one/docs/docs/cloud/mcp/
+  - 'gateway.vatan.one'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
