@@ -3485,6 +3485,10 @@ payload:
   - 'llmtr.com'
   # Sigmix Inference (Saudi Arabia): https://sigmix.ai/inference
   - 'inference.sigmix.sa'
+  # Bulutistan LLMaaS (Turkey): https://bulutistan.ai/en
+  - 'bulutistan.ai'
+  - 'app.bulutistan.ai'
+  - 'api.bulutistan.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
