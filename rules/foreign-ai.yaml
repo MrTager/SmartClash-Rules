@@ -3315,6 +3315,10 @@ payload:
   - 'euria.infomaniak.com'
   # Verda hosted AI inference: https://docs.verda.com/inference/openai-compatibility/
   - 'inference.verda.com'
+  # Serenity Edge Spanish AI inference, account, status: https://serenityedge.ai/en//
+  - 'api.serenityedge.ai'
+  - 'auth.serenitystar.ai'
+  - 'status.serenityedge.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
