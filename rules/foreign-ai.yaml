@@ -3126,6 +3126,10 @@ payload:
   - 'relax.ai'
   - 'api.relax.ai'
   - 'status.relax.ai'
+  # GMI Cloud hosted MCP and inference console: https://docs.gmicloud.ai/mcp/gmi-mcp-server ; https://docs.gmicloud.ai/inference-engine/playground
+  - 'mcp.gmicloud.ai'
+  - 'docs.gmicloud.ai'
+  - 'console.gmicloud.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
