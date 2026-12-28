@@ -3483,6 +3483,8 @@ payload:
   - 'llm.telnyx.com'
   # LLMTR (Turkey): https://llmtr.com/docs/quickstart/
   - 'llmtr.com'
+  # Sigmix Inference (Saudi Arabia): https://sigmix.ai/inference
+  - 'inference.sigmix.sa'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
