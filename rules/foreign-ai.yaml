@@ -773,6 +773,12 @@ payload:
   - 'docs.plamo.preferredai.jp'
   - 'api.platform.preferredai.jp'
   - 'platform.preferredai.jp'
+  # Kotoba Technologies voice AI (official product, docs and API/authentication hosts)
+  - 'site.kotoba.tech'
+  - 'app.kotoba.tech'
+  - 'docs.kotoba.tech'
+  - 'api.kotobatech.ai'
+  - 'dashboard.kotobatech.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
