@@ -450,6 +450,12 @@ payload:
   # YomiToku Studio (Japan MLism; browser-local OCR, customer-hosted Pro excluded): https://www.mlism.com/products/yomitoku-studio
   - 'yomitoku-studio.mlism.com'
   - 'www.mlism.com'
+  # NetSmile ASR Alpha AI OCR and AI Scan Robo (Japan): https://faq.netsmile.jp/ja/knowledge-base/api%E9%80%A3%E6%90%BA-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89
+  - 'aiocr.ai'
+  - 'faq.netsmile.jp'
+  - 'aiscanrobo.netsmile.jp'
+  - 'alpha.aiscanrobo.netsmile.jp'
+  - 'templateless-api-v2.aiscanrobo.netsmile.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
