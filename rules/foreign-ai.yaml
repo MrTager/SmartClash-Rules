@@ -475,6 +475,9 @@ payload:
   # ChatSense (Japan; official product and workspace sign-in): https://chatsense.jp/law/google-oauth-homepage
   - 'chatsense.jp'
   - 'app.chatpro.jp'
+  # Givery MANA Studio and PEP AI chatbot (Japan; official live product sites): https://gomana.ai/product/mana-studio/ ; https://pep.work/
+  - 'gomana.ai'
+  - 'pep.work'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
