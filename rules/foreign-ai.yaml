@@ -2985,6 +2985,13 @@ payload:
   - 'app.parsio.io'
   - 'help.parsio.io'
   - 'status.parsio.io'
+  # Parseur AI document extraction and MCP: https://parseur.com/agents/ and https://developer.parseur.com/
+  - 'parseur.com'
+  - 'developer.parseur.com'
+  - 'api.parseur.com'
+  - 'app.parseur.com'
+  - 'help.parseur.com'
+  - 'status.parseur.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
