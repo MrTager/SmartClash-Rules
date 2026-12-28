@@ -3180,6 +3180,10 @@ payload:
   - 'helmcode.com'
   - 'api.helmcode.com'
   - 'cloud.helmcode.com'
+  # Blade by Shadow hosted Models inference and console: https://blade.sh/docs/
+  - 'blade.sh'
+  - 'api.models.blade.sh'
+  - 'console.blade.sh'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
