@@ -481,6 +481,9 @@ payload:
   # neoAI Chat (Japan; official current and legacy product pages): https://neoai.jp/neoaichat/ ; https://neosmartchat.neoai.jp/
   - 'neoai.jp'
   - 'neosmartchat.neoai.jp'
+  # Exawizards / exaBase AI (Japan): https://exawizards.com/exabase/gpt/
+  - 'exawizards.com'
+  - 'gai.exabase.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
