@@ -3372,6 +3372,18 @@ payload:
   - 'zaguanai.com'
   - 'www.zaguanai.com'
   - 'status.zaguanai.com'
+  # QuilrAI documented global and regional model gateway endpoints: https://docs.quilrai.dev/llm-gateway/get-started/integration-guide
+  - 'guardrails.us.quilr.ai'
+  - 'guardrails.in.quilr.ai'
+  - 'guardrails.eu.quilr.ai'
+  - 'guardrails.quilr.ai'
+  - 'guardrails-usa-1.quilr.ai'
+  - 'guardrails-usa-2.quilr.ai'
+  - 'guardrails-india-1.quilr.ai'
+  - 'guardrails-india-2.quilr.ai'
+  - 'guardrails-jp-1.quilr.ai'
+  - 'guardrails-europe-1.quilr.ai'
+  - 'docs.quilrai.dev'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
