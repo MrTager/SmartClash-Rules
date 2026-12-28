@@ -800,6 +800,11 @@ payload:
   - 'cir-docs.coefont.cloud'
   - 'cdn.coefont.cloud'
   - 'check.coefont.app'
+  # A.I.VOICE AI speech (official product, web editor login, downloads and activation)
+  - 'aivoice.jp'
+  - 'biz.aivoice.jp'
+  - 'shop.aivoice.jp'
+  - 'activation.ai-j.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
