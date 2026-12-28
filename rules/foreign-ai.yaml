@@ -3417,6 +3417,8 @@ payload:
   # Continuum Labs Australia hosted inference and documentation: https://www.continuumlabs.ai/
   - 'api.continuumlabs.ai'
   - 'www.continuumlabs.ai'
+  # PEKPIK Australian model gateway: https://aiapiv2.pekpik.com/about
+  - 'aiapiv2.pekpik.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
