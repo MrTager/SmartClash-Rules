@@ -3246,6 +3246,8 @@ payload:
   - 'docs.tensorx.ai'
   # Frontiere AI managed inference gateway: https://getfrontiereai.eu/docs
   - 'getfrontiereai.eu'
+  # CloudFerro Sherlock managed inference API: https://www.cloudferro.com/products/managed-genai-services/
+  - 'api-sherlock.cloudferro.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
