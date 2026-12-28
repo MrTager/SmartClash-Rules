@@ -722,6 +722,16 @@ payload:
   # NICT Japan dedicated TexTra machine translation web/API and VoiceTra support: https://www.nict.go.jp/publicity/topics/2025/07/17-1.html ; https://voicetra.nict.go.jp/en/
   - 'mt-auto-minhon-mlt.ucri.jgn-x.jp'
   - 'voicetra.nict.go.jp'
+  # Fairy Devices mimi Japanese cloud speech/translation AI documented endpoints: https://mimi.readme.io/docs/api-endpoint
+  - 'mimi.fairydevices.jp'
+  - 'mimi.readme.io'
+  - 'console.mimi.fd.ai'
+  - 'apis.mimi.fd.ai'
+  - 'auth.mimi.fd.ai'
+  - 'service.mimi.fd.ai'
+  - 'tts.mimi.fd.ai'
+  - 'tra.mimi.fd.ai'
+  - 'asr.mimi.fd.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
