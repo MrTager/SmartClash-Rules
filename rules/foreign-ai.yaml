@@ -829,6 +829,8 @@ payload:
   - 'scatterlab.com'
   # AITOMO AI character voice chat (official web app and help)
   - 'voicevox-chat.com'
+  # MoguChat AI character chat (official browser app and help)
+  - 'moguchat.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
