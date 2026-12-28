@@ -787,6 +787,10 @@ payload:
   - 'udtalk.jp'
   - 'tools.udtalk.jp'
   - 'service.udtalk.jp'
+  # Kodensha OTO Creator and AI Inc. AITalk speech synthesis (official web and documented API)
+  - 'otocreator.jp'
+  - 'www.ai-j.jp'
+  - 'webapi.aitalk.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
