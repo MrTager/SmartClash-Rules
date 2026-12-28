@@ -678,6 +678,14 @@ payload:
   - 'vrew.ai'
   - 'agent.vrew.ai'
   - 'api-release.vrew.ai'
+  # Flitto AI translation, Vogl successor and first-party assets: https://www.flitto.com/ https://www.vogl.ai/
+  - 'www.flitto.com'
+  - 'about.flitto.com'
+  - 'support.flitto.com'
+  - 'imagetr.flitto.com'
+  - 'www.vogl.ai'
+  - 'support.vogl.ai'
+  - 'w.fltcdn.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
