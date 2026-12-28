@@ -3194,6 +3194,9 @@ payload:
   # MangoBoost serverless Model APIs and docs: https://inference.mangoboost.io/docs/reference/api/
   - 'inference.mangoboost.io'
   - 'api.mangoboost.io'
+  # Sakura AI Engine and Simple AI inference APIs: https://manual.sakura.ad.jp/cloud/ai-engine/02-howto.html ; https://manual.sakura.ad.jp/cloud/simple-ai/03-operation-guide.html
+  - 'api.ai.sakura.ad.jp'
+  - 'simpleai.is1.api.sacloud.jp'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
