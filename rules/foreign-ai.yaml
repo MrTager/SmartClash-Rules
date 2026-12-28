@@ -3217,6 +3217,11 @@ payload:
   - 'indierouter.ai'
   - 'api.indierouter.ai'
   - 'app.indierouter.ai'
+  # BharatRouter AI model gateway, MCP and status: https://www.bharatrouter.com/docs/mcp ; https://status.bharatrouter.com/
+  - 'bharatrouter.com'
+  - 'www.bharatrouter.com'
+  - 'api.bharatrouter.com'
+  - 'status.bharatrouter.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
