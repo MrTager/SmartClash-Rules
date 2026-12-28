@@ -3230,6 +3230,11 @@ payload:
   - 'melious.ai'
   - 'api.melious.ai'
   - 'www.melious.ai'
+  # Yotta Labs AI Gateway and developer portal: https://www.yottalabs.ai/ai-gateway
+  - 'www.yottalabs.ai'
+  - 'gateway.yottalabs.ai'
+  - 'console.yottalabs.ai'
+  - 'docs.yottalabs.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
