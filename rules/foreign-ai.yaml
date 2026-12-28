@@ -315,6 +315,10 @@ payload:
   # Tovie Data Agent (UK): https://data-agent.tovie.ai/docs/api-guide/
   - 'tovie.ai'
   - 'data-agent.tovie.ai'
+  # Gemina (Israel): https://www.gemina.co/docs
+  - 'www.gemina.co'
+  - 'api.gemina.co'
+  - 'console.gemina.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
