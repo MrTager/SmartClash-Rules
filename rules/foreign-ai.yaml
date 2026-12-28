@@ -340,6 +340,8 @@ payload:
   - 'docudiveai.com'
   - 'www.docudiveai.com'
   - 'api.docudive.com'
+  # Happy2Extract AI document extraction website: https://happy2extract.be/about
+  - 'happy2extract.be'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
