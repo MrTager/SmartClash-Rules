@@ -3090,6 +3090,13 @@ payload:
   - 'app.sensible.so'
   - 'api.sensible.so'
   - 'docs.sensible.so'
+  # Mathpix AI OCR and Snip: https://mathpix.com/docs ; https://docs.mathpix.com/concepts/eu-data-residency ; https://mathpix.com/blog/pdf-processing-new-pricing
+  - 'mathpix.com'
+  - 'website.mathpix.com'
+  - 'snip.mathpix.com'
+  - 'api.mathpix.com'
+  - 'eu.api.mathpix.com'
+  - 'docs.mathpix.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
