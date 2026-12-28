@@ -3401,6 +3401,8 @@ payload:
   # LocAI Australia hosted model inference and documentation: https://www.locai.com.au/docs
   - 'api.locai.com.au'
   - 'www.locai.com.au'
+  # Code Squirrel Australia dedicated model inference: https://www.codesquirrel.com.au/australian-ai-provider/api/
+  - 'llm.codesquirrel.com.au'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
