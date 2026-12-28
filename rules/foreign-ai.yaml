@@ -805,6 +805,11 @@ payload:
   - 'biz.aivoice.jp'
   - 'shop.aivoice.jp'
   - 'activation.ai-j.jp'
+  # ReadSpeaker Japan / VoiceText AI speech (official product, legacy API and current documentation)
+  - 'readspeaker.jp'
+  - 'cloud.voicetext.jp'
+  - 'api.voicetext.jp'
+  - 'docs.readspeaker.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
