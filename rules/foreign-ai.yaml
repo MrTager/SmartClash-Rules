@@ -574,6 +574,13 @@ payload:
   - 'daglo.ai'
   - 'developers.daglo.ai'
   - 'apis.daglo.ai'
+  # Tiro AI meeting notes, developer platform, REST and MCP: https://docs.tiro.ooo/ko/developers/getting-started/quickstart and https://ax.tiro.ooo/en
+  - 'tiro.ooo'
+  - 'docs.tiro.ooo'
+  - 'platform.tiro.ooo'
+  - 'api.tiro.ooo'
+  - 'mcp.tiro.ooo'
+  - 'ax.tiro.ooo'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
