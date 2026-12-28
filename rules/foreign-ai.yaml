@@ -259,6 +259,10 @@ payload:
   - 'api.andiai.com'
   - 'docs.andiai.com'
   - 'console.andiai.com'
+  # Blopus AI web search API/MCP: https://blopus.ai/docs/ ; https://blopus.ai/privacy
+  - 'blopus.ai'
+  - 'api.blopus.ai'
+  - 'mcp.blopus.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
