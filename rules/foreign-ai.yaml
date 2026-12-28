@@ -3338,6 +3338,9 @@ payload:
   # Inferbase Indian AI gateway and account: https://inferbase.ai/docs/getting-started/quickstart ; https://inferbase.ai/terms
   - 'api.inferbase.ai'
   - 'inferbase.ai'
+  # Inference APIs hosted model gateway and account: https://inferenceapis.com/docs ; https://inferenceapis.com/terms
+  - 'api.inferenceapis.com'
+  - 'inferenceapis.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
