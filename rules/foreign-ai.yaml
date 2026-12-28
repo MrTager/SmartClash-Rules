@@ -2979,6 +2979,12 @@ payload:
   - 'support.docsumo.com'
   - 'app.docsumo.com'
   - 'mcp.docsumo.com'
+  # Parsio official document AI web, production API and service status: https://help.parsio.io/public-api/parsio-public-api
+  - 'parsio.io'
+  - 'api.parsio.io'
+  - 'app.parsio.io'
+  - 'help.parsio.io'
+  - 'status.parsio.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
