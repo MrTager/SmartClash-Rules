@@ -3467,6 +3467,8 @@ payload:
   # AI Hay (Vietnam): https://platform.ai-hay.vn/docs/v1/sdk-python
   - 'api.ai-hay.vn'
   - 'platform.ai-hay.vn'
+  # RumptyCloud AI inference (Nigeria): https://rumptycloud.com/products/inference
+  - 'chat.rumptycloud.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
