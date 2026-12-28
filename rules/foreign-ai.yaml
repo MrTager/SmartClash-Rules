@@ -3134,6 +3134,10 @@ payload:
   - 'friendli.ai'
   - 'learn.friendli.ai'
   - 'status.friendli.ai'
+  # Spheron hosted AI model store and MCP: https://docs.spheron.network/model-store ; https://docs.spheron.network/ai-connections
+  - 'connect.spheron.ai'
+  - 'app.spheron.ai'
+  - 'docs.spheron.network'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
