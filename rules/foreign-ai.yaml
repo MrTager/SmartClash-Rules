@@ -709,6 +709,12 @@ payload:
   - 'www.rozetta.jp'
   - 'www.jukkou.com'
   - 'translate.rozetta-api.io'
+  # WOVN Japan AI localization / translation API (no customer proxy or widgets): https://mx.wovn.io/ ; https://api-docs.wovn.io/v2/
+  - 'wovn.io'
+  - 'mx.wovn.io'
+  - 'api.wovn.io'
+  - 'api-docs.wovn.io'
+  - 'status.wovn.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
