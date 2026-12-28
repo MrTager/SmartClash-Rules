@@ -3054,6 +3054,14 @@ payload:
   # Instabase AI Hub hosted document AI and API: https://docs.instabase.com/api-sdk/using-api-sdk
   - 'aihub.instabase.com'
   - 'docs.instabase.com'
+  # Affinda Extract AI regional apps and MCP: https://docs.affinda.com/integrations/mcp-connector
+  - 'app.affinda.com'
+  - 'app.us1.affinda.com'
+  - 'app.eu1.affinda.com'
+  - 'mcp.affinda.com'
+  - 'mcp.us1.affinda.com'
+  - 'mcp.eu1.affinda.com'
+  - 'docs.affinda.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
