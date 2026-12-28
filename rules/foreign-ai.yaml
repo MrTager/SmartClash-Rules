@@ -779,6 +779,10 @@ payload:
   - 'docs.kotoba.tech'
   - 'api.kotobatech.ai'
   - 'dashboard.kotobatech.ai'
+  # EMYSTI TransHero, MeetingHero and HanasuHero AI language apps (official product hosts)
+  - 'transhero.jp'
+  - 'meeting.emysti.top'
+  - 'hanasuhero.emysti.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
