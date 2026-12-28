@@ -3007,6 +3007,11 @@ payload:
   - 'api.mindee.net'
   - 'platform.mindee.com'
   - 'platform.mindee.net'
+  # Nanonets document AI and NanoIndex: https://docs.nanonets.com/v4/reference/overview and https://nanoindex.nanonets.com/
+  - 'nanonets.com'
+  - 'docs.nanonets.com'
+  - 'status.nanonets.com'
+  - 'nanoindex.nanonets.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
