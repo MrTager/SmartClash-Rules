@@ -3097,6 +3097,10 @@ payload:
   - 'api.mathpix.com'
   - 'eu.api.mathpix.com'
   - 'docs.mathpix.com'
+  # Pen to Print AI handwriting OCR: https://www.pen-to-print.com/handwriting-ocr/ ; https://www.pen-to-print.com/handwriting-ocr-api/
+  - 'www.pen-to-print.com'
+  - 'app.pen-to-print.com'
+  - 'api.pen-to-print.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
