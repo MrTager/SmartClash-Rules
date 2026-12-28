@@ -3387,6 +3387,11 @@ payload:
   # CArouter Canadian hosted inference and first-party status: https://carouter.ai/docs
   - 'carouter.ai'
   - 'status.carouter.ai'
+  # AIOrouter Canadian AI gateway, dashboard, docs and status: https://www.aiorouter.ca/docs/migration-guide
+  - 'api.aiorouter.ca'
+  - 'www.aiorouter.ca'
+  - 'dashboard.aiorouter.ca'
+  - 'status.aiorouter.ca'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
