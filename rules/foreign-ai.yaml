@@ -401,6 +401,15 @@ payload:
   - 'www.getcora.co'
   - 'hellocora.co'
   - 'hellocora.eu'
+  # Visma ML Assets (Smartscan and Autosuggest): https://docs.vml.visma.ai/endpoints/
+  - 'vml.visma.ai'
+  - 'docs.vml.visma.ai'
+  - 'portal.stag.vml.visma.ai'
+  - 'portal.vml.visma.ai'
+  - 'api.stag.ssn.visma.ai'
+  - 'api.prod.ssn.visma.ai'
+  - 'api.stag.asgt.visma.ai'
+  - 'api.prod.asgt.visma.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
