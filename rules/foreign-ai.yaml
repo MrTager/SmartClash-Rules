@@ -447,6 +447,9 @@ payload:
   # DenHo AI OCR (Japan Infordio): https://denho.jp/system.html ; https://denho.jp/news/news_version.html
   - 'denho.jp'
   - 'denho.smartocr.jp'
+  # YomiToku Studio (Japan MLism; browser-local OCR, customer-hosted Pro excluded): https://www.mlism.com/products/yomitoku-studio
+  - 'yomitoku-studio.mlism.com'
+  - 'www.mlism.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
