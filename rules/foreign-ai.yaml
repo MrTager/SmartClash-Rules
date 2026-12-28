@@ -719,6 +719,9 @@ payload:
   - 'onyaku.info'
   - 'onyaku.zendesk.com'
   - 'rozetta-square.jp'
+  # NICT Japan dedicated TexTra machine translation web/API and VoiceTra support: https://www.nict.go.jp/publicity/topics/2025/07/17-1.html ; https://voicetra.nict.go.jp/en/
+  - 'mt-auto-minhon-mlt.ucri.jgn-x.jp'
+  - 'voicetra.nict.go.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
