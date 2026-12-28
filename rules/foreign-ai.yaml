@@ -3270,6 +3270,11 @@ payload:
   - 'api.linkworld.ai'
   - 'app.linkworld.ai'
   - 'docs.linkworld.ai'
+  # Konduit early-access AI gateway: https://konduit.eu/en/lab/openai-compatible-api-europe/
+  - 'konduit.eu'
+  - 'api.konduit.eu'
+  - 'docs.konduit.eu'
+  - 'console.konduit.eu'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
