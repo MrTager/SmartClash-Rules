@@ -233,6 +233,11 @@ payload:
   - 'api.clarifai.com'
   # Voyage AI text embeddings (https://docs.voyageai.com/reference/embeddings-api)
   - 'api.voyageai.com'
+  # Voyage AI by MongoDB Atlas embedding/reranking (AWS public preview): https://www.mongodb.com/docs/voyageai/geographies/
+  - 'ai.mongodb.com'
+  - 'eu.ai.mongodb.com'
+  - 'us.ai.mongodb.com'
+  - 'aws.ai.mongodb.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
