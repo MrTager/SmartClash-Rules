@@ -541,6 +541,17 @@ payload:
   - 'www.smartshoki.com'
   - 'www.otolio.ai'
   - 'otolio.ai'
+  # Klang (Sweden AI meeting and Pianissimo speech API): https://klang.ai/pianissimo-pro/
+  - 'klang.ai'
+  - 'jp.klang.ai'
+  - 'auth.klang.ai'
+  - 'app.klang.ai'
+  - 'help.klang.ai'
+  - 'docs.klang.ai'
+  - 'status.klang.ai'
+  - 'platform.klang.ai'
+  - 'docs.platform.klang.ai'
+  - 'api.platform.klang.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
