@@ -3051,6 +3051,9 @@ payload:
   - 'developers.docdigitizer.com'
   - 'api.docdigitizer.com'
   - 'customerportal.docdigitizer.com'
+  # Instabase AI Hub hosted document AI and API: https://docs.instabase.com/api-sdk/using-api-sdk
+  - 'aihub.instabase.com'
+  - 'docs.instabase.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
