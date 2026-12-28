@@ -674,6 +674,10 @@ payload:
   # ModuVoice Korean AI TTS and MCP: https://moduvoice.com/api-docs https://moduvoice.com/blog/agents-mcp
   - 'moduvoice.com'
   - 'api.moduvoice.com'
+  # Vrew AI video editor and official releases: https://vrew.ai/en/ https://agent.vrew.ai/
+  - 'vrew.ai'
+  - 'agent.vrew.ai'
+  - 'api-release.vrew.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
