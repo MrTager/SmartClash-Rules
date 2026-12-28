@@ -3363,6 +3363,10 @@ payload:
   - 'api.llmtune.io'
   - 'docs.llmtune.io'
   - 'llmtune.io'
+  # SovereignEG Egypt and MENA hosted inference: https://sovereigneg.com/
+  - 'backend.sovereigneg.com'
+  - 'sovereigneg.com'
+  - 'www.sovereigneg.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
