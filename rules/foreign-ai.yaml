@@ -3122,6 +3122,10 @@ payload:
   - 'docs.hyperstack.cloud'
   # Vultr Serverless Inference API: https://docs.vultr.com/how-to-use-vultr-serverless-inference-in-nodejs
   - 'api.vultrinference.com'
+  # relaxAI sovereign AI Model Gateway: https://relax.ai/model-gateway ; https://status.relax.ai/
+  - 'relax.ai'
+  - 'api.relax.ai'
+  - 'status.relax.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
