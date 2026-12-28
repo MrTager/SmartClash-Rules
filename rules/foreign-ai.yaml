@@ -3302,6 +3302,8 @@ payload:
   - 'api.nodion.ai'
   # AKI.IO German AI inference API: https://aki.io/docs/openai-api/openai-quickstart/
   - 'aki.io'
+  # Swiss CSCS LLM inference: https://docs.cscs.ch/services/inference/api/
+  - 'api.inference.cscs.ch'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
