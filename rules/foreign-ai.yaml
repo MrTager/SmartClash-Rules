@@ -3152,6 +3152,11 @@ payload:
   # GPU.ai serverless inference API and docs: https://gpu.ai/docs/api/inference
   - 'gpu.ai'
   - 'api.gpu.ai'
+  # Infercom hosted EU inference API and portal: https://docs.infercom.ai/en/get-started/api-keys-urls
+  - 'infercom.ai'
+  - 'api.infercom.ai'
+  - 'docs.infercom.ai'
+  - 'cloud.infercom.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
