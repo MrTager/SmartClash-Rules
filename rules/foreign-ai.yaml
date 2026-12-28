@@ -3265,6 +3265,11 @@ payload:
   - 'platform.opper.ai'
   - 'gw.opper.ai'
   - 'eu.gw.opper.ai'
+  # LinkWorld AI workspace and preview inference gateway: https://docs.linkworld.ai/docs/api/http-api
+  - 'linkworld.ai'
+  - 'api.linkworld.ai'
+  - 'app.linkworld.ai'
+  - 'docs.linkworld.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
