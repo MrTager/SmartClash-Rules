@@ -3431,6 +3431,11 @@ payload:
   - 'avibi.ai'
   - 'api.avibi.ai'
   - 'gateway.avibi.ai'
+  # Tiarina AI platform (Indonesia): https://tiarina.id/en/docs/
+  - 'tiarina.id'
+  - 'chat.tiarina.id'
+  - 'platform.tiarina.id'
+  - 'api.tiarina.id'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
