@@ -3113,6 +3113,10 @@ payload:
   # Modal hosted Model API regional inference gateways: https://modal.com/docs/guide/endpoint-integrations
   - 'inference.us-west.modal.direct'
   - 'inference.eu-west.modal.direct'
+  # Inference.net hosted Model Context Protocol, docs and dashboard: https://mcp.inference.net/ ; https://docs.inference.net/tools/overview
+  - 'mcp.inference.net'
+  - 'docs.inference.net'
+  - 'inference.net'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
