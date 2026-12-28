@@ -489,6 +489,15 @@ payload:
   # Jinbay GenOCR (Japan; former LP redirects to current site): https://jinbay.co.jp/genocr
   - 'jinbay.co.jp'
   - 'lp.gen-ocr.com'
+  # Sakana AI consumer and enterprise public services (Japan): https://console.sakana.ai/get-started ; https://sakana.ai/api-platform/ ; https://sakana.ai/code/
+  - 'sakana.ai'
+  - 'chat.sakana.ai'
+  - 'translate.sakana.ai'
+  - 'console.sakana.ai'
+  - 'api.sakana.ai'
+  - 'api.platform.sakana.ai'
+  - 'dl.code.sakana.ai'
+  - 'status.sakana.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
