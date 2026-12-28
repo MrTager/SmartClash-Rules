@@ -3084,6 +3084,12 @@ payload:
   - 'dashboard.handwritingocr.com'
   - 'api.handwritingocr.com'
   - 'mcp.handwritingocr.com'
+  # Sensible LLM document extraction and MCP: https://docs.sensible.so/docs/getting-started-ai ; https://docs.sensible.so/reference/mcp
+  - 'sensible.so'
+  - 'www.sensible.so'
+  - 'app.sensible.so'
+  - 'api.sensible.so'
+  - 'docs.sensible.so'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
