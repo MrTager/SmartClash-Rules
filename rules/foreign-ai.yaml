@@ -697,6 +697,10 @@ payload:
   - 'nani.now'
   - 'status.nani.now'
   - 'translatorassets.kiok.jp'
+  # Yaraku Translate AI translation workspace, renamed from YarakuZen: https://www.yaraku.com/en/news/yarakutranslate/
+  - 'www.yaraku.com'
+  - 'translate.yaraku.com'
+  - 'pages.yaraku.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
