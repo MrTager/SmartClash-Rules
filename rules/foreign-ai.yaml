@@ -430,6 +430,9 @@ payload:
   # NHN Cloud Document AI / OCR (old endpoint supported through 2027-07-31): https://docs.nhncloud.com/en/AI%20Service/OCR/en/document-ai-release-notes/
   - 'api-ocr.nhncloudservice.com'
   - 'ocr.api.nhncloudservice.com'
+  # SmartOCR (Japan Infordio): https://www.smartocr.jp/solution/api/ ; https://www.smartocr.jp/news/news_version.html
+  - 'www.smartocr.jp'
+  - 'app.smartocr.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
