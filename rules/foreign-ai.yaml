@@ -3319,6 +3319,8 @@ payload:
   - 'api.serenityedge.ai'
   - 'auth.serenitystar.ai'
   - 'status.serenityedge.ai'
+  # Fixstars Japan inference API: https://www.fixstars.com/ja/products-services/inference-cloud
+  - 'api.fic.fixstars.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
