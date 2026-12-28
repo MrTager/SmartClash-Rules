@@ -3040,6 +3040,12 @@ payload:
   - 'docs.super.ai'
   - 'api.super.ai'
   - 'api.prod-eu.super.ai'
+  # Docugami document AI and MCP: https://help.docugami.com/home/docugami-api and https://www.docugami.com/blog/mcp-server
+  - 'www.docugami.com'
+  - 'app.docugami.com'
+  - 'api.docugami.com'
+  - 'api-docs.docugami.com'
+  - 'help.docugami.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
