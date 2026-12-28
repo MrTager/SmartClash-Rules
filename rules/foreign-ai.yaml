@@ -3067,6 +3067,12 @@ payload:
   - 'api.cloud.hypatos.com'
   # DocuClipper document AI and MCP: https://www.docuclipper.com/docs/connect-docuclipper-to-ai-agents-mcp/
   - 'www.docuclipper.com'
+  # Airparser document AI API and MCP: https://help.airparser.com/public-api/public-api and https://help.airparser.com/airparser-mcp-server/integrate-airparser-mcp-with-cursor
+  - 'airparser.com'
+  - 'app.airparser.com'
+  - 'api.airparser.com'
+  - 'help.airparser.com'
+  - 'mcp.airparser.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
