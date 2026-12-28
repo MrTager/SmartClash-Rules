@@ -245,6 +245,10 @@ payload:
   - 'docs.orq.ai'
   - 'my.orq.ai'
   - 'cli.orq.ai'
+  # Gloo AI inference, Studio and dedicated status: https://docs.gloo.com/getting-started/overview ; https://docs.gloo.com/api-guides/endpoint-types
+  - 'platform.ai.gloo.com'
+  - 'studio.ai.gloo.com'
+  - 'status.ai.gloo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
