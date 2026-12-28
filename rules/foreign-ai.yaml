@@ -298,6 +298,11 @@ payload:
   - 'app.vragen.ai'
   # Nexla dedicated GenAI RAG / MCP API (US): https://docs.nexla.com/genai-rag and https://docs.nexla.com/user-guides/mcp-tools
   - 'api-genai.nexla.io'
+  # feld.ai (Austria): https://docs.feld.ai/developer/authentication
+  - 'feld.ai'
+  - 'app.feld.ai'
+  - 'api.feld.ai'
+  - 'docs.feld.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
