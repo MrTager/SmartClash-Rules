@@ -3101,6 +3101,10 @@ payload:
   - 'www.pen-to-print.com'
   - 'app.pen-to-print.com'
   - 'api.pen-to-print.com'
+  # OODA AI hosted inference, document AI and MCP: https://ooda.ai/api/openai-compatible ; https://ooda.ai/api/mcp ; https://ooda.ai/security/disclosure
+  - 'ooda.ai'
+  - 'platform.ooda.ai'
+  - 'api.ooda.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
