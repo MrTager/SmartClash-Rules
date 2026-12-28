@@ -410,6 +410,8 @@ payload:
   - 'api.prod.ssn.visma.ai'
   - 'api.stag.asgt.visma.ai'
   - 'api.prod.asgt.visma.ai'
+  # CostPocket DIGI AI OCR (Estonia): https://digi.costpocket.com/docs/
+  - 'digi.costpocket.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
