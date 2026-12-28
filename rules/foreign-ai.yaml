@@ -3130,6 +3130,10 @@ payload:
   - 'mcp.gmicloud.ai'
   - 'docs.gmicloud.ai'
   - 'console.gmicloud.ai'
+  # FriendliAI Suite and service documentation: https://friendli.ai/docs/guides/model-apis/quickstart ; https://learn.friendli.ai/articles/4213111023-q10-1-how-do-i-connect-friendliai-with-litellm-or-other-openai-compatible-client ; https://status.friendli.ai/
+  - 'friendli.ai'
+  - 'learn.friendli.ai'
+  - 'status.friendli.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
