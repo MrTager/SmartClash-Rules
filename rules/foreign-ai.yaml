@@ -635,6 +635,12 @@ payload:
   - 'webui.docs.backend.ai'
   - 'console.docs.backend.ai'
   - 'api.cloud.backend.ai'
+  # QANDA AI learning and OCR / tutoring web services: https://mathpresso.com/en/products
+  - 'qanda.ai'
+  - 'ai.qanda.ai'
+  - 'aidt.qanda.ai'
+  - 'qandahelp.qanda.ai'
+  - 'membership-webview.qanda.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
