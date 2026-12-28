@@ -795,6 +795,11 @@ payload:
   - 'aivis-project.com'
   - 'api.aivis-project.com'
   - 'hub.aivis-project.com'
+  # CoeFont AI voice and interpreter (official TTS, documentation, assets and connectivity check)
+  - 'coefont.cloud'
+  - 'cir-docs.coefont.cloud'
+  - 'cdn.coefont.cloud'
+  - 'check.coefont.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
