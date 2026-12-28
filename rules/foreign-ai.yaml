@@ -3469,6 +3469,8 @@ payload:
   - 'platform.ai-hay.vn'
   # RumptyCloud AI inference (Nigeria): https://rumptycloud.com/products/inference
   - 'chat.rumptycloud.com'
+  # Fikra API (Kenya): https://docs.fikraapi.co.ke/africa
+  - 'api.fikraapi.co.ke'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
