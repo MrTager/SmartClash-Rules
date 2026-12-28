@@ -649,6 +649,10 @@ payload:
   - 'support.aitutorsanta.com'
   - 'support.riiid.co'
   - 'shop.aitutorsanta.com'
+  # Korean AI language learning: https://epop.ai/ https://www.plang.ai/us https://saymore.co.kr/tutor
+  - 'epop.ai'
+  - 'www.plang.ai'
+  - 'saymore.co.kr'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
