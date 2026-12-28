@@ -3078,6 +3078,12 @@ payload:
   - 'app.extracta.ai'
   - 'api.extracta.ai'
   - 'docs.extracta.ai'
+  # Handwriting OCR AI transcription: https://www.handwritingocr.com/api/docs/upload-document ; https://www.handwritingocr.com/blog/handwriting-ocr-mcp-server
+  - 'handwritingocr.com'
+  - 'www.handwritingocr.com'
+  - 'dashboard.handwritingocr.com'
+  - 'api.handwritingocr.com'
+  - 'mcp.handwritingocr.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
