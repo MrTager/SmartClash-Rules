@@ -663,6 +663,9 @@ payload:
   - 'apiservice.selvasai.com'
   - 'apiservice-demo.selvasai.com'
   - 'cloud.selvasai.com'
+  # Soundustry speech AI and AsuTalk: https://soundustry.co.kr/en/tech/stt/ https://service.soundustry.co.kr/asutalk/
+  - 'soundustry.co.kr'
+  - 'service.soundustry.co.kr'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
