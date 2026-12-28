@@ -705,6 +705,10 @@ payload:
   - 'miraitranslate.com'
   - 'plus.miraitranslate.com'
   - 'videotrans.miraitranslate.com'
+  # MetaRozetta (formerly T-4OO) AI specialist translation and Rozetta API: https://translate.rozetta-api.io/doc/en/
+  - 'www.rozetta.jp'
+  - 'www.jukkou.com'
+  - 'translate.rozetta-api.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
