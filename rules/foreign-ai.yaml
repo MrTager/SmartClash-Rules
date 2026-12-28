@@ -3502,6 +3502,10 @@ payload:
   - 'api.bunyan.ai'
   - 'app.bunyan.ai'
   - 'inference-v2.bunyan.ai'
+  # getAI: https://getai.cloud/docs ; US operator https://www.infus.ai/about
+  - 'getai.cloud'
+  - 'app.getai.cloud'
+  - 'api.getai.cloud'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
