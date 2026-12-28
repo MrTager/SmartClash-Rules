@@ -3160,6 +3160,10 @@ payload:
   # Xinference Australia hosted Model API: https://xinference.co/models/deepseek-api
   - 'xinference.co'
   - 'cloud.xinference.co'
+  # SCX.ai hosted model inference and platform: https://platform.scx.ai/docs/guides/openai-compatibility
+  - 'scx.ai'
+  - 'api.scx.ai'
+  - 'platform.scx.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
