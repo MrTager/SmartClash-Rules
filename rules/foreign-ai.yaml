@@ -3224,6 +3224,8 @@ payload:
   - 'status.bharatrouter.com'
   # HostYourAI EU Router inference API: https://hostyourai.com/en/service/eu-inference-router
   - 'hostyourai.com'
+  # E2E Networks Blaze inference API: https://www.e2enetworks.com/blaze
+  - 'blaze.e2enetworks.net'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
