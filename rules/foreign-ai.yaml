@@ -254,6 +254,11 @@ payload:
   - 'cloud.goodmem.ai'
   - 'docs.goodmem.ai'
   - 'get.goodmem.ai'
+  # Andi AI search and hosted MCP: https://andiai.com/api ; https://docs.andiai.com/
+  - 'andiai.com'
+  - 'api.andiai.com'
+  - 'docs.andiai.com'
+  - 'console.andiai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
