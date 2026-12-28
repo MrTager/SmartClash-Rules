@@ -3012,6 +3012,12 @@ payload:
   - 'docs.nanonets.com'
   - 'status.nanonets.com'
   - 'nanoindex.nanonets.com'
+  # Veryfi AI document extraction portal and docs: https://faq.veryfi.com/en/articles/9289284-getting-started-guide
+  - 'www.veryfi.com'
+  - 'app.veryfi.com'
+  - 'docs.veryfi.com'
+  - 'faq.veryfi.com'
+  - 'status.veryfi.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
