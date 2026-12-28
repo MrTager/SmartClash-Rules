@@ -2992,6 +2992,12 @@ payload:
   - 'app.parseur.com'
   - 'help.parseur.com'
   - 'status.parseur.com'
+  # DocparserAI document extraction: https://docparser.com/ai and https://docparser.com/api/
+  - 'docparser.com'
+  - 'api.docparser.com'
+  - 'app.docparser.com'
+  - 'help.docparser.com'
+  - 'status.docparser.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
