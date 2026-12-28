@@ -472,6 +472,9 @@ payload:
   - 'my.gotoai.com'
   - 'docs.api.gotoai.com'
   - 'embed.api.gotoai.com'
+  # ChatSense (Japan; official product and workspace sign-in): https://chatsense.jp/law/google-oauth-homepage
+  - 'chatsense.jp'
+  - 'app.chatpro.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
