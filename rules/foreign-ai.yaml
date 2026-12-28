@@ -456,6 +456,12 @@ payload:
   - 'aiscanrobo.netsmile.jp'
   - 'alpha.aiscanrobo.netsmile.jp'
   - 'templateless-api-v2.aiscanrobo.netsmile.jp'
+  # Hammock DX OCR (Japan; official firewall-required service hosts): https://www.hammock.jp/dxocr/prefaq/q02.html
+  - 'dxocr.com'
+  - 'portal.dxocr.com'
+  - 'api.dxocr.com'
+  - 'storage.dxocr.com'
+  - 'setting.dxocr.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
