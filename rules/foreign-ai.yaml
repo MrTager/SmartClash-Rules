@@ -3176,6 +3176,10 @@ payload:
   - 'api.eu.munito.ai'
   - 'api.us.munito.ai'
   - 'status.munito.ai'
+  # Helmcode private EU inference, dashboard and MCP: https://helmcode.com/docs ; https://helmcode.com/docs/mcp
+  - 'helmcode.com'
+  - 'api.helmcode.com'
+  - 'cloud.helmcode.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
