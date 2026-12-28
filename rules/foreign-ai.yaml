@@ -3436,6 +3436,13 @@ payload:
   - 'chat.tiarina.id'
   - 'platform.tiarina.id'
   - 'api.tiarina.id'
+  # ILMU AI inference (Malaysia): https://docs.ilmu.ai/docs/getting-started/overview
+  - 'www.ilmu.ai'
+  - 'chat.ilmu.ai'
+  - 'console.ilmu.ai'
+  - 'docs.ilmu.ai'
+  - 'api.ilmu.ai'
+  - 'cookbook.ilmu.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
