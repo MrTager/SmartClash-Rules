@@ -3191,6 +3191,9 @@ payload:
   - 'aircloud.dev'
   - 'docs.aircloud.dev'
   - 'api.aircloud.dev'
+  # MangoBoost serverless Model APIs and docs: https://inference.mangoboost.io/docs/reference/api/
+  - 'inference.mangoboost.io'
+  - 'api.mangoboost.io'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
