@@ -268,6 +268,8 @@ payload:
   - 'docs.searchbase.md'
   - 'api.searchbase.md'
   - 'mcp.searchbase.md'
+  # Yep AI agent search and MCP platform (Ahrefs): https://platform.yep.com/en/docs/ ; https://platform.yep.com/en/docs/mcp/
+  - 'platform.yep.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
