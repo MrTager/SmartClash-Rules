@@ -3443,6 +3443,14 @@ payload:
   - 'docs.ilmu.ai'
   - 'api.ilmu.ai'
   - 'cookbook.ilmu.ai'
+  # Typhoon Thai AI models: https://docs.opentyphoon.ai/en/quickstart/
+  - 'opentyphoon.ai'
+  - 'www.opentyphoon.ai'
+  - 'docs.opentyphoon.ai'
+  - 'api.opentyphoon.ai'
+  - 'playground.opentyphoon.ai'
+  - 'vision.opentyphoon.ai'
+  - 'apps.opentyphoon.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
