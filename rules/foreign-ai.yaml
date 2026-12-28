@@ -3489,6 +3489,8 @@ payload:
   - 'bulutistan.ai'
   - 'app.bulutistan.ai'
   - 'api.bulutistan.ai'
+  # Salad AI Gateway: https://docs.salad.com/ai-gateway/explanation/overview
+  - 'ai.salad.cloud'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
