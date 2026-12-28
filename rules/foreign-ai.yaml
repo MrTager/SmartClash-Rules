@@ -559,6 +559,9 @@ payload:
   - 'acp-api-async.amivoice.com'
   # ACES Meet (Japan AI meeting transcription and summaries): https://meet.acesinc.co.jp/
   - 'meet.acesinc.co.jp'
+  # ailead (Japan conversational AI agent platform): https://www.ailead.app/
+  - 'www.ailead.app'
+  - 'dashboard.ailead.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
