@@ -336,6 +336,10 @@ payload:
   - 'api.zerodoc.io'
   # DocSolved AI document extraction and REST API: https://docsolved.ai/docs
   - 'docsolved.ai'
+  # DocuDive document AI and documented API: https://docudiveai.com/developer
+  - 'docudiveai.com'
+  - 'www.docudiveai.com'
+  - 'api.docudive.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
