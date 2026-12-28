@@ -326,6 +326,10 @@ payload:
   - 'www.eagle-doc.com'
   - 'docai.eagle-doc.com'
   - 'de.eagle-doc.com'
+  # KontoBee AI bookkeeping and legacy login redirect: https://www.eagle-doc.com/en/bookkeeping/
+  - 'kontobee.com'
+  - 'app.kontobee.com'
+  - 'bookkeeping.eagle-doc.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
