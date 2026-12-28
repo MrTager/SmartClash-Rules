@@ -3187,6 +3187,10 @@ payload:
   # CoreWeave Serverless Inference Playground and documentation: https://docs.coreweave.com/products/inference/serverless
   - 'forge.coreweave.com'
   - 'docs.coreweave.com'
+  # Aircloud documented early-access public inference: https://docs.aircloud.dev/inference/overview
+  - 'aircloud.dev'
+  - 'docs.aircloud.dev'
+  - 'api.aircloud.dev'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
