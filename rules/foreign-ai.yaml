@@ -3168,6 +3168,14 @@ payload:
   - 'www.ilaas.fr'
   - 'llm.ilaas.fr'
   - 'devllm.ilaas.fr'
+  # Munito AI global/EU/US inference and console: https://docs.munito.ai/
+  - 'munito.ai'
+  - 'docs.munito.ai'
+  - 'console.munito.ai'
+  - 'api.munito.ai'
+  - 'api.eu.munito.ai'
+  - 'api.us.munito.ai'
+  - 'status.munito.ai'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
