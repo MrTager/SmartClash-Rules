@@ -444,6 +444,9 @@ payload:
   - 'api-speech.nhncloudservice.com'
   # NHN Cloud AI Fashion image recognition/search API: https://docs.nhncloud.com/zh/AI%20Service/AI%20Fashion/zh/api-guide-v2.0/
   - 'api-aifashion.nhncloudservice.com'
+  # DenHo AI OCR (Japan Infordio): https://denho.jp/system.html ; https://denho.jp/news/news_version.html
+  - 'denho.jp'
+  - 'denho.smartocr.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
