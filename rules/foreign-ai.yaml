@@ -379,6 +379,12 @@ payload:
   - 'app.invofox.com'
   - 'api.invofox.com'
   - 'developers.invofox.com'
+  # Lector document AI and hybrid LLM API: https://legal.app.lector.ai/html/lector.ai_leistungsbeschreibung_hybrid_llm.html
+  - 'lector.ai'
+  - 'www.lector.ai'
+  - 'app.lector.ai'
+  - 'legal.app.lector.ai'
+  - 'llm.lector.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
