@@ -3105,6 +3105,9 @@ payload:
   - 'ooda.ai'
   - 'platform.ooda.ai'
   - 'api.ooda.ai'
+  # Subgradient Labs DocAI document extraction and MCP: https://docai.subgradientlabs.com/docs ; https://docai.subgradientlabs.com/docs/mcp
+  - 'docai.subgradientlabs.com'
+  - 'docaiapi.subgradientlabs.com'
   # Base64 document processing API (https://base64.ai/integrations/)
   - 'base64.ai'
   # Amazon Comprehend North America IPv4 (https://docs.aws.amazon.com/general/latest/gr/comprehend.html)
