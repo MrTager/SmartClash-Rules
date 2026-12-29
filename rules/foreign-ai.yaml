@@ -1718,6 +1718,10 @@ payload:
   - 'www.deciphr.ai'
   - 'app.deciphr.ai'
   - 'help.deciphr.ai'
+  # Trebble AI audio/video text-based editing web and help
+  - 'www.trebble.fm'
+  - 'web.trebble.fm'
+  - 'help.trebble.fm'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
