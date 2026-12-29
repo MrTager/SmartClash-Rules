@@ -1906,6 +1906,10 @@ payload:
   - 'app.tontria.com'
   - 'clips.tontria.com'
   - 'law.tontria.com'
+  # InTheClips (Italy): https://intheclips.com/legal/terms/ ; https://intheclips.com/docs/api/
+  - 'intheclips.com'
+  - 'www.intheclips.com'
+  - 'api.intheclips.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
