@@ -1248,6 +1248,8 @@ payload:
   - 'accounts.works.letr.ai'
   - 'works.letr.ai'
   - 'mcp.letr.ai'
+  # Tooning (Toonsquare, South Korea): official AI webtoon creation service
+  - 'tooning.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
