@@ -2092,6 +2092,11 @@ payload:
   - 'tavosports.com'
   - 'www.tavosports.com'
   - 'app.tavosports.com'
+  # Balltime (AI volleyball analytics; individual web app and Academy; Hudl migration redirects)
+  - 'balltime.com'
+  - 'www.balltime.com'
+  - 'app.balltime.com'
+  - 'academy.balltime.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
