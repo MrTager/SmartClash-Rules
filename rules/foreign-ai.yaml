@@ -1626,6 +1626,15 @@ payload:
   - 'www.ai-media.tv'
   - 'customersupport.ai-media.tv'
   - 'eegcloud.tv'
+  # CaptionHub AI subtitling and documented application/API endpoints
+  - 'www.captionhub.com'
+  - 'app.captionhub.com'
+  - 'api.captionhub.com'
+  - 'api-docs.captionhub.com'
+  - 'support.captionhub.com'
+  - 'resources.captionhub.com'
+  - 'trust.captionhub.com'
+  - 'status.captionhub.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
