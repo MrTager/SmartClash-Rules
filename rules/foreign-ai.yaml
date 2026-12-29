@@ -1056,6 +1056,11 @@ payload:
   - 'app.diffusion.studio'
   - 'api.diffusion.studio'
   - 'docs.diffusion.studio'
+  # Summer Engine: official US AI game development, API and MCP
+  - 'summerengine.com'
+  - 'www.summerengine.com'
+  - 'docs.summerengine.com'
+  - 'mcp.summerengine.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
