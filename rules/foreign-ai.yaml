@@ -1492,6 +1492,11 @@ payload:
   - 'mcp-v2.laratranslate.com'
   # TransPerfect GlobalLink Now AI translation portal (official)
   - 'now.transperfect.com'
+  # RWS Language Weaver Cloud AI translation and regional API (official)
+  - 'portal.languageweaver.com'
+  - 'api.languageweaver.com'
+  - 'us.api.languageweaver.com'
+  - 'developers.languageweaver.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
