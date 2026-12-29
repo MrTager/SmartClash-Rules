@@ -1650,6 +1650,12 @@ payload:
   # Auris AI transcription, translation and subtitle editor
   - 'aurisai.io'
   - 'app.aurisai.io'
+  # HappyScribe AI transcription and documented API/MCP
+  - 'happyscribe.com'
+  - 'www.happyscribe.com'
+  - 'dev.happyscribe.com'
+  - 'help.happyscribe.com'
+  - 'trust.happyscribe.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
