@@ -2174,6 +2174,8 @@ payload:
   - 'www.runna.com'
   - 'web.runna.com'
   - 'support.runna.com'
+  # Kotcha - official AI running coaching website and MCP endpoint
+  - 'www.kotcha.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
