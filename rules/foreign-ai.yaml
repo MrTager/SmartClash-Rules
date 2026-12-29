@@ -1540,6 +1540,12 @@ payload:
   # TranslationOS (Translated, Italy): documented Lara AI production endpoints
   - 'api-mt.translated.com'
   - 'api.translated.com'
+  # ConveyThis (US): AI website translation dashboard and documented API
+  - 'conveythis.com'
+  - 'www.conveythis.com'
+  - 'app.conveythis.com'
+  - 'api.conveythis.com'
+  - 'developers.conveythis.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
