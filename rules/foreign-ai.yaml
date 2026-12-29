@@ -986,6 +986,8 @@ payload:
   - 'story-prompt.ai'
   # GREENLIGHT Writing (US): official AI-assisted filmmaking workspace and support
   - 'greenlightwriting.com'
+  # Cineboard: official AI-assisted film pre-production workspace and help
+  - 'www.cineboard.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
