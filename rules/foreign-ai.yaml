@@ -1338,6 +1338,13 @@ payload:
   - 'www.pairaphrase.com'
   - 'app.pairaphrase.com'
   - 'knowledgebase.pairaphrase.com'
+  # Lingvanex AI translation, account and documented API hosts (Cyprus)
+  - 'lingvanex.com'
+  - 'www.lingvanex.com'
+  - 'account.lingvanex.com'
+  - 'docs.lingvanex.com'
+  - 'api-gl.lingvanex.com'
+  - 'api-b2b.backenster.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
