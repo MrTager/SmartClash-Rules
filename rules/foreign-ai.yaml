@@ -2051,6 +2051,13 @@ payload:
   - 'nacsport.com'
   - 'www.nacsport.com'
   - 'hub.nacsport.com'
+  # GolfFix AI swing motion coaching (MOAIS Inc., South Korea; official sites and linked product documentation)
+  - 'golffix.io'
+  - 'www.golffix.io'
+  - 'go.golffix.io'
+  - 'docs.golffix.io'
+  - 'apex-docs.golffix.io'
+  - 'www.moais.co.kr'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
