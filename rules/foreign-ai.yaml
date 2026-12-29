@@ -1954,6 +1954,13 @@ payload:
   # Sizzle (Hashcut Inc., US) AI highlight creation and first-party assets
   - 'sizzle.gg'
   - 'www.sizzle.gg'
+  # Choppity (Mizko Media, Australia) AI video editor, help and production API/MCP
+  - 'choppity.com'
+  - 'www.choppity.com'
+  - 'app.choppity.com'
+  - 'help.choppity.com'
+  - 'docs.choppity.com'
+  - 'api2.choppity.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
