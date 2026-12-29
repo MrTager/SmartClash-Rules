@@ -1754,6 +1754,11 @@ payload:
   - 'dashboard.audioshake.ai'
   - 'developer.audioshake.ai'
   - 'api.audioshake.ai'
+  # Audo AI (US): official audio cleanup, transcription, REST/MCP and existing Studio service
+  - 'audo.ai'
+  - 'docs.audo.ai'
+  - 'api.audo.ai'
+  - 'app.audostudio.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
