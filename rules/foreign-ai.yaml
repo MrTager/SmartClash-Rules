@@ -2070,6 +2070,12 @@ payload:
   - 'bepro11.com'
   - 'www.bepro11.com'
   - 'terms-and-conditions.bepro11.com'
+  # PlaySight AI SmartCourt analytics (PlaySight Interactive Ltd., Israel; official website and account portals)
+  - 'playsight.com'
+  - 'www.playsight.com'
+  - 'web.playsight.com'
+  - 'accounts.playsight.com'
+  - 'my.playsight.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
