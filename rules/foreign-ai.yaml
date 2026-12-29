@@ -2009,6 +2009,11 @@ payload:
   - 'www.onform.com'
   - 'app.onform.com'
   - 'support.onform.com'
+  # Sportsbox AI kinematic golf coaching (Sportsbox.ai Inc., US; official site, portal and help)
+  - 'sportsbox.ai'
+  - 'www.sportsbox.ai'
+  - '3dgolf.sportsbox.ai'
+  - 'help.sportsbox.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
