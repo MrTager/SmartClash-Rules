@@ -2020,6 +2020,18 @@ payload:
   - 'platform.uplift.ai'
   - 'docs.uplift.ai'
   - 'api.uplift.ai'
+  # Kemtai AI physical therapy (Kemtai Ltd., Israel; official sites, documented API and embed environments)
+  - 'kemtai.com'
+  - 'www.kemtai.com'
+  - 'eu.kemtai.com'
+  - 'docs.kemtai.com'
+  - 'api.kemtai.com'
+  - 'eu-api.kemtai.com'
+  - 'uk-api.kemtai.com'
+  - 'ca-api.kemtai.com'
+  - 'sandbox-api.kemtai.com'
+  - 'embed.kemtai.com'
+  - 'embed.sandbox.kemtai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
