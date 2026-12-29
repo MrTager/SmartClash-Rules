@@ -1912,6 +1912,8 @@ payload:
   - 'api.intheclips.com'
   # Snipri (Türkiye): https://www.snipri.com/about ; https://www.snipri.com/docs/get-started-with-the-api
   - 'www.snipri.com'
+  # NexusClips (Spain; official AI video editor web service)
+  - 'nexusclips.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
