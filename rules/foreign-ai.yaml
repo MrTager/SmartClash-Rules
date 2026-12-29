@@ -1740,6 +1740,13 @@ payload:
   - 'transcripts.listennotes.com'
   - 'www.podcastapi.com'
   - 'changelog.listennotes.com'
+  # Podchaser AI podcast data web, REST/MCP, GraphQL and developer support
+  - 'podchaser.com'
+  - 'www.podchaser.com'
+  - 'developers.podchaser.com'
+  - 'api.podchaser.com'
+  - 'api-docs.podchaser.com'
+  - 'support.podchaser.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
