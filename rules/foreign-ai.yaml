@@ -1291,6 +1291,10 @@ payload:
   - 'aitrans.e4net.net'
   # qlot AI document translation (South Korea)
   - 'qlot.ai'
+  # Linnk Sulsul and DocTranslator AI document translation (US)
+  - 'sulsul.ai'
+  - 'doctranslator.net'
+  - 'www.doctranslator.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
