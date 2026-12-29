@@ -1095,6 +1095,9 @@ payload:
   - 'www.tryaura.dev'
   # Nimble Fox AI game studio (official site, creator API and MCP)
   - 'nimblefox.ai'
+  # MakePlay AI game builder (official web studio and support)
+  - 'makeplay.ai'
+  - 'www.makeplay.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
