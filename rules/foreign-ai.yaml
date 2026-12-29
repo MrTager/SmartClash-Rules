@@ -992,6 +992,9 @@ payload:
   - 'orbstudio.ai'
   # Teleplay AI game maker
   - 'www.teleplay.ai'
+  # runime AI filmmaking and documented MCP
+  - 'runime.com'
+  - 'mcp.runime.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
