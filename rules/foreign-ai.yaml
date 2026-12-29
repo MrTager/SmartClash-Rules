@@ -1964,6 +1964,9 @@ payload:
   # Crayo (Crayo Inc., US) AI clipping editor and documented REST API
   - 'crayo.ai'
   - 'api.crayo.ai'
+  # BIGBRO.AI (US) AI sports video analytics and documented dashboard
+  - 'bigbro.ai'
+  - 'app.bigbro.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
