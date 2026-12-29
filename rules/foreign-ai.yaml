@@ -1983,6 +1983,17 @@ payload:
   - 'app.spiideo.net'
   - 'replay.spiideo.net'
   - 'play.spiideo.com'
+  # Veo Technologies (Denmark, not Google Veo) AI sports analysis and account/help hosts
+  - 'veo.co'
+  - 'www.veo.co'
+  - 'veo.com'
+  - 'www.veo.com'
+  - 'app.veo.co'
+  - 'profile.veo.co'
+  - 'updates.veo.co'
+  - 'status.veo.co'
+  - 'support.veo.co'
+  - 'support.veo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
