@@ -2014,6 +2014,12 @@ payload:
   - 'www.sportsbox.ai'
   - '3dgolf.sportsbox.ai'
   - 'help.sportsbox.ai'
+  # Uplift Labs AI biomechanics (Uplift Labs Inc., US; official site, platform, docs and API)
+  - 'uplift.ai'
+  - 'www.uplift.ai'
+  - 'platform.uplift.ai'
+  - 'docs.uplift.ai'
+  - 'api.uplift.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
