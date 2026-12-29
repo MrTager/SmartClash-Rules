@@ -1356,6 +1356,14 @@ payload:
   - 'localazy.com'
   - 'www.localazy.com'
   - 'api.localazy.com'
+  # LingoHub LINA AI localization, app, API, documentation and status (Austria)
+  - 'lingohub.com'
+  - 'www.lingohub.com'
+  - 'app.lingohub.com'
+  - 'api.lingohub.com'
+  - 'developers.lingohub.com'
+  - 'help.lingohub.com'
+  - 'status.lingohub.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
