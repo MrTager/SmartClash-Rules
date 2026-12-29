@@ -1333,6 +1333,11 @@ payload:
   - 'eco.pangeanic.com'
   - 'docs.pangeanic.com'
   - 'prod.pangeamt.com'
+  # Pairaphrase AI translation, web application, API and support (United States)
+  - 'pairaphrase.com'
+  - 'www.pairaphrase.com'
+  - 'app.pairaphrase.com'
+  - 'knowledgebase.pairaphrase.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
