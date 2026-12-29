@@ -1149,6 +1149,11 @@ payload:
   - 'docs.mint.gg'
   - 'api.mint.gg'
   - 'mcp.mint.gg'
+  # Spline - official AI 3D editor, docs and hosted MCP
+  - 'spline.design'
+  - 'app.spline.design'
+  - 'docs.spline.design'
+  - 'mcp.spline.design'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
