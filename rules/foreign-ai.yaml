@@ -1710,6 +1710,10 @@ payload:
   - 'podscan.fm'
   - 'www.podscan.fm'
   - 'status.podscan.fm'
+  # chopcast AI video repurposing web, app and help
+  - 'www.chopcast.io'
+  - 'app.chopcast.io'
+  - 'help.chopcast.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
