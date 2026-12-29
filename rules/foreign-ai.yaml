@@ -1881,6 +1881,10 @@ payload:
   - 'storycut.com'
   - 'www.storycut.com'
   - 'app.storycut.com'
+  # 2short.ai (Palacky University startup): https://2short.ai/ ; https://2short.ai/terms-of-use
+  - '2short.ai'
+  - 'www.2short.ai'
+  - 'app.2short.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
