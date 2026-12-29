@@ -2119,6 +2119,10 @@ payload:
   - 'partner.zing.coach'
   - 'developer.zing.coach'
   - 'api.dev-ai.coach'
+  # SHRED (AI workout coaching; official website and onboarding)
+  - 'www.shred.app'
+  - 'try.shred.app'
+  - 'android.shred.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
