@@ -1191,6 +1191,15 @@ payload:
   - 'www.plask.ai'
   - 'motion.plask.ai'
   - 'pose-api.plask.ai'
+  # Viggle / PINOC - official AI web, developer API and MCP hosts
+  - 'viggle.ai'
+  - 'www.viggle.ai'
+  - 'portal.viggle.ai'
+  - 'docs.viggle.ai'
+  - 'apis.viggle.ai'
+  - 'api.viggle.ai'
+  - 'meme.mcp.viggle.ai'
+  - 'pinoc.mcp.viggle.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
