@@ -2061,6 +2061,15 @@ payload:
   # ai.io aiScout sports talent analysis (Project 23rd Century Ltd., UK; official web and Control Centre)
   - 'www.ai.io'
   - 'controlcentre.ai.io'
+  # BEPRO AI sports analysis (Bepro Europe GmbH and affiliates; official site, login and verified legacy redirects)
+  - 'bepro.ai'
+  - 'www.bepro.ai'
+  - 'invite.bepro.ai'
+  - 'privacy-policy.bepro.ai'
+  - 'terms-of-use.bepro.ai'
+  - 'bepro11.com'
+  - 'www.bepro11.com'
+  - 'terms-and-conditions.bepro11.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
