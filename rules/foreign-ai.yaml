@@ -1759,6 +1759,10 @@ payload:
   - 'docs.audo.ai'
   - 'api.audo.ai'
   - 'app.audostudio.com'
+  # AudioStrip (UK): official AI speech denoising and audio source separation service
+  - 'audiostrip.co.uk'
+  - 'www.audiostrip.co.uk'
+  - 'audiostrip.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
