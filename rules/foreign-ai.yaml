@@ -1268,6 +1268,8 @@ payload:
   # Toongether (Kartoon Inc, United States): official AI-assisted comics product and redirect
   - 'toongether.ai'
   - 'www.toongether.ai'
+  # Yume Comic (Onka Solutions, United States): official AI comic creation application
+  - 'yumecomic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
