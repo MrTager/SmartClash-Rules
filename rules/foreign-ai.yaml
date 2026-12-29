@@ -1065,6 +1065,8 @@ payload:
   - 'neostack.dev'
   - 'www.neostack.dev'
   - 'docs.neostack.dev'
+  # CodeWisp: official US AI game editor and documentation
+  - 'codewisp.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
