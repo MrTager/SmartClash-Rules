@@ -2041,6 +2041,12 @@ payload:
   - 'www.sportlogiq.com'
   - 'app.sportlogiq.com'
   - 'api.sportlogiq.com'
+  # Metrica Sports AI tracking and GameCloud (Metrica Sports B.V., Netherlands; official site and product portals)
+  - 'metrica-sports.com'
+  - 'www.metrica-sports.com'
+  - 'account.metrica-sports.com'
+  - 'drive.metrica-sports.com'
+  - 'getplay.metrica-sports.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
