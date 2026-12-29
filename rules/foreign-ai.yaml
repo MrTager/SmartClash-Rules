@@ -1508,6 +1508,12 @@ payload:
   # Acolad Lia Go and AI-assisted Lia Services portals (official)
   - 'lia.acolad.ai'
   - 'portal.acolad.com'
+  # Language IO (US): AI translation, customer portal and documented API
+  - 'languageio.com'
+  - 'support.languageio.com'
+  - 'golinguist.com'
+  - 'eu.golinguist.com'
+  - 'agw.golinguist.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
