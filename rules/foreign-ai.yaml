@@ -1517,6 +1517,10 @@ payload:
   # POEditor (US): AI localization platform and official hosted MCP
   - 'poeditor.com'
   - 'mcp.poeditor.com'
+  # SimpleLocalize (Poland): AI localization, API and hosted MCP
+  - 'simplelocalize.io'
+  - 'www.simplelocalize.io'
+  - 'api.simplelocalize.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
