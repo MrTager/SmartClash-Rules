@@ -2004,6 +2004,11 @@ payload:
   - 'swing.tennis'
   # FullCourt.ai (WingWarp, US) AI sports video service official website
   - 'www.fullcourt.ai'
+  # Onform AI sports motion analysis (Onform Inc., US; official site, web app and help)
+  - 'onform.com'
+  - 'www.onform.com'
+  - 'app.onform.com'
+  - 'support.onform.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
