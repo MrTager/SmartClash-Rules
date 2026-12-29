@@ -882,6 +882,10 @@ payload:
   - 'glcoverage.com'
   - 'app.glcoverage.com'
   - 'www.glcoverage.com'
+  # Scriptlaunch AI-assisted screenwriting and analysis official application
+  - 'scriptlaunch.com'
+  - 'www.scriptlaunch.com'
+  - 'app.scriptlaunch.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
