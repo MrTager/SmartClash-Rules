@@ -1186,6 +1186,11 @@ payload:
   - 'create.rokoko.com'
   - 'vision.rokoko.com'
   - 'support.rokoko.com'
+  # Plask - official AI motion capture web app and pose API
+  - 'plask.ai'
+  - 'www.plask.ai'
+  - 'motion.plask.ai'
+  - 'pose-api.plask.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
