@@ -898,6 +898,11 @@ payload:
   - 'api.rivetai.com'
   - 'mcp.rivetai.com'
   - 'www.help.rivetai.com'
+  # FinalBit AI filmmaking and the official NolanAI migration redirect
+  - 'nolanai.app'
+  - 'finalbitai.com'
+  - 'www.finalbitai.com'
+  - 'help.finalbitai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
