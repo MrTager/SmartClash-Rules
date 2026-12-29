@@ -1287,6 +1287,8 @@ payload:
   - 'asset.jamake.io'
   # INKR Studio AI localization (Singapore)
   - 'mystudio.inkr.com'
+  # E4NET AITrans document translation (South Korea)
+  - 'aitrans.e4net.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
