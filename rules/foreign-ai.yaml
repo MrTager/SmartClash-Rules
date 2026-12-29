@@ -1301,6 +1301,11 @@ payload:
   - 'translate.taia.io'
   - 'api.taia.io'
   - 'app.taia.io'
+  # BeringAI translation (South Korea and Singapore)
+  - 'beringlab.com'
+  - 'www.beringlab.com'
+  - 'app.beringlab.com'
+  - 'api.beringlab.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
