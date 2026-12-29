@@ -1106,6 +1106,11 @@ payload:
   - 'astrocade.com'
   - 'www.astrocade.com'
   - 'mcp.astrocade.com'
+  # Ludo AI game asset and design tools (official site, app, REST API and MCP)
+  - 'ludo.ai'
+  - 'app.ludo.ai'
+  - 'api.ludo.ai'
+  - 'mcp.ludo.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
