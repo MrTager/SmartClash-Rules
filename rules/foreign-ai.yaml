@@ -2195,6 +2195,11 @@ payload:
   - 'www.dr-muscle.com'
   - 'x.dr-muscle.com'
   - 'my.dr-muscle.com'
+  # Evolve Training App (official AI expert system and account portal)
+  - 'evolveai.app'
+  - 'www.evolveai.app'
+  - 'www.evolvetrainingapp.com'
+  - 'account.evolveai.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
