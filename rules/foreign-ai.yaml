@@ -1154,6 +1154,10 @@ payload:
   - 'app.spline.design'
   - 'docs.spline.design'
   - 'mcp.spline.design'
+  # Masterpiece X - official WorldEngen AI 3D production service
+  - 'masterpiecex.com'
+  - 'www.masterpiecex.com'
+  - 'worldengen.masterpiecex.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
