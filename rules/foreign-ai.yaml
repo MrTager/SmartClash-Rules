@@ -1635,6 +1635,12 @@ payload:
   - 'resources.captionhub.com'
   - 'trust.captionhub.com'
   - 'status.captionhub.com'
+  # 3Play Media AI accessibility, localization and production API
+  - 'www.3playmedia.com'
+  - 'account.3playmedia.com'
+  - 'api.3playmedia.com'
+  - 'support.3playmedia.com'
+  - 'docs.3playmedia.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
