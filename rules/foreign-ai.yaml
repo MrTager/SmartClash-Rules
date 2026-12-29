@@ -1429,6 +1429,15 @@ payload:
   - 'customer-happiness.unbabel.com'
   - 'status.unbabel.com'
   - 'help.unbabel.com'
+  # Smartling LanguageAI translation, dashboard/API/MCP and support (official)
+  - 'smartling.com'
+  - 'www.smartling.com'
+  - 'dashboard.smartling.com'
+  - 'api.smartling.com'
+  - 'api-reference.smartling.com'
+  - 'mcp.smartling.com'
+  - 'help.smartling.com'
+  - 'status.smartling.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
