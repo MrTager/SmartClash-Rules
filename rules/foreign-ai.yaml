@@ -2036,6 +2036,11 @@ payload:
   - 'skillcorner.com'
   - 'www.skillcorner.com'
   - 'landing.skillcorner.com'
+  # Sportlogiq AI sports analytics (Montreal, Canada; Teamworks; official iCE and both live APIs)
+  - 'sportlogiq.com'
+  - 'www.sportlogiq.com'
+  - 'app.sportlogiq.com'
+  - 'api.sportlogiq.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
