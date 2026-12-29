@@ -1166,6 +1166,16 @@ payload:
   - 'docs.kaedim3d.com'
   - 'info.kaedim3d.com'
   - 'api.kaedim3d.com'
+  # Move AI - official motion capture service, portals, help and API
+  - 'move.ai'
+  - 'www.move.ai'
+  - 'platform.move.ai'
+  - 'dev.move.ai'
+  - 'api.move.ai'
+  - 'developers.move.ai'
+  - 'app.move.ai'
+  - 'help.move.ai'
+  - 'docs.move.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
