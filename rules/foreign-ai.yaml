@@ -1951,6 +1951,9 @@ payload:
   - 'fragcut.io'
   # Clipton (India; official AI video editor web and app)
   - 'clipton.in'
+  # Sizzle (Hashcut Inc., US) AI highlight creation and first-party assets
+  - 'sizzle.gg'
+  - 'www.sizzle.gg'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
