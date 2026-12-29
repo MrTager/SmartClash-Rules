@@ -1702,6 +1702,10 @@ payload:
   - 'swellai.com'
   - 'www.swellai.com'
   - 'app.swellai.com'
+  # Podsqueeze AI podcast transcription and official MCP
+  - 'podsqueeze.com'
+  - 'www.podsqueeze.com'
+  - 'mcp.podsqueeze.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
