@@ -1976,6 +1976,13 @@ payload:
   - 'you.pixellot.tv'
   - 'docs.pixellot.tv'
   - 'you-policy.pixellot.tv'
+  # Spiideo (Sweden) AI sports video analysis, replay, production and help
+  - 'spiideo.com'
+  - 'www.spiideo.com'
+  - 'support.spiideo.com'
+  - 'app.spiideo.net'
+  - 'replay.spiideo.net'
+  - 'play.spiideo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
