@@ -2081,6 +2081,13 @@ payload:
   - 'coachnow.io'
   - 'app.coachnow.io'
   - 'help.coachnow.io'
+  # SportsVisio (AI sports analytics; official website, web app, help and MCP)
+  - 'sportsvisio.com'
+  - 'www.sportsvisio.com'
+  - 'stats.sportsvisio.com'
+  - 'help.sportsvisio.com'
+  - 'mcp.sportsvisio.com'
+  - 'mcp.sportsvisio-api.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
