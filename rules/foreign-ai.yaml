@@ -1118,6 +1118,10 @@ payload:
   - 'v3.app.sloyd.ai'
   - 'api.sloyd.ai'
   - 'api-dashboard.sloyd.ai'
+  # GDevelop AI game editor (official site, docs and web editor; no game hosting)
+  - 'gdevelop.io'
+  - 'wiki.gdevelop.io'
+  - 'editor.gdevelop.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
