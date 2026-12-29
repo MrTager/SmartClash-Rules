@@ -1220,6 +1220,9 @@ payload:
   # Lyra AI manga editor (Lyra Japan)
   - 'lyra-japan-manga.com'
   - 'app.lyra-editor.com'
+  # Genga Studio AI manga authoring (Japan Nexus Catalyst, Japan)
+  - 'lp.genga.jp'
+  - 'studio.genga.jp'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
