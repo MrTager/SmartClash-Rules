@@ -1800,6 +1800,9 @@ payload:
   - 'help.listener.com'
   - 'api.listener.com'
   - 'mcp.listener.com'
+  # Recast Studio (Bit By Bit Labs): official AI video editing and content repurposing hosts
+  - 'recast.studio'
+  - 'app.recast.studio'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
