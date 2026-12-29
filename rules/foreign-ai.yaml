@@ -1200,6 +1200,9 @@ payload:
   - 'api.viggle.ai'
   - 'meme.mcp.viggle.ai'
   - 'pinoc.mcp.viggle.ai'
+  # Cascadeur - official AI-assisted animation and cloud generation website
+  - 'cascadeur.com'
+  - 'www.cascadeur.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
