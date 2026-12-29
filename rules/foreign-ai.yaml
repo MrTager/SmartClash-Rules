@@ -1970,6 +1970,12 @@ payload:
   # Magnifi (Sportz Interactive, India) AI video highlight platform official sites
   - 'magnifi.ai'
   - 'www.magnifi.ai'
+  # Pixellot (Israel) AI sports production, You web portal and support
+  - 'pixellot.tv'
+  - 'www.pixellot.tv'
+  - 'you.pixellot.tv'
+  - 'docs.pixellot.tv'
+  - 'you-policy.pixellot.tv'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
