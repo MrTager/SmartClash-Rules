@@ -1454,6 +1454,11 @@ payload:
   - 'www.machinetranslation.com'
   - 'developer.machinetranslation.com'
   - 'api.machinetranslation.com'
+  # MotaWord AI document translation and API/MCP (official)
+  - 'motaword.com'
+  - 'www.motaword.com'
+  - 'api.motaword.com'
+  - 'docs.motaword.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
