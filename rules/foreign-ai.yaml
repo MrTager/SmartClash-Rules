@@ -1622,6 +1622,10 @@ payload:
   - 'help.syncwords.com'
   - 'api-live2.syncwords.com'
   - 'api-vod-express.syncwords.com'
+  # AI-Media LEXI automatic captioning and translation cloud
+  - 'www.ai-media.tv'
+  - 'customersupport.ai-media.tv'
+  - 'eegcloud.tv'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
