@@ -2088,6 +2088,10 @@ payload:
   - 'help.sportsvisio.com'
   - 'mcp.sportsvisio.com'
   - 'mcp.sportsvisio-api.com'
+  # Tavo (AI volleyball analytics; official website and web application)
+  - 'tavosports.com'
+  - 'www.tavosports.com'
+  - 'app.tavosports.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
