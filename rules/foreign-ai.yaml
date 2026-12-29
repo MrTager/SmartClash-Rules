@@ -1810,6 +1810,9 @@ payload:
   - 'www.goldcast.io'
   - 'admin.goldcast.io'
   - 'help.goldcast.io'
+  # Audio Enhancer (Podsqueeze, Portugal) web and MCP
+  - 'audioenhancer.com'
+  - 'mcp.audioenhancer.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
