@@ -1947,6 +1947,8 @@ payload:
   # ClipBot (Canada; official AI clipper web and MCP)
   - 'clipbot.gg'
   - 'www.clipbot.gg'
+  # FragCut (US legal operator; official AI clipper web)
+  - 'fragcut.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
