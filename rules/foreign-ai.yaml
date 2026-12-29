@@ -2097,6 +2097,12 @@ payload:
   - 'www.balltime.com'
   - 'app.balltime.com'
   - 'academy.balltime.com'
+  # Fitbod (AI workout planning; official website, app, production app and help)
+  - 'fitbod.me'
+  - 'www.fitbod.me'
+  - 'app.fitbod.me'
+  - 'help.fitbod.me'
+  - 'app.prod.fitbod.me'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
