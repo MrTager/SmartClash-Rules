@@ -1242,6 +1242,12 @@ payload:
   # MOOTOON STUDIO (Kimura Information Technology, Japan): official AI manga studio and product site
   - 'brand-studio.mootoon.ai'
   - 'studio.mootoon.ai'
+  # LETR AI (Twigfarm, South Korea): official product, docs, workspace, auth and documented MCP
+  - 'www.letr.ai'
+  - 'docs.letr.ai'
+  - 'accounts.works.letr.ai'
+  - 'works.letr.ai'
+  - 'mcp.letr.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
