@@ -1588,6 +1588,12 @@ payload:
   - 'api.blackbird.io'
   - 'mcp.blackbird.io'
   - 'docs.blackbird.io'
+  # Wordly (US): AI translation/caption service, portal and documented REST API
+  - 'wordly.ai'
+  - 'www.wordly.ai'
+  - 'portal.wordly.ai'
+  - 'api.wordly.ai'
+  - 'help.wordly.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
