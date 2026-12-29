@@ -2182,6 +2182,10 @@ payload:
   - 'www.hybrd.app'
   - 'app.hybrd.com'
   - 'mcp.hybrd.com'
+  # Cora - official AI fitness coaching website and documented production MCP
+  - 'corahealth.app'
+  - 'www.corahealth.app'
+  - 'api.purplepill.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
