@@ -914,6 +914,9 @@ payload:
   # WriterDuet ScreenplayIQ and ScreenplayProof (official AI analysis and proofreading)
   - 'screenplayiq.com'
   - 'screenplayproof.com'
+  # Callaia (official Cinelytic AI screenplay coverage service)
+  - 'callaia.ai'
+  - 'www.callaia.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
