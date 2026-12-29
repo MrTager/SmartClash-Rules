@@ -1077,6 +1077,9 @@ payload:
   # Playabl: official US AI game creation host
   - 'playabl.ai'
   - 'www.playabl.ai'
+  # Instaplay: official US AI game maker and current MCP host
+  - 'instaplay.ai'
+  - 'www.instaplay.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
