@@ -934,6 +934,11 @@ payload:
   # StoryboardHero (official AI storyboard generation service)
   - 'storyboardhero.ai'
   - 'app.storyboardhero.ai'
+  # Studiovity (official AI film pre-production studio and documentation)
+  - 'studiovity.com'
+  - 'www.studiovity.com'
+  - 'app.studiovity.com'
+  - 'blog.studiovity.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
