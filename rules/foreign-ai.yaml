@@ -1855,6 +1855,11 @@ payload:
   - 'mcp.clipsdk.com'
   - 'docs.clipsdk.com'
   - 'guides.clipsdk.com'
+  # OpenShorts Cloud (Spain): https://www.openshorts.app/terms ; https://www.openshorts.app/mcp
+  - 'openshorts.app'
+  - 'www.openshorts.app'
+  - 'api.openshorts.app'
+  - 'mcp.openshorts.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
