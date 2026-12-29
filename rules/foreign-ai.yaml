@@ -995,6 +995,9 @@ payload:
   # runime AI filmmaking and documented MCP
   - 'runime.com'
   - 'mcp.runime.com'
+  # Dreamtide AI commercial creation
+  - 'dreamtide.co'
+  - 'www.dreamtide.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
