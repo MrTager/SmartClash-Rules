@@ -1597,6 +1597,20 @@ payload:
   # Interprefy (Switzerland): AI speech translation platform and help center
   - 'www.interprefy.com'
   - 'knowledge.interprefy.com'
+  # KUDO AI speech translation and documented regional web/API endpoints
+  - 'kudo.ai'
+  - 'support.kudoway.com'
+  - 'live.kudoway.com'
+  - 'api.kudoway.com'
+  - 'session-console.kudoway.com'
+  - 'live.kudoway.eu'
+  - 'api.kudoway.eu'
+  - 'session-console.kudoway.eu'
+  - 'live.kudoway.ca'
+  - 'api.kudoway.ca'
+  - 'session-console.kudoway.ca'
+  - 'asia.kudoway.com'
+  - 'uptime.kudoway.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
