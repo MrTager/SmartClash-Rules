@@ -963,6 +963,8 @@ payload:
   - 'api.no-lang.com'
   # Magical Works Production.ai (Czech Republic): official AI storyboard application
   - 'magicalworksproduction.ai'
+  # M Studio: official AI film production workspace, REST API and MCP
+  - 'mstudio.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
