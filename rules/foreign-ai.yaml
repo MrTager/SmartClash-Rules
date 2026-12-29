@@ -1223,6 +1223,10 @@ payload:
   # Genga Studio AI manga authoring (Japan Nexus Catalyst, Japan)
   - 'lp.genga.jp'
   - 'studio.genga.jp'
+  # GizaComic and OreAshi AI manga authoring (Mazin Studio, Japan)
+  - 'www.gizacomic.com'
+  - 'ore-ashi.com'
+  - 'www.mazin-studio.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
