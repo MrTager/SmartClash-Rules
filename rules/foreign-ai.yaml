@@ -1085,6 +1085,11 @@ payload:
   - 'docs.nwiro.ai'
   - 'app.nwiro.ai'
   - 'api.nwiro.ai'
+  # Ludus AI Unreal editor assistant (official site, docs, web app and MCP)
+  - 'ludusengine.com'
+  - 'docs.ludusengine.com'
+  - 'app.ludusengine.com'
+  - 'mcp.ludusengine.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
