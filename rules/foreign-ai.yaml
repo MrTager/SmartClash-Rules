@@ -1490,6 +1490,8 @@ payload:
   - 'support.laratranslate.com'
   - 'blog.laratranslate.com'
   - 'mcp-v2.laratranslate.com'
+  # TransPerfect GlobalLink Now AI translation portal (official)
+  - 'now.transperfect.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
