@@ -1944,6 +1944,9 @@ payload:
   # Eklipse (Singapore; official AI gaming clipper web and app)
   - 'eklipse.gg'
   - 'app.eklipse.gg'
+  # ClipBot (Canada; official AI clipper web and MCP)
+  - 'clipbot.gg'
+  - 'www.clipbot.gg'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
