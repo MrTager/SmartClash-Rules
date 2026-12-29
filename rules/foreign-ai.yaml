@@ -2047,6 +2047,10 @@ payload:
   - 'account.metrica-sports.com'
   - 'drive.metrica-sports.com'
   - 'getplay.metrica-sports.com'
+  # Nacsport AI sports video analysis (New Assistant for Coach Sport SL, Spain; official site and Hub)
+  - 'nacsport.com'
+  - 'www.nacsport.com'
+  - 'hub.nacsport.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
