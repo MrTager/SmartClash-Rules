@@ -1817,6 +1817,9 @@ payload:
   - 'www.castmagic.io'
   - 'app.castmagic.io'
   - 'docs.castmagic.io'
+  # quso.ai (formerly Vidyo.ai) current web application
+  - 'quso.ai'
+  - 'app.quso.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
