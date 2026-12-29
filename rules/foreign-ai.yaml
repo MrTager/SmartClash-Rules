@@ -1270,6 +1270,8 @@ payload:
   - 'www.toongether.ai'
   # Yume Comic (Onka Solutions, United States): official AI comic creation application
   - 'yumecomic.com'
+  # Inkroost (Netherlands): official AI comic studio and same-host MCP endpoint
+  - 'inkroost.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
