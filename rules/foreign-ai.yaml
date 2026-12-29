@@ -1685,6 +1685,11 @@ payload:
   - 'api.cleanvoice.ai'
   - 'docs.cleanvoice.ai'
   - 'help.cleanvoice.ai'
+  # Auphonic AI audio post-production and regional official API/help hosts
+  - 'auphonic.com'
+  - 'us.auphonic.com'
+  - 'us1.auphonic.com'
+  - 'eu1.auphonic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
