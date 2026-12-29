@@ -1914,6 +1914,15 @@ payload:
   - 'www.snipri.com'
   # NexusClips (Spain; official AI video editor web service)
   - 'nexusclips.com'
+  # Wisecut (US; official AI editor, legacy web redirects, app, MCP and help)
+  - 'wisecut.ai'
+  - 'www.wisecut.ai'
+  - 'wisecut.video'
+  - 'www.wisecut.video'
+  - 'app.wisecut.ai'
+  - 'app.wisecut.video'
+  - 'api.wisecut.video'
+  - 'help.wisecut.video'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
