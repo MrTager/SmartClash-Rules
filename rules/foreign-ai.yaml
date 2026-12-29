@@ -2161,6 +2161,14 @@ payload:
   # enduco - official AI endurance coaching site and redirect
   - 'enduco.app'
   - 'www.enduco.app'
+  # RunMotion Coach - official AI running coaching sites, onboarding and support
+  - 'run-motion.com'
+  - 'en.run-motion.com'
+  - 'es.run-motion.com'
+  - 'de.run-motion.com'
+  - 'nl.run-motion.com'
+  - 'go.run-motion.com'
+  - 'support.run-motion.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
