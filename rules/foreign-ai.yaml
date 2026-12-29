@@ -1122,6 +1122,12 @@ payload:
   - 'gdevelop.io'
   - 'wiki.gdevelop.io'
   - 'editor.gdevelop.io'
+  # 3D AI Studio (official website, docs, REST API and hosted MCP)
+  - '3daistudio.com'
+  - 'www.3daistudio.com'
+  - 'docs.3daistudio.com'
+  - 'api.3daistudio.com'
+  - 'mcp.3daistudio.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
