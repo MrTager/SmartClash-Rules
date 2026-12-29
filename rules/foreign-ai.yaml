@@ -878,6 +878,10 @@ payload:
   # ScriptReader.ai screenplay analysis and canonical website redirect
   - 'scriptreader.ai'
   - 'www.scriptreader.ai'
+  # Greenlight Coverage AI screenplay analysis and official login
+  - 'glcoverage.com'
+  - 'app.glcoverage.com'
+  - 'www.glcoverage.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
