@@ -1326,6 +1326,13 @@ payload:
   - 'tilde.com'
   - 'translate.tilde.ai'
   - 'help.tilde.ai'
+  # Pangeanic DAAIT, ECO and documented production translation API (Spain)
+  - 'pangeanic.com'
+  - 'www.pangeanic.com'
+  - 'translate.pangeanic.com'
+  - 'eco.pangeanic.com'
+  - 'docs.pangeanic.com'
+  - 'prod.pangeamt.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
