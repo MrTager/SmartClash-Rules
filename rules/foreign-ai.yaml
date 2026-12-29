@@ -943,6 +943,10 @@ payload:
   - 'boords.com'
   - 'app.boords.com'
   - 'help.boords.com'
+  # Katalist (official AI video studio, MCP and help center)
+  - 'katalist.ai'
+  - 'www.katalist.ai'
+  - 'help.katalist.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
