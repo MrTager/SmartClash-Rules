@@ -1158,6 +1158,14 @@ payload:
   - 'masterpiecex.com'
   - 'www.masterpiecex.com'
   - 'worldengen.masterpiecex.com'
+  # Kaedim - official AI 3D production web app, docs and API
+  - 'kaedim3d.com'
+  - 'www.kaedim3d.com'
+  - 'app.kaedim3d.com'
+  - 'www.app.kaedim3d.com'
+  - 'docs.kaedim3d.com'
+  - 'info.kaedim3d.com'
+  - 'api.kaedim3d.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
