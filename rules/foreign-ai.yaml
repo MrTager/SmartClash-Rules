@@ -1321,6 +1321,11 @@ payload:
   - 'pons-intelligence.com'
   - 'app.pons-intelligence.com'
   - 'pro.pons.com'
+  # TildeOpen LLM, Tilde AI translation platform and API (Baltic Europe)
+  - 'tilde.ai'
+  - 'tilde.com'
+  - 'translate.tilde.ai'
+  - 'help.tilde.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
