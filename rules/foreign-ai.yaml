@@ -1773,6 +1773,12 @@ payload:
   - 'api-dashboard.klang.io'
   - 'api.klang.io'
   - 'auth.klang.io'
+  # Songscription / Play Anything (US): official AI music transcription and learning service
+  - 'songscription.ai'
+  - 'www.songscription.ai'
+  - 'playanything.com'
+  - 'www.playanything.com'
+  - 'playanything.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
