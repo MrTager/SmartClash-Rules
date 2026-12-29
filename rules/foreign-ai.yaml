@@ -1497,6 +1497,14 @@ payload:
   - 'api.languageweaver.com'
   - 'us.api.languageweaver.com'
   - 'developers.languageweaver.com'
+  # SYSTRAN neural AI translation, account/API and documentation (official)
+  - 'systran.net'
+  - 'www.systran.net'
+  - 'www.systransoft.com'
+  - 'translate.systran.net'
+  - 'account.systran.net'
+  - 'api-translate.systran.net'
+  - 'docs.systran.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
