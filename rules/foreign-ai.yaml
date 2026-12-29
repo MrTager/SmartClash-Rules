@@ -1678,6 +1678,13 @@ payload:
   - 'www.async.com'
   - 'api.async.com'
   - 'docs.async.com'
+  # Cleanvoice AI audio editing and documented API/MCP
+  - 'cleanvoice.ai'
+  - 'www.cleanvoice.ai'
+  - 'app.cleanvoice.ai'
+  - 'api.cleanvoice.ai'
+  - 'docs.cleanvoice.ai'
+  - 'help.cleanvoice.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
