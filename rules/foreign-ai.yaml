@@ -1008,6 +1008,8 @@ payload:
   # METAG AI film API and MCP
   - 'metag.ai'
   - 'api.metag.ai'
+  # Audaro AI creation studio
+  - 'audaro.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
