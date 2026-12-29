@@ -1901,6 +1901,11 @@ payload:
   - 'www.sendshort.ai'
   - 'app.sendshort.ai'
   - 'help.sendshort.ai'
+  # TONTRIA (Uruguay): https://clips.tontria.com/terms/ ; https://tontria.com/law/
+  - 'tontria.com'
+  - 'app.tontria.com'
+  - 'clips.tontria.com'
+  - 'law.tontria.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
