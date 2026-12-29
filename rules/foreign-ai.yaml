@@ -1262,6 +1262,9 @@ payload:
   - 'questi.kr'
   - 'www.questi.kr'
   - 'chat.questi.kr'
+  # Commix (Commix Inc, United States): official AI comic and narrative creation platform
+  - 'commix.ai'
+  - 'app.commix.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
