@@ -1747,6 +1747,13 @@ payload:
   - 'api.podchaser.com'
   - 'api-docs.podchaser.com'
   - 'support.podchaser.com'
+  # AudioShake AI speech enhancement, separation and official API
+  - 'audioshake.ai'
+  - 'www.audioshake.ai'
+  - 'studio.audioshake.ai'
+  - 'dashboard.audioshake.ai'
+  - 'developer.audioshake.ai'
+  - 'api.audioshake.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
