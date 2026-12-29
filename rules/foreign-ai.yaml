@@ -2145,6 +2145,10 @@ payload:
   # HumanGO - official AI endurance coaching web app and help center
   - 'humango.ai'
   - 'app.humango.ai'
+  # TrainerRoad - official AI cycling training, web app and support
+  - 'trainerroad.com'
+  - 'www.trainerroad.com'
+  - 'support.trainerroad.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
