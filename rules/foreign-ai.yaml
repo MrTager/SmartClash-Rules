@@ -875,6 +875,9 @@ payload:
   - 'marketplace.scriptbook.io'
   # Largo AI film content and audience insights official portal
   - 'home.largo.io'
+  # ScriptReader.ai screenplay analysis and canonical website redirect
+  - 'scriptreader.ai'
+  - 'www.scriptreader.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
