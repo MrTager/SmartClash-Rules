@@ -1763,6 +1763,8 @@ payload:
   - 'audiostrip.co.uk'
   - 'www.audiostrip.co.uk'
   - 'audiostrip.com'
+  # PhonicMind (Lithuania): official AI audio source separation web service
+  - 'phonicmind.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
