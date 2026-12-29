@@ -1690,6 +1690,10 @@ payload:
   - 'us.auphonic.com'
   - 'us1.auphonic.com'
   - 'eu1.auphonic.com'
+  # Resound AI podcast editing web, production API and help
+  - 'www.resound.fm'
+  - 'app.resound.fm'
+  - 'help.resound.fm'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
