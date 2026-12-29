@@ -2123,6 +2123,14 @@ payload:
   - 'www.shred.app'
   - 'try.shred.app'
   - 'android.shred.app'
+  # Gravl (AI training; official website, dashboard, onboarding, REST API and MCP)
+  - 'gravl.ai'
+  - 'www.gravl.ai'
+  - 'app.gravl.ai'
+  - 'signup.gravl.ai'
+  - 'quiz.gravl.ai'
+  - 'api.gravl.ai'
+  - 'mcp.gravl.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
