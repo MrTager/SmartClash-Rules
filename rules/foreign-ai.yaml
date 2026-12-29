@@ -1237,6 +1237,8 @@ payload:
   - 'ai-manga-s.com'
   - 'www.ai-manga-s.com'
   - 'mcp.ai-manga-s.com'
+  # MangaCue AI comic authoring (Japan)
+  - 'mangacue.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
