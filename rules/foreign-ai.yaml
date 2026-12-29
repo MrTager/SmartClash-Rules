@@ -1860,6 +1860,13 @@ payload:
   - 'www.openshorts.app'
   - 'api.openshorts.app'
   - 'mcp.openshorts.app'
+  # Sandcastles AI (US): https://sandcastles.ai/legal/terms-of-service ; https://help.sandcastles.ai/api
+  - 'sandcastles.ai'
+  - 'www.sandcastles.ai'
+  - 'app.sandcastles.ai'
+  - 'help.sandcastles.ai'
+  - 'api.sandcastles.ai'
+  - 'mcp.sandcastles.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
