@@ -1003,6 +1003,8 @@ payload:
   - 'app.aianimation.com'
   # Verba AI content creation
   - 'www.verba.digital'
+  # Loopling AI film API and MCP
+  - 'loopling.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
