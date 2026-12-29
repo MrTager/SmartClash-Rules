@@ -1867,6 +1867,12 @@ payload:
   - 'help.sandcastles.ai'
   - 'api.sandcastles.ai'
   - 'mcp.sandcastles.ai'
+  # Poppy AI (US): https://getpoppy.ai/terms-conditions ; https://getpoppy.ai/mcp-docs
+  - 'getpoppy.ai'
+  - 'app.getpoppy.ai'
+  - 'docs.getpoppy.ai'
+  - 'api.getpoppy.ai'
+  - 'blog.getpoppy.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
