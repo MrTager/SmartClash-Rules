@@ -1483,6 +1483,13 @@ payload:
   - 'store.crowdin.com'
   - 'status.crowdin.com'
   - 'crowdin.ai'
+  # Lara Translate adaptive translation AI and hosted MCP (official)
+  - 'laratranslate.com'
+  - 'app.laratranslate.com'
+  - 'developers.laratranslate.com'
+  - 'support.laratranslate.com'
+  - 'blog.laratranslate.com'
+  - 'mcp-v2.laratranslate.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
