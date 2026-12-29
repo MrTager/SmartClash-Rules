@@ -1373,6 +1373,15 @@ payload:
   - 'status.transifex.com'
   - 'mcp.transifex.ai'
   - 'xtm.ai.transifex.com'
+  # Lokalise AI localization, app, API, MCP, help and status (United States)
+  - 'lokalise.com'
+  - 'www.lokalise.com'
+  - 'app.lokalise.com'
+  - 'api.lokalise.com'
+  - 'docs.lokalise.com'
+  - 'developers.lokalise.com'
+  - 'mcp.lokalise.com'
+  - 'status.lokalise.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
