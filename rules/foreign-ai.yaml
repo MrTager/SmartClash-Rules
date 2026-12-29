@@ -1285,6 +1285,8 @@ payload:
   - 'jamake.io'
   - 'www.jamake.io'
   - 'asset.jamake.io'
+  # INKR Studio AI localization (Singapore)
+  - 'mystudio.inkr.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
