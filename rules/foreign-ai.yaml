@@ -1046,6 +1046,10 @@ payload:
   - 'animaguru.com'
   # EbSynth: US web VFX studio with optional AI keyframe generation
   - 'ebsynth.com'
+  # Underscore Animation: official US AI studio and MCP host
+  - 'underscoreanimation.com'
+  - 'www.underscoreanimation.com'
+  - 'mcp.underscoreanimation.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
