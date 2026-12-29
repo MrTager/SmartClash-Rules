@@ -2112,6 +2112,13 @@ payload:
   - 'www.fitnessai.com'
   - 'app.fitnessai.com'
   - 'start.fitnessai.com'
+  # Zing Coach (AI fitness; official website, partner documentation and production API)
+  - 'zing.coach'
+  - 'www.zing.coach'
+  - 'zing-gym.coach'
+  - 'partner.zing.coach'
+  - 'developer.zing.coach'
+  - 'api.dev-ai.coach'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
