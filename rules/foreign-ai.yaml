@@ -923,6 +923,11 @@ payload:
   # Script 360 (official AI screenplay analysis and editing platform)
   - 'script-360.com'
   - 'www.script-360.com'
+  # Saga by CyberFilm (official AI filmmaking app and verified legacy redirect)
+  - 'createsagas.com'
+  - 'www.createsagas.com'
+  - 'writeonsaga.com'
+  - 'app.cyberfilm.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
