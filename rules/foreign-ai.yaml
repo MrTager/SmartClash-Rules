@@ -1828,6 +1828,13 @@ payload:
   - 'repurpose.io'
   - 'my.repurpose.io'
   - 'support.repurpose.io'
+  # Vizard (Vizard Corp., US) Clipping and Agent web, API and MCP
+  - 'vizard.ai'
+  - 'help.vizard.ai'
+  - 'agent.vizard.ai'
+  - 'elb-api.vizard.ai'
+  - 'mcp.vizard.ai'
+  - 'mcp.agent.vizard.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
