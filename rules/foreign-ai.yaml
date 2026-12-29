@@ -1694,6 +1694,10 @@ payload:
   - 'www.resound.fm'
   - 'app.resound.fm'
   - 'help.resound.fm'
+  # Alitu AI podcast transcription, cleanup and editing web/app/help
+  - 'alitu.com'
+  - 'app.alitu.com'
+  - 'help.alitu.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
