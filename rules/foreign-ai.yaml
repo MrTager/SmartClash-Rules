@@ -1575,6 +1575,10 @@ payload:
   - 'www.reverso.net'
   - 'documents.reverso.net'
   - 'www.corporate-translation.reverso.com'
+  # Matecat (Translated, Italy): Lara AI-assisted translation platform and API
+  - 'www.matecat.com'
+  - 'site.matecat.com'
+  - 'guides.matecat.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
