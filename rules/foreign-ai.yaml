@@ -1310,6 +1310,13 @@ payload:
   - 'www.supertext.com'
   - 'api.supertext.com'
   - 'integrations.supertext.com'
+  # TextUnited AI translation, language grounding, app, API, MCP and SCIM (Austria)
+  - 'textunited.com'
+  - 'www.textunited.com'
+  - 'app.textunited.com'
+  - 'api.textunited.com'
+  - 'mcp.textunited.com'
+  - 'apinew.textunited.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
