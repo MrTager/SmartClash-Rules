@@ -1210,6 +1210,11 @@ payload:
   # Mocai - official AI motion capture web, API and MCP
   - 'mocai.ai'
   - 'api.mocai.ai'
+  # Motorica - official AI character motion website and legacy redirects
+  - 'motorica.com'
+  - 'www.motorica.com'
+  - 'motorica.ai'
+  - 'www.motorica.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
