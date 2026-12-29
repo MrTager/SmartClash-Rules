@@ -1994,6 +1994,11 @@ payload:
   - 'status.veo.co'
   - 'support.veo.co'
   - 'support.veo.com'
+  # Trace (AlpineReplay, US) AI sports highlights, account and support
+  - 'traceup.com'
+  - 'go.traceup.com'
+  - 'support.traceup.com'
+  - 'status.traceup.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
