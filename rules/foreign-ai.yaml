@@ -1521,6 +1521,12 @@ payload:
   - 'simplelocalize.io'
   - 'www.simplelocalize.io'
   - 'api.simplelocalize.io'
+  # Tolgee (Czechia): AI localization, cloud API/MCP and service docs
+  - 'tolgee.io'
+  - 'www.tolgee.io'
+  - 'app.tolgee.io'
+  - 'docs.tolgee.io'
+  - 'status.tolgee.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
