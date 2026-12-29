@@ -1306,6 +1306,10 @@ payload:
   - 'www.beringlab.com'
   - 'app.beringlab.com'
   - 'api.beringlab.com'
+  # Supertext AI translation (Switzerland)
+  - 'www.supertext.com'
+  - 'api.supertext.com'
+  - 'integrations.supertext.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
