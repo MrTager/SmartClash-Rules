@@ -1673,6 +1673,11 @@ payload:
   - 'make.headliner.app'
   - 'eddy.headliner.app'
   - 'learn.headliner.app'
+  # Async (formerly Podcastle) AI editor and documented Voice API
+  - 'async.com'
+  - 'www.async.com'
+  - 'api.async.com'
+  - 'docs.async.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
