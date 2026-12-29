@@ -952,6 +952,9 @@ payload:
   - 'www.storyboarder.ai'
   - 'app.storyboarder.ai'
   - 'help.storyboarder.ai'
+  # Previs Pro (official AI previsualization product and wiki)
+  - 'www.previspro.com'
+  - 'wiki.previspro.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
