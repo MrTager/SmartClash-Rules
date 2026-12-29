@@ -2176,6 +2176,12 @@ payload:
   - 'support.runna.com'
   # Kotcha - official AI running coaching website and MCP endpoint
   - 'www.kotcha.com'
+  # HYBRD - official AI sports coaching website, web app and documented MCP
+  - 'www.hybrd.com'
+  - 'hybrd.app'
+  - 'www.hybrd.app'
+  - 'app.hybrd.com'
+  - 'mcp.hybrd.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
