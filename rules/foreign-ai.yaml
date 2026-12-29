@@ -1714,6 +1714,10 @@ payload:
   - 'www.chopcast.io'
   - 'app.chopcast.io'
   - 'help.chopcast.io'
+  # Deciphr AI podcast and B2B content repurposing web/app/help
+  - 'www.deciphr.ai'
+  - 'app.deciphr.ai'
+  - 'help.deciphr.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
