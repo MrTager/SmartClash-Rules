@@ -1061,6 +1061,10 @@ payload:
   - 'www.summerengine.com'
   - 'docs.summerengine.com'
   - 'mcp.summerengine.com'
+  # NeoStack: official US Unreal AI development platform and docs
+  - 'neostack.dev'
+  - 'www.neostack.dev'
+  - 'docs.neostack.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
