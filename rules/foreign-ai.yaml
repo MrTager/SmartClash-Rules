@@ -1941,6 +1941,9 @@ payload:
   # StreamGen (Italy; official AI stream clipper web and app)
   - 'streamgen.cc'
   - 'app.streamgen.cc'
+  # Eklipse (Singapore; official AI gaming clipper web and app)
+  - 'eklipse.gg'
+  - 'app.eklipse.gg'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
