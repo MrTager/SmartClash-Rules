@@ -1558,6 +1558,14 @@ payload:
   - 'login.xtm.cloud'
   - 'direct-us.xtm-cloud.com'
   - 'pcl2.xtm.cloud'
+  # Localize (US): AI translation dashboard, API, docs and status
+  - 'localizejs.com'
+  - 'app.localizejs.com'
+  - 'api.localizejs.com'
+  - 'developers.localizejs.com'
+  - 'help.localizejs.com'
+  - 'status.localizejs.com'
+  - 'localizestatus.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
