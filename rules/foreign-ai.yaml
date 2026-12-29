@@ -1050,6 +1050,12 @@ payload:
   - 'underscoreanimation.com'
   - 'www.underscoreanimation.com'
   - 'mcp.underscoreanimation.com'
+  # Diffusion Studio: official US AI editor, API and documentation
+  - 'diffusion.studio'
+  - 'www.diffusion.studio'
+  - 'app.diffusion.studio'
+  - 'api.diffusion.studio'
+  - 'docs.diffusion.studio'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
