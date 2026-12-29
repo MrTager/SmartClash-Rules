@@ -873,6 +873,8 @@ payload:
   # ScriptBook AI screenplay analysis and sample report marketplace
   - 'www.scriptbook.io'
   - 'marketplace.scriptbook.io'
+  # Largo AI film content and audience insights official portal
+  - 'home.largo.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
