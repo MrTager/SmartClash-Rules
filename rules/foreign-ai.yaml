@@ -1295,6 +1295,12 @@ payload:
   - 'sulsul.ai'
   - 'doctranslator.net'
   - 'www.doctranslator.net'
+  # Taia AI document localization (UK and Slovenia)
+  - 'taia.io'
+  - 'help.taia.io'
+  - 'translate.taia.io'
+  - 'api.taia.io'
+  - 'app.taia.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
