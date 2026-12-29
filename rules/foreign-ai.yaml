@@ -2076,6 +2076,11 @@ payload:
   - 'web.playsight.com'
   - 'accounts.playsight.com'
   - 'my.playsight.com'
+  # CoachNow (AI-enabled skeleton tracking; official site, app and help)
+  - 'coachnow.com'
+  - 'coachnow.io'
+  - 'app.coachnow.io'
+  - 'help.coachnow.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
