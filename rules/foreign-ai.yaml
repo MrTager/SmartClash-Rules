@@ -982,6 +982,8 @@ payload:
   # Filmwright (US): official AI film workspace and sign-in
   - 'filmwright.studio'
   - 'app.filmwright.studio'
+  # StoryPrompt AI (US): official AI storyboard and pre-production workspace
+  - 'story-prompt.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
