@@ -1144,6 +1144,11 @@ payload:
   - 'www.thrixel.com'
   - 'www.thrixel.co'
   - 'api.thrixel.com'
+  # Mint AI 3D creation by FKR Inc (official site, docs, REST API and MCP)
+  - 'mint.gg'
+  - 'docs.mint.gg'
+  - 'api.mint.gg'
+  - 'mcp.mint.gg'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
