@@ -1722,6 +1722,11 @@ payload:
   - 'www.trebble.fm'
   - 'web.trebble.fm'
   - 'help.trebble.fm'
+  # Rephonic podcast intelligence web, official API/MCP and help
+  - 'rephonic.com'
+  - 'api.rephonic.com'
+  - 'mcp.rephonic.com'
+  - 'help.rephonic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
