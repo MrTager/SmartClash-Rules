@@ -917,6 +917,9 @@ payload:
   # Callaia (official Cinelytic AI screenplay coverage service)
   - 'callaia.ai'
   - 'www.callaia.ai'
+  # ScriptSense (official Jumpcut AI script evaluation and production platform)
+  - 'scriptsense.app'
+  - 'platform.scriptsense.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
