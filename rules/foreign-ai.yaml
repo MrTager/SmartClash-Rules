@@ -961,6 +961,8 @@ payload:
   # NoLang (Mavericks Japan): official AI video service and documented production API/MCP
   - 'no-lang.com'
   - 'api.no-lang.com'
+  # Magical Works Production.ai (Czech Republic): official AI storyboard application
+  - 'magicalworksproduction.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
