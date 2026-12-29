@@ -1514,6 +1514,9 @@ payload:
   - 'golinguist.com'
   - 'eu.golinguist.com'
   - 'agw.golinguist.com'
+  # POEditor (US): AI localization platform and official hosted MCP
+  - 'poeditor.com'
+  - 'mcp.poeditor.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
