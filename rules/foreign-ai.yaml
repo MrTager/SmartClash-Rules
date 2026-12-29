@@ -1546,6 +1546,12 @@ payload:
   - 'app.conveythis.com'
   - 'api.conveythis.com'
   - 'developers.conveythis.com'
+  # Locize (Switzerland): AI localization, dashboard, API and MCP
+  - 'locize.com'
+  - 'www.locize.com'
+  - 'www.locize.app'
+  - 'api.locize.app'
+  - 'mcp.locize.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
