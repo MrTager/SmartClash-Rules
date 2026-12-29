@@ -1420,6 +1420,15 @@ payload:
   - 'my.memoq.com'
   - 'docs.memoq.com'
   - 'support.memoq.com'
+  # Unbabel AI translation, customer portal and support hosts (official)
+  - 'unbabel.com'
+  - 'www.unbabel.com'
+  - 'portal.unbabel.com'
+  - 'interface.unbabel.com'
+  - 'kb.unbabel.com'
+  - 'customer-happiness.unbabel.com'
+  - 'status.unbabel.com'
+  - 'help.unbabel.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
