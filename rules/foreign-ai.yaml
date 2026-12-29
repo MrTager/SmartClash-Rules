@@ -1438,6 +1438,17 @@ payload:
   - 'mcp.smartling.com'
   - 'help.smartling.com'
   - 'status.smartling.com'
+  # Intento Enterprise Language Hub AI translation, regional MCP/auth and support (official)
+  - 'inten.to'
+  - 'console.inten.to'
+  - 'api.inten.to'
+  - 'mcp.inten.to'
+  - 'mcp.eu.inten.to'
+  - 'auth.inten.to'
+  - 'auth.eu.inten.to'
+  - 'help.inten.to'
+  - 'status.inten.to'
+  - 'intento.github.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
