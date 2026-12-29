@@ -1090,6 +1090,9 @@ payload:
   - 'docs.ludusengine.com'
   - 'app.ludusengine.com'
   - 'mcp.ludusengine.com'
+  # Aura AI Unity and Unreal editor assistant (official site, account and docs)
+  - 'tryaura.dev'
+  - 'www.tryaura.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
