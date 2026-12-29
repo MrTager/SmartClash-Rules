@@ -1217,6 +1217,9 @@ payload:
   - 'www.motorica.ai'
   # nakawari AI in-between animation workspace (And Idea, Japan)
   - 'nakawari.jp'
+  # Lyra AI manga editor (Lyra Japan)
+  - 'lyra-japan-manga.com'
+  - 'app.lyra-editor.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
