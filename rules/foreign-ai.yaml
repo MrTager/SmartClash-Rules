@@ -1020,6 +1020,9 @@ payload:
   - 'snapart.ai'
   # Kalvia AI creative production API
   - 'kalvia.ai'
+  # Faceless AI video creation and documented API
+  - 'faceless.so'
+  - 'www.faceless.so'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
