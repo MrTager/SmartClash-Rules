@@ -2002,6 +2002,8 @@ payload:
   # SwingVision (US) AI tennis/pickleball analysis and verified legacy redirect
   - 'swing.vision'
   - 'swing.tennis'
+  # FullCourt.ai (WingWarp, US) AI sports video service official website
+  - 'www.fullcourt.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
