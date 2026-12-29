@@ -1239,6 +1239,9 @@ payload:
   - 'mcp.ai-manga-s.com'
   # MangaCue AI comic authoring (Japan)
   - 'mangacue.com'
+  # MOOTOON STUDIO (Kimura Information Technology, Japan): official AI manga studio and product site
+  - 'brand-studio.mootoon.ai'
+  - 'studio.mootoon.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
