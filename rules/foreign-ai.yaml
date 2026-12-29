@@ -939,6 +939,10 @@ payload:
   - 'www.studiovity.com'
   - 'app.studiovity.com'
   - 'blog.studiovity.com'
+  # Boords (official AI storyboard agent, app, API and help)
+  - 'boords.com'
+  - 'app.boords.com'
+  - 'help.boords.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
