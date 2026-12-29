@@ -1128,6 +1128,17 @@ payload:
   - 'docs.3daistudio.com'
   - 'api.3daistudio.com'
   - 'mcp.3daistudio.com'
+  # Layer AI asset platform (official network allowlist; dedicated first-party hosts only)
+  - 'layer.ai'
+  - 'app.layer.ai'
+  - 'api.app.layer.ai'
+  - 'auth.app.layer.ai'
+  - 'media.app.layer.ai'
+  - 'uploads.app.layer.ai'
+  - 'mcp.app.layer.ai'
+  - 'mcp.layer.ai'
+  - 'help.layer.ai'
+  - 'status.layer.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
