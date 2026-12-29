@@ -1231,6 +1231,8 @@ payload:
   - 'www.copainter.ai'
   - 'canvas.copainter.ai'
   - 'blog.copainter.ai'
+  # AI Manga Tsukuru-kun authoring app (PRIZMA, Japan)
+  - 'ai-manga-tsukurukun.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
