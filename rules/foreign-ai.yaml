@@ -2107,6 +2107,11 @@ payload:
   - 'freeletics.com'
   - 'www.freeletics.com'
   - 'help.freeletics.com'
+  # FitnessAI (AI workout planning; official site and onboarding hosts)
+  - 'fitnessai.com'
+  - 'www.fitnessai.com'
+  - 'app.fitnessai.com'
+  - 'start.fitnessai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
