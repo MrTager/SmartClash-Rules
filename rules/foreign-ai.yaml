@@ -1364,6 +1364,15 @@ payload:
   - 'developers.lingohub.com'
   - 'help.lingohub.com'
   - 'status.lingohub.com'
+  # Transifex AI localization, app, REST, MCP and AI Engine (US/XTM)
+  - 'www.transifex.com'
+  - 'app.transifex.com'
+  - 'rest.api.transifex.com'
+  - 'developers.transifex.com'
+  - 'help.transifex.com'
+  - 'status.transifex.com'
+  - 'mcp.transifex.ai'
+  - 'xtm.ai.transifex.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
