@@ -955,6 +955,9 @@ payload:
   # Previs Pro (official AI previsualization product and wiki)
   - 'www.previspro.com'
   - 'wiki.previspro.com'
+  # storyboard.show (official Charky Labs AI storyboard and video studio)
+  - 'storyboard.show'
+  - 'www.storyboard.show'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
