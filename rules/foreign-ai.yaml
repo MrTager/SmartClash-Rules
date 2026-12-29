@@ -1203,6 +1203,10 @@ payload:
   # Cascadeur - official AI-assisted animation and cloud generation website
   - 'cascadeur.com'
   - 'www.cascadeur.com'
+  # Uthana - official AI character animation web/API and MCP
+  - 'uthana.com'
+  - 'www.uthana.com'
+  - 'mcp.uthana.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
