@@ -990,6 +990,8 @@ payload:
   - 'www.cineboard.io'
   # ORB Studio AI filmmaking
   - 'orbstudio.ai'
+  # Teleplay AI game maker
+  - 'www.teleplay.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
