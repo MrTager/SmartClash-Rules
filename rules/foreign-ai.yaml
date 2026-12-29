@@ -1111,6 +1111,13 @@ payload:
   - 'app.ludo.ai'
   - 'api.ludo.ai'
   - 'mcp.ludo.ai'
+  # Sloyd AI 3D asset creation (official site, editor, API/MCP and dashboard)
+  - 'sloyd.ai'
+  - 'www.sloyd.ai'
+  - 'app.sloyd.ai'
+  - 'v3.app.sloyd.ai'
+  - 'api.sloyd.ai'
+  - 'api-dashboard.sloyd.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
