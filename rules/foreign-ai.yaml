@@ -1473,6 +1473,16 @@ payload:
   - 'www.linguise.com'
   - 'dashboard.linguise.com'
   - 'demo.linguise.com'
+  # Crowdin AI localization, account/API/MCP and support (official)
+  - 'crowdin.com'
+  - 'www.crowdin.com'
+  - 'accounts.crowdin.com'
+  - 'api.crowdin.com'
+  - 'mcp.crowdin.com'
+  - 'support.crowdin.com'
+  - 'store.crowdin.com'
+  - 'status.crowdin.com'
+  - 'crowdin.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
