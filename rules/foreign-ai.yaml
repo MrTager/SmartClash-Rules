@@ -1885,6 +1885,10 @@ payload:
   - '2short.ai'
   - 'www.2short.ai'
   - 'app.2short.ai'
+  # SupoClip (US): https://www.supoclip.com/terms ; https://www.supoclip.com/changelog
+  - 'www.supoclip.com'
+  - 'api.supoclip.com'
+  - 'mcp.supoclip.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
