@@ -1040,6 +1040,8 @@ payload:
   - 'www.moodio.art'
   - 'app.moodio.art'
   - 'docs.moodio.art'
+  # Filmgenic: official US AI production and current MCP host
+  - 'www.filmgenic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
