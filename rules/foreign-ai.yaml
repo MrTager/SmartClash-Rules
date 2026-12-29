@@ -1345,6 +1345,13 @@ payload:
   - 'docs.lingvanex.com'
   - 'api-gl.lingvanex.com'
   - 'api-b2b.backenster.com'
+  # wxrks (formerly Bureau Works) AI translation, regional apps and API/MCP docs (US)
+  - 'wxrks.com'
+  - 'app.wxrks.com'
+  - 'eu.wxrks.com'
+  - 'support.wxrks.com'
+  - 'dev.wxrks.com'
+  - 'docs.bureauworks.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
