@@ -1582,6 +1582,12 @@ payload:
   # Custom.MT (Czechia): AI translation console and same-host API
   - 'custom.mt'
   - 'console.custom.mt'
+  # Blackbird (US): AI localization orchestration, production UI/API/MCP
+  - 'www.blackbird.io'
+  - 'fly.blackbird.io'
+  - 'api.blackbird.io'
+  - 'mcp.blackbird.io'
+  - 'docs.blackbird.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
