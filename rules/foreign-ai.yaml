@@ -931,6 +931,9 @@ payload:
   # Plotdot (official AI screenwriting service and linked legacy app)
   - 'plotdot.ai'
   - 'legacy.plotdot.ai'
+  # StoryboardHero (official AI storyboard generation service)
+  - 'storyboardhero.ai'
+  - 'app.storyboardhero.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
