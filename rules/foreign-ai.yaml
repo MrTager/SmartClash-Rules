@@ -1845,6 +1845,10 @@ payload:
   - 'help.munchstudio.com'
   - 'mcp.munchstudio.com'
   - 'connect-mcp.munchstudio.com'
+  # Blort AI content research web, API and MCP
+  - 'getblort.com'
+  - 'app.getblort.com'
+  - 'api.getblort.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
