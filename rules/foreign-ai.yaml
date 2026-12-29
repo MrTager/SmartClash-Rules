@@ -1459,6 +1459,15 @@ payload:
   - 'www.motaword.com'
   - 'api.motaword.com'
   - 'docs.motaword.com'
+  # Weglot AI website translation, dashboard/API/MCP and support (official)
+  - 'weglot.com'
+  - 'www.weglot.com'
+  - 'dashboard.weglot.com'
+  - 'api.weglot.com'
+  - 'mcp.weglot.com'
+  - 'developers.weglot.com'
+  - 'support.weglot.com'
+  - 'status.weglot.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
