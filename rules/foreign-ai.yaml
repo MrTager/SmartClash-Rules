@@ -1227,6 +1227,10 @@ payload:
   - 'www.gizacomic.com'
   - 'ore-ashi.com'
   - 'www.mazin-studio.com'
+  # copainter AI illustration and manga agent (Radius5, Japan)
+  - 'www.copainter.ai'
+  - 'canvas.copainter.ai'
+  - 'blog.copainter.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
