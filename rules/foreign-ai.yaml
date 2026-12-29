@@ -1806,6 +1806,10 @@ payload:
   # Podnotes education (ACE Global Venture Studio, UAE)
   - 'podnotes-app.com'
   - 'www.podnotes-app.com'
+  # Goldcast Content Lab (Cvent, US)
+  - 'www.goldcast.io'
+  - 'admin.goldcast.io'
+  - 'help.goldcast.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
