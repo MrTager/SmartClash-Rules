@@ -1527,6 +1527,13 @@ payload:
   - 'app.tolgee.io'
   - 'docs.tolgee.io'
   - 'status.tolgee.io'
+  # Gridly (Sweden): AI localization agent, platform API and support
+  - 'gridly.com'
+  - 'www.gridly.com'
+  - 'app.gridly.com'
+  - 'api.gridly.com'
+  - 'help.gridly.com'
+  - 'status.gridly.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
