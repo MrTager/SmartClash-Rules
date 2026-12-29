@@ -1938,6 +1938,9 @@ payload:
   - 'www.streamladder.com'
   - 'app.streamladder.com'
   - 'guides.streamladder.com'
+  # StreamGen (Italy; official AI stream clipper web and app)
+  - 'streamgen.cc'
+  - 'app.streamgen.cc'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
