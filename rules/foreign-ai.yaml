@@ -2905,6 +2905,11 @@ payload:
   # Outranking (US; official AI content writing platform and workspace)
   - 'outranking.io'
   - 'apps.outranking.io'
+  # Dashword (Singapore; official AI content workspace, API/MCP and help)
+  - 'dashword.com'
+  - 'www.dashword.com'
+  - 'app.dashword.com'
+  - 'docs.dashword.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
