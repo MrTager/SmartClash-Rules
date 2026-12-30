@@ -2363,6 +2363,9 @@ payload:
   - 'www.clearcogs.com'
   - 'hs.clearcogs.com'
   - 'wrapped.clearcogs.ai'
+  # Nory restaurant AI assistants official web: https://www.nory.ai/agentic-ai and https://www.nory.ai/legal/terms-and-conditions
+  - 'nory.ai'
+  - 'www.nory.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
