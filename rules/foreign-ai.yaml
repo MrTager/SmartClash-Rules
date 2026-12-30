@@ -2353,6 +2353,12 @@ payload:
   - 'platform.gocrisp.com'
   # Martee AI fresh-food forecasting and ordering official web/demo: https://www.martee.ai/ and https://www.martee.ai/privacy-policy
   - 'www.martee.ai'
+  # Tenzo restaurant AI forecasting, hosted MCP and documented API/OAuth: https://ai.gotenzo.com/docs/mcp and https://support.gotenzo.com/developers/auth-flow/
+  - 'www.gotenzo.com'
+  - 'ai.gotenzo.com'
+  - 'support.gotenzo.com'
+  - 'auth.gotenzo.com'
+  - 'api.gotenzo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
