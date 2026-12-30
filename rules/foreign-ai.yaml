@@ -2597,6 +2597,11 @@ payload:
   # Pimcore (Austria GA AI Agent and Copilot)
   - 'pimcore.com'
   - 'docs.pimcore.com'
+  # PIMworks (India AI product enrichment)
+  - 'pimworks.io'
+  - 'www.pimworks.io'
+  - 'app.pimworks.io'
+  - 'help.pimworks.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
