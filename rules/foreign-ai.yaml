@@ -2337,6 +2337,8 @@ payload:
   # Orderly UK AI forecasting and replenishment official web: https://orderly.io/overview and https://orderly.io/legal/terms-and-conditions
   - 'orderly.io'
   - 'www.orderly.io'
+  # RELEX specialized and generative AI forecasting official web: https://www.relexsolutions.com/relex-forecasting-and-replenishment-rfp/
+  - 'www.relexsolutions.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
