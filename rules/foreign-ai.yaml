@@ -3362,6 +3362,14 @@ payload:
   - 'powermetrics.app'
   - 'www.powermetrics.app'
   - 'support.powermetrics.app'
+  # Databox Genie (US AI analyst and official API/MCP)
+  - 'databox.com'
+  - 'www.databox.com'
+  - 'app.databox.com'
+  - 'help.databox.com'
+  - 'developers.databox.com'
+  - 'mcp.databox.com'
+  - 'api.databox.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
