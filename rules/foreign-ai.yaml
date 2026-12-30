@@ -3234,6 +3234,12 @@ payload:
   - 'api-docs.serpstat.com'
   - 'api.serpstat.com'
   - 'mcp.serpstat.com'
+  # AgencyAnalytics official AgencyAI platform, help and documented API
+  - 'agencyanalytics.com'
+  - 'www.agencyanalytics.com'
+  - 'app.agencyanalytics.com'
+  - 'help.agencyanalytics.com'
+  - 'apirequest.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
