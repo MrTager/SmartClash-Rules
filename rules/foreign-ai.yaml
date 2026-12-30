@@ -2846,6 +2846,10 @@ payload:
   # Hypotenuse AI (Singapore/US) - official AI-native PIM and catalog content generation
   - 'hypotenuse.ai'
   - 'www.hypotenuse.ai'
+  # Describely (US) - official AI product content platform, app and knowledge base
+  - 'describely.ai'
+  - 'app.describely.ai'
+  - 'knowledge-base.describely.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
