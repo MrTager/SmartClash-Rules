@@ -3081,6 +3081,9 @@ payload:
   - 'api.rankprompt.com'
   - 'mcp.rankprompt.com'
   - 'help.rankprompt.com'
+  # SearchLift AI (official site and dedicated product console)
+  - 'trysearchlift.com'
+  - 'searchlift.dudelemon.cloud'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
