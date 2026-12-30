@@ -2965,6 +2965,10 @@ payload:
   - 'developer.linguix.com'
   - 'help.linguix.com'
   - 'turbo.linguix.com'
+  # Ginger Software AI (official website and help center)
+  - 'gingersoftware.com'
+  - 'www.gingersoftware.com'
+  - 'help.gingersoftware.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
