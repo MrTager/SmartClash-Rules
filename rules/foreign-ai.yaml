@@ -2473,6 +2473,10 @@ payload:
   - 'www.positiongreen.com'
   - 'help.positiongreen.com'
   - 'controlling.positiongreen.com'
+  # Zevero AI-powered disclosure reporting (official site, redirect and AI governance trust center)
+  - 'zevero.earth'
+  - 'www.zevero.earth'
+  - 'trust.zevero.earth'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
