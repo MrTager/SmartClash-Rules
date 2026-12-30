@@ -2833,6 +2833,10 @@ payload:
   - 'meshnordic.ai'
   - 'www.meshnordic.ai'
   - 'support.meshnordic.ai'
+  # WriteText.ai AI ecommerce content generation (1902 Software, Philippines; official website, API and login)
+  - 'writetext.ai'
+  - 'api.writetext.ai'
+  - 'login.writetext.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
