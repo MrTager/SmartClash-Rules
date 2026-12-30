@@ -2856,6 +2856,12 @@ payload:
   - 'catalogfix.app'
   # Spark Catalog (Bulgaria) - official AI product description and catalog service
   - 'spark-catalog.com'
+  # TextCortex (Germany) - official AI assistant, app, API, documentation and help
+  - 'textcortex.com'
+  - 'app.textcortex.com'
+  - 'api.textcortex.com'
+  - 'docs.textcortex.com'
+  - 'help.textcortex.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
