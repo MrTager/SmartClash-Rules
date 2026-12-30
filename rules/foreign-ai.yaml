@@ -2829,6 +2829,10 @@ payload:
   # Fredhopper AI product discovery (Fredhopper B.V., Rezolve AI; dedicated official website and developer extranet)
   - 'www.fredhopper.com'
   - 'extranet.fredhopper.com'
+  # Mesh Nordic M:AI hybrid AI product search (Mesh Nordic AI AB, Sweden; official websites and help)
+  - 'meshnordic.ai'
+  - 'www.meshnordic.ai'
+  - 'support.meshnordic.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
