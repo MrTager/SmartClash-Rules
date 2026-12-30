@@ -2285,6 +2285,9 @@ payload:
   # Moveno AI nutrition and fitness (official website and redirect)
   - 'moveno.co'
   - 'www.moveno.co'
+  # EatingAI Remo nutrition assistant (official website and redirect)
+  - 'eatingai.com'
+  - 'www.eatingai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
