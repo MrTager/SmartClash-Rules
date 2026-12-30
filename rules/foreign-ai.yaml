@@ -2606,6 +2606,9 @@ payload:
   - 'www.frontify.com'
   - 'help.frontify.com'
   - 'mcp.frontify-integrations.com'
+  # Kontainer AI (official DAM/PIM AI and help; exact hosts only)
+  - 'kontainer.com'
+  - 'helpdesk.kontainer.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
