@@ -2669,6 +2669,12 @@ payload:
   # Prefixbox — official AI search and API documentation (no logging or tenant hosts)
   - 'www.prefixbox.com'
   - 'api-docs.prefixbox.com'
+  # Clerk.io — official AI product discovery, platform, help, docs and trust center
+  - 'www.clerk.io'
+  - 'my.clerk.io'
+  - 'help.clerk.io'
+  - 'docs.clerk.io'
+  - 'trust.clerk.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
