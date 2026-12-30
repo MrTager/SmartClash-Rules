@@ -2840,6 +2840,9 @@ payload:
   # Semantico AI catalog enrichment (Semantico Europe S.L., Spain; documented official websites only)
   - 'semantico.ai'
   - 'www.semantico.ai'
+  # Apimio catalog AI (Apimio Inc., US; official site and application/API host)
+  - 'apimio.com'
+  - 'app.apimio.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
