@@ -2419,6 +2419,9 @@ payload:
   - 'insights.cutanddry.com'
   # FoodChain ID: official Regulatory Advisor AI product website only.
   - 'www.foodchainid.com'
+  # TraceGains: official AI Formulation and enterprise help; no customer tenant expansion.
+  - 'tracegains.com'
+  - 'enterprise-support.tracegains.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
