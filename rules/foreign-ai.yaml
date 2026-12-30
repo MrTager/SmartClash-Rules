@@ -3311,6 +3311,11 @@ payload:
   - 'mcp.kenshoo.com'
   - 'login.kenshoo.com'
   - 'auth0.kenshoo.com'
+  # Adalysis (UK AI PPC analysis and official MCP)
+  - 'adalysis.com'
+  - 'app.adalysis.com'
+  - 'docs.adalysis.com'
+  - 'mcp.adalysis.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
