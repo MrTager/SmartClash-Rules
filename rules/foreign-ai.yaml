@@ -2871,6 +2871,11 @@ payload:
   # WriterZen (Singapore) - official AI writing assistant and content editor
   - 'writerzen.net'
   - 'app.writerzen.net'
+  # Frase (US) - official AI content platform, app and documented API/MCP
+  - 'frase.io'
+  - 'www.frase.io'
+  - 'next.frase.io'
+  - 'app.frase.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
