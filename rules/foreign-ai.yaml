@@ -2975,6 +2975,9 @@ payload:
   - 'app.novelcrafter.com'
   - 'accounts.novelcrafter.com'
   - 'status.novelcrafter.com'
+  # LivingWriter AI (official website and private writing workspace)
+  - 'livingwriter.com'
+  - 'app.livingwriter.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
