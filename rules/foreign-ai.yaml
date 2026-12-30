@@ -2958,6 +2958,13 @@ payload:
   - 'app.prowritingaid.com'
   - 'api.prowritingaid.com'
   - 'help.prowritingaid.com'
+  # Linguix AI (official site, workspace, API, developer docs, support and Turbo)
+  - 'linguix.com'
+  - 'app.linguix.com'
+  - 'api.linguix.com'
+  - 'developer.linguix.com'
+  - 'help.linguix.com'
+  - 'turbo.linguix.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
