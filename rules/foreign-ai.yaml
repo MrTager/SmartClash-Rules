@@ -2373,6 +2373,16 @@ payload:
   # PreciTaste AI kitchen forecasting and official app login: https://precitaste.com/demand-forecasting/ and https://precitaste.com/
   - 'precitaste.com'
   - 'precitaste.app'
+  # Apicbase AI suite and region-specific production API/app/MCP: https://developers.apicbase.com/docs/regions-and-base-urls and https://developers.apicbase.com/docs/mcp
+  - 'get.apicbase.com'
+  - 'support.apicbase.com'
+  - 'developers.apicbase.com'
+  - 'api.apicbase.com'
+  - 'app.apicbase.com'
+  - 'api.au1.apicbase.com'
+  - 'app.au1.apicbase.com'
+  - 'mcp.apicbase.com'
+  - 'mcp.au1.apicbase.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
