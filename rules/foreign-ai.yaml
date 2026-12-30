@@ -2550,6 +2550,8 @@ payload:
   - 'captured.art'
   # Packshot Studio - official AI product photography service website
   - 'packshotstudio.ai'
+  # Product Photo Shots (UK AI product photography)
+  - 'productphotoshots.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
