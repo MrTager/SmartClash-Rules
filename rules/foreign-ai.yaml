@@ -2817,6 +2817,11 @@ payload:
   - 'support.helloretail.com'
   - 'my.helloretail.com'
   - 'core.helloretail.com'
+  # Aqurate AI ecommerce recommendations and search (Machine Learning Solutions SRL, Romania; official site, console, help and API)
+  - 'aqurate.ai'
+  - 'app.aqurate.ai'
+  - 'help.aqurate.ai'
+  - 'api.aqurate.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
