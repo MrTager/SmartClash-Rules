@@ -3084,6 +3084,9 @@ payload:
   # SearchLift AI (official site and dedicated product console)
   - 'trysearchlift.com'
   - 'searchlift.dudelemon.cloud'
+  # GeoStars (official site and application)
+  - 'geostars.com'
+  - 'app.geostars.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
