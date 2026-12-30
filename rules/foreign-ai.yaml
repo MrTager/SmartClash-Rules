@@ -3214,6 +3214,14 @@ payload:
   # Conductor official AI Search Performance and Ask Conductor platform
   - 'www.conductor.com'
   - 'app.conductor.com'
+  # BrightEdge official AI Catalyst platform and API/MCP transports
+  - 'brightedge.com'
+  - 'www.brightedge.com'
+  - 'seo-blog.brightedge.com'
+  - 'api.brightedge.com'
+  - 'mcp.brightedge.com'
+  - 'mcp2.brightedge.com'
+  - 'mcp2-sse.brightedge.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
