@@ -3494,6 +3494,11 @@ payload:
   - 'www.default.com'
   - 'docs.os.default.com'
   - 'mcp.default.com'
+  # Qualified Piper AI (US; exact official site, app, university and MCP API)
+  - 'www.qualified.com'
+  - 'app.qualified.com'
+  - 'university.qualified.com'
+  - 'api.qualified.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
