@@ -2655,6 +2655,14 @@ payload:
   - 'docs.luigisbox.com'
   - 'app.luigisbox.com'
   - 'live.luigisbox.com'
+  # Doofinder AI Assistant and MCP (official product/help/docs/admin and regional search APIs)
+  - 'www.doofinder.com'
+  - 'support.doofinder.com'
+  - 'docs.doofinder.com'
+  - 'admin.doofinder.com'
+  - 'eu1-search.doofinder.com'
+  - 'us1-search.doofinder.com'
+  - 'ap1-search.doofinder.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
