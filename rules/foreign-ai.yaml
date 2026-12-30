@@ -2555,6 +2555,10 @@ payload:
   # Ergonode (Poland AI product information enrichment)
   - 'www.ergonode.com'
   - 'usermanual.ergonode.com'
+  # Plytix (European AI product content studio)
+  - 'www.plytix.com'
+  - 'knowledge.plytix.com'
+  - 'auth.plytix.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
