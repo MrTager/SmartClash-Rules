@@ -2769,6 +2769,11 @@ payload:
   - 'docs.monetate.com'
   - 'developer.monetate.com'
   - 'engine.monetate.net'
+  # ExpertRec AI site search (official website, management and search API)
+  - 'www.expertrec.com'
+  - 'expertrec.com'
+  - 'cse.expertrec.com'
+  - 'searchv7.expertrec.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
