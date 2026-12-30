@@ -3332,6 +3332,14 @@ payload:
   - 'api.supermetrics.com'
   - 'apiv1.supermetrics.com'
   - 'dts-api.supermetrics.com'
+  # Whatagraph IQ Agents (Dutch AI marketing intelligence and official MCP)
+  - 'whatagraph.com'
+  - 'www.whatagraph.com'
+  - 'live.whatagraph.com'
+  - 'app.whatagraph.com'
+  - 'help.whatagraph.com'
+  - 'mcp.whatagraph.com'
+  - 'api.whatagraph.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
