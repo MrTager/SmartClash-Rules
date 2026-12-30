@@ -3104,6 +3104,13 @@ payload:
   # Chatbeat (official site and AI visibility application)
   - 'chatbeat.com'
   - 'app.chatbeat.com'
+  # GeoGen (official site, application, REST API, MCP and docs)
+  - 'geogen.io'
+  - 'www.geogen.io'
+  - 'app.geogen.io'
+  - 'api.geogen.io'
+  - 'mcp.geogen.io'
+  - 'docs.geogen.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
