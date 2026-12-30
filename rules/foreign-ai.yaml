@@ -2366,6 +2366,10 @@ payload:
   # Nory restaurant AI assistants official web: https://www.nory.ai/agentic-ai and https://www.nory.ai/legal/terms-and-conditions
   - 'nory.ai'
   - 'www.nory.ai'
+  # Lineup.ai restaurant AI forecasting official web and app: https://www.lineup.ai/ and https://www.lineup.ai/terms-and-conditions/
+  - 'lineup.ai'
+  - 'www.lineup.ai'
+  - 'app.lineup.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
