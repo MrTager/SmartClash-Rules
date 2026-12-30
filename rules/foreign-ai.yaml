@@ -2636,6 +2636,14 @@ payload:
   - 'mcp.pics.io'
   # ResourceSpace AI metadata and search (official hosted-product/docs; tenant hosts excluded)
   - 'www.resourcespace.com'
+  # Air creative AI (official product/app/help/API/OAuth/MCP; exact hosts only)
+  - 'air.inc'
+  - 'app.air.inc'
+  - 'help.air.inc'
+  - 'developer.air.inc'
+  - 'api.air.inc'
+  - 'auth.air.inc'
+  - 'mcp.air.inc'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
