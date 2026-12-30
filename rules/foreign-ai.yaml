@@ -2325,6 +2325,9 @@ payload:
   # Kikleo AI food waste recognition (official website and legacy redirect)
   - 'kikleo.com'
   - 'kikleo.fr'
+  # Afresh grocery AI platform (official website and redirect)
+  - 'afresh.com'
+  - 'www.afresh.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
