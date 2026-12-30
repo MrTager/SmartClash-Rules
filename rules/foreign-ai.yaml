@@ -2789,6 +2789,9 @@ payload:
   # Minofinder AI product search and advice (Web Labels Webdesign GmbH, Germany; official website and app, no merchant tenants)
   - 'www.mino-finder.de'
   - 'app.mino-finder.de'
+  # Glood AI ecommerce personalization (Loopclub Ltd, US/India; official website and documentation only)
+  - 'glood.ai'
+  - 'docs.glood.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
