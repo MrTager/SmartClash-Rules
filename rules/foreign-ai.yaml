@@ -3114,6 +3114,9 @@ payload:
   # Otrak (official site and AI visibility application)
   - 'www.otrak.ai'
   - 'app.otrak.ai'
+  # Visaible (official site and hotel AI visibility application)
+  - 'visaible.ai'
+  - 'app.visaible.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
