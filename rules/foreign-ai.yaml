@@ -2334,6 +2334,9 @@ payload:
   # foodforecast cloud AI demand and production forecasting (official website and redirect)
   - 'foodforecast.com'
   - 'www.foodforecast.com'
+  # Orderly UK AI forecasting and replenishment official web: https://orderly.io/overview and https://orderly.io/legal/terms-and-conditions
+  - 'orderly.io'
+  - 'www.orderly.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
