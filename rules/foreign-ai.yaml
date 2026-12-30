@@ -2804,6 +2804,9 @@ payload:
   - 'www.lupasearch.com'
   - 'console.lupasearch.com'
   - 'api.lupasearch.com'
+  # SearchTap machine-learning ecommerce search (Green Apple Solutions Pvt. Ltd., India; official websites only)
+  - 'searchtap.io'
+  - 'www.searchtap.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
