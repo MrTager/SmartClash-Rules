@@ -3016,6 +3016,11 @@ payload:
   - 'help.tryprofound.com'
   - 'status.tryprofound.com'
   - 'university.tryprofound.com'
+  # Scrunch (official standalone AI visibility application and developer API)
+  - 'scrunch.com'
+  - 'developers.scrunch.com'
+  - 'app.scrunchai.com'
+  - 'api.scrunchai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
