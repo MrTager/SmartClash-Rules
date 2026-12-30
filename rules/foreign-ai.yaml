@@ -2269,6 +2269,8 @@ payload:
   - 'cloud.foodnoms.com'
   # Calory AI food scanner (official exact host)
   - 'calory.app'
+  # Calorix AI nutrition scanner (official exact host)
+  - 'calorix.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
