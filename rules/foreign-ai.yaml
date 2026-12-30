@@ -3502,6 +3502,10 @@ payload:
   # Calendly AI Notetaker / Callie (US; exact MCP and developer docs; excludes generic booking host)
   - 'mcp.calendly.com'
   - 'developer.calendly.com'
+  # Cal.com Cal.ai scheduling agent (US; exact MCP and official product sites; generic booking excluded)
+  - 'mcp.cal.com'
+  - 'site.cal.com'
+  - 'website.cal.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
