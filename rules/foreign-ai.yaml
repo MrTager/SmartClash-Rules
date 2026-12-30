@@ -3211,6 +3211,9 @@ payload:
   - 'api.seranking.com'
   - 'visible.seranking.com'
   - 'visibleapp.seranking.com'
+  # Conductor official AI Search Performance and Ask Conductor platform
+  - 'www.conductor.com'
+  - 'app.conductor.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
