@@ -3340,6 +3340,10 @@ payload:
   - 'help.whatagraph.com'
   - 'mcp.whatagraph.com'
   - 'api.whatagraph.com'
+  # Improvado AI Agent (US marketing analytics and documented MCP hosts)
+  - 'improvado.io'
+  - 'report.improvado.io'
+  - 'ai.improvado.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
