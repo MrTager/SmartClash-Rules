@@ -3433,6 +3433,13 @@ payload:
   - 'apidocs.callrail.com'
   - 'mcp.callrail.com'
   - 'www.voiceassist.callrail.com'
+  # Invoca AI conversation intelligence (US; exact official platform/support/docs hosts)
+  - 'www.invoca.com'
+  - 'community.invoca.com'
+  - 'support.invoca.com'
+  - 'docs.invoca.com'
+  - 'academy.invoca.com'
+  - 'trust.invoca.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
