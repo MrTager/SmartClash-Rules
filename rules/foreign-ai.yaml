@@ -2688,6 +2688,13 @@ payload:
   - 'eu.search.bloomreach.com'
   - 'docs.content.bloomreach.com'
   - 'api.content.bloomreach.com'
+  # Coveo — official AI search documentation and non-HIPAA regional platform consoles
+  - 'www.coveo.com'
+  - 'docs.coveo.com'
+  - 'platform.cloud.coveo.com'
+  - 'platform-ca.cloud.coveo.com'
+  - 'platform-eu.cloud.coveo.com'
+  - 'platform-au.cloud.coveo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
