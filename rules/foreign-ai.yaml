@@ -2594,6 +2594,9 @@ payload:
   - 'syndigo.com'
   - 'community.syndigo.com'
   - 'platform.syndigo.com'
+  # Pimcore (Austria GA AI Agent and Copilot)
+  - 'pimcore.com'
+  - 'docs.pimcore.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
