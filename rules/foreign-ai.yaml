@@ -2781,6 +2781,8 @@ payload:
   - 'rebuyengine.com'
   - 'developers.rebuyengine.com'
   - 'help.rebuyengine.com'
+  # Wiser AI ecommerce search and recommendations (official product website)
+  - 'www.getwiser.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
