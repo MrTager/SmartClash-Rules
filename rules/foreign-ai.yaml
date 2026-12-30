@@ -2924,6 +2924,17 @@ payload:
   - 'api.languagetoolplus.com'
   - 'help.languagetool.org'
   - 'dev.languagetool.org'
+  # Writesonic (US; official AI platform, current/legacy app, API/MCP, docs and status)
+  - 'writesonic.com'
+  - 'www.writesonic.com'
+  - 'app.writesonic.com'
+  - 'platform.writesonic.com'
+  - 'docs.writesonic.com'
+  - 'apidocs.writesonic.com'
+  - 'api.writesonic.com'
+  - 'mcp.writesonic.com'
+  - 'mcp.platform.writesonic.com'
+  - 'status.writesonic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
