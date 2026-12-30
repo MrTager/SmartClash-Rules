@@ -2695,6 +2695,10 @@ payload:
   - 'platform-ca.cloud.coveo.com'
   - 'platform-eu.cloud.coveo.com'
   - 'platform-au.cloud.coveo.com'
+  # ViSenze (Rezolve AI) — official visual search and legacy/current product discovery consoles
+  - 'www.visenze.com'
+  - 'dashboard.visenze.com'
+  - 'ms.console.rezolve.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
