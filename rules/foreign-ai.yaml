@@ -3324,6 +3324,14 @@ payload:
   - 'mcp.ai.funnel.io'
   - 'mcp.eu.ai.funnel.io'
   - 'login.funnel.io'
+  # Supermetrics AI (Finnish marketing data agents and official API/MCP)
+  - 'supermetrics.com'
+  - 'docs.supermetrics.com'
+  - 'mcp.supermetrics.com'
+  - 'hub.supermetrics.com'
+  - 'api.supermetrics.com'
+  - 'apiv1.supermetrics.com'
+  - 'dts-api.supermetrics.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
