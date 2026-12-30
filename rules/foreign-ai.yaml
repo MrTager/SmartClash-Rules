@@ -2526,6 +2526,10 @@ payload:
   - 'app.fashn.ai'
   - 'docs.fashn.ai'
   - 'api.fashn.ai'
+  # The New Black AI - official fashion AI Studio/API, help and MCP hosts
+  - 'thenewblack.ai'
+  - 'help.thenewblack.ai'
+  - 'mcp.thenewblack.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
