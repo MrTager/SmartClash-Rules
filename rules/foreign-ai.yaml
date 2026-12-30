@@ -2623,6 +2623,9 @@ payload:
   # Aprimo Agentic DAM and MCP (official product and developer docs; no tenant expansion)
   - 'www.aprimo.com'
   - 'developers.aprimo.com'
+  # MediaValet AI Suite (official product and help; beta MCP and tenants excluded)
+  - 'www.mediavalet.com'
+  - 'support.mediavalet.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
