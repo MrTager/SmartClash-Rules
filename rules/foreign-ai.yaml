@@ -2792,6 +2792,10 @@ payload:
   # Glood AI ecommerce personalization (Loopclub Ltd, US/India; official website and documentation only)
   - 'glood.ai'
   - 'docs.glood.ai'
+  # Sparq AI ecommerce semantic search (BitQit Private Limited, India; official website, dashboard and help)
+  - 'www.sparq.ai'
+  - 'shopify.sparq.ai'
+  - 'help.sparq.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
