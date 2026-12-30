@@ -2331,6 +2331,9 @@ payload:
   # Freshflow AI grocery replenishment (official website and redirect)
   - 'freshflow.ai'
   - 'www.freshflow.ai'
+  # foodforecast cloud AI demand and production forecasting (official website and redirect)
+  - 'foodforecast.com'
+  - 'www.foodforecast.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
