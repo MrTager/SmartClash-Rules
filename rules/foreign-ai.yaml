@@ -3344,6 +3344,11 @@ payload:
   - 'improvado.io'
   - 'report.improvado.io'
   - 'ai.improvado.io'
+  # Adverity Atlas and Connect (Austrian AI marketing data and official MCP)
+  - 'adverity.com'
+  - 'www.adverity.com'
+  - 'docs.adverity.com'
+  - 'mcp.eu.adverity.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
