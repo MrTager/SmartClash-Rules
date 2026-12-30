@@ -2276,6 +2276,12 @@ payload:
   # PlateAI by MyNetDiary AI diet coach (official exact hosts)
   - 'plateai.com'
   - 'www.plateai.com'
+  # Fddb AI FoodScan, product and support (official exact hosts)
+  - 'fddb.info'
+  - 'www.fddb.info'
+  - 'help.fddb.info'
+  - 'fddb.mobi'
+  - 'fddb.de'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
