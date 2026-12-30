@@ -2713,6 +2713,9 @@ payload:
   - 'galaxy.maropost.com'
   - 'dashboard.findify.io'
   - 'developers.findify.io'
+  # Searchanise — official AI personalization and Gemini style analyzer documentation
+  - 'searchanise.io'
+  - 'docs.searchanise.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
