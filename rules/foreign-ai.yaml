@@ -3276,6 +3276,18 @@ payload:
   - 'mcp.semrush.com'
   - 'enterprise.semrush.com'
   - 'ai-visibility-index.semrush.com'
+  # Similarweb official AI Brand Visibility, platform, API and MCP
+  - 'similarweb.com'
+  - 'www.similarweb.com'
+  - 'aisearch.similarweb.com'
+  - 'support.similarweb.com'
+  - 'developers.similarweb.com'
+  - 'docs.similarweb.com'
+  - 'api.similarweb.com'
+  - 'mcp.similarweb.com'
+  - 'secure.similarweb.com'
+  - 'account.similarweb.com'
+  - 'pro.similarweb.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
