@@ -3395,6 +3395,12 @@ payload:
   - 'support.geckoboard.com'
   - 'gateway.geckoboard.com'
   - 'oauth.geckoboard.com'
+  # Opteo AI Agent (UK): official product, app, MCP, changelog and status
+  - 'opteo.com'
+  - 'app.opteo.com'
+  - 'api.opteo.com'
+  - 'changelog.opteo.com'
+  - 'status.opteo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
