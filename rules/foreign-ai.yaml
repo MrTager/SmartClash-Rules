@@ -2755,6 +2755,9 @@ payload:
   - 'api.cludo.com'
   - 'api-eu1.cludo.com'
   - 'api-us1.cludo.com'
+  # Lucidworks AI search and orchestration (official website and documentation)
+  - 'lucidworks.com'
+  - 'doc.lucidworks.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
