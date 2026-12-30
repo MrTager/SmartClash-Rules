@@ -3303,6 +3303,14 @@ payload:
   - 'www.optmyzr.com'
   - 'tools.optmyzr.com'
   - 'help.optmyzr.com'
+  # Skai Celeste AI (US commerce marketing agent and official MCP)
+  - 'skai.io'
+  - 'mcp-guides.skai.io'
+  - 'developers.skai.io'
+  - 'app.kenshoo.com'
+  - 'mcp.kenshoo.com'
+  - 'login.kenshoo.com'
+  - 'auth0.kenshoo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
