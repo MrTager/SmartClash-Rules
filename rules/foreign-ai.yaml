@@ -2978,6 +2978,13 @@ payload:
   # LivingWriter AI (official website and private writing workspace)
   - 'livingwriter.com'
   - 'app.livingwriter.com'
+  # Sudowrite AI (official website, editor, docs, feedback and status)
+  - 'sudowrite.com'
+  - 'www.sudowrite.com'
+  - 'editor.sudowrite.com'
+  - 'docs.sudowrite.com'
+  - 'feedback.sudowrite.com'
+  - 'status.sudowrite.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
