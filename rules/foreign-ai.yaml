@@ -2680,6 +2680,14 @@ payload:
   - 'help.athoscommerce.com'
   - 'docs.athoscommerce.com'
   - 'console.athoscommerce.net'
+  # Bloomreach Loomi — official AI Search dashboards, unified login and documentation MCP
+  - 'www.bloomreach.com'
+  - 'documentation.bloomreach.com'
+  - 'login.bloomreach.com'
+  - 'us.search.bloomreach.com'
+  - 'eu.search.bloomreach.com'
+  - 'docs.content.bloomreach.com'
+  - 'api.content.bloomreach.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
