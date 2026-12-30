@@ -2291,6 +2291,12 @@ payload:
   # Virtuagym MAX AI Coach and Food Scanner (official product hosts)
   - 'virtuagym.com'
   - 'business.virtuagym.com'
+  # LogMeal Food AI Engine (official web, portal, API and docs)
+  - 'logmeal.com'
+  - 'www.logmeal.com'
+  - 'portal.logmeal.com'
+  - 'docs.logmeal.com'
+  - 'api.logmeal.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
