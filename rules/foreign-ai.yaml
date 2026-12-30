@@ -2414,6 +2414,9 @@ payload:
   - 'choco.com'
   - 'help.choco.com'
   - 'web.choco.com'
+  # Cut+Dry: official AI Order Desk and Yes Chef product and technical information only.
+  - 'cutanddry.com'
+  - 'insights.cutanddry.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
