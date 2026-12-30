@@ -2247,6 +2247,9 @@ payload:
   - 'www.fitia.app'
   - 'app.fitia.app'
   - 'mcp.fitia.app'
+  # Healthify AI nutrition tracking and Ria (official exact hosts)
+  - 'healthifyme.com'
+  - 'www.healthifyme.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
