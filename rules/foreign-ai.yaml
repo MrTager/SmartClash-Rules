@@ -2559,6 +2559,11 @@ payload:
   - 'www.plytix.com'
   - 'knowledge.plytix.com'
   - 'auth.plytix.com'
+  # Sales Layer (Spain agentic AI PIM and MCP)
+  - 'www.saleslayer.com'
+  - 'cloud.saleslayer.com'
+  - 'mcp.saleslayer.com'
+  - 'docs.api.saleslayer.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
