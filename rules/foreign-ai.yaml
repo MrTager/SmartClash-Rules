@@ -2902,6 +2902,9 @@ payload:
   # Content Harmony (US; official AI content workflow and REST API)
   - 'www.contentharmony.com'
   - 'app.contentharmony.com'
+  # Outranking (US; official AI content writing platform and workspace)
+  - 'outranking.io'
+  - 'apps.outranking.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
