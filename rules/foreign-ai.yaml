@@ -3316,6 +3316,14 @@ payload:
   - 'app.adalysis.com'
   - 'docs.adalysis.com'
   - 'mcp.adalysis.com'
+  # Funnel Agent (Swedish AI marketing data agent and regional MCP)
+  - 'funnel.io'
+  - 'app.funnel.io'
+  - 'app.eu.funnel.io'
+  - 'help.funnel.io'
+  - 'mcp.ai.funnel.io'
+  - 'mcp.eu.ai.funnel.io'
+  - 'login.funnel.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
