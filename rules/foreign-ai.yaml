@@ -2477,6 +2477,10 @@ payload:
   - 'zevero.earth'
   - 'www.zevero.earth'
   - 'trust.zevero.earth'
+  # Save Your Wardrobe AI damage detection (official product sites and redirect)
+  - 'saveyourwardrobe.com'
+  - 'www.saveyourwardrobe.com'
+  - 'b2b.saveyourwardrobe.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
