@@ -3288,6 +3288,10 @@ payload:
   - 'secure.similarweb.com'
   - 'account.similarweb.com'
   - 'pro.similarweb.com'
+  # Market Brew official AI visibility modeling, workspace and API/MCP
+  - 'marketbrew.ai'
+  - 'brew.marketbrew.ai'
+  - 'ask.marketbrew.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
