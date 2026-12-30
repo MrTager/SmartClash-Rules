@@ -3042,6 +3042,13 @@ payload:
   - 'app.ziptie.ai'
   - 'api.ziptie.ai'
   - 'docs.ziptie.ai'
+  # AIclicks (official AI visibility platform, dashboard/API/MCP/docs)
+  - 'aiclicks.io'
+  - 'www.aiclicks.io'
+  - 'app.aiclicks.io'
+  - 'api.aiclicks.io'
+  - 'mcp.aiclicks.io'
+  - 'docs.aiclicks.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
