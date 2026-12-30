@@ -3178,6 +3178,15 @@ payload:
   - 'www.advancedwebranking.com'
   - 'app.advancedwebranking.com'
   - 'api.advancedwebranking.com'
+  # Morningscore - Danish GEO and AI visibility platform, official apps, help, API and MCP hosts
+  - 'morningscore.io'
+  - 'www.morningscore.io'
+  - 'app.morningscore.io'
+  - 'v3.morningscore.io'
+  - 'help.morningscore.io'
+  - 'api.morningscore.io'
+  - 'data.morningscore.io'
+  - 'mcp.morningscore.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
