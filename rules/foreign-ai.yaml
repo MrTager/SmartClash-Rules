@@ -3352,6 +3352,16 @@ payload:
   # TapClicks TapAI (US AI marketing intelligence; customer instances excluded)
   - 'www.tapclicks.com'
   - 'support.tapclicks.com'
+  # Klipfolio Klips AI and PowerMetrics (Canadian analytics and official MCP)
+  - 'klipfolio.com'
+  - 'www.klipfolio.com'
+  - 'app.klipfolio.com'
+  - 'support.klipfolio.com'
+  - 'mcp.klipfolio.com'
+  - 'apidocs.klipfolio.com'
+  - 'powermetrics.app'
+  - 'www.powermetrics.app'
+  - 'support.powermetrics.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
