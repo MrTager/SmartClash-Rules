@@ -2724,6 +2724,18 @@ payload:
   - 'www.fastsimon.com'
   - 'docs.fastsimon.com'
   - 'mcp.fastsimon.com'
+  # Recombee AI recommendations and search (official documentation and regional API hosts)
+  - 'www.recombee.com'
+  - 'docs.recombee.com'
+  - 'admin.recombee.com'
+  - 'rapi-us-west.recombee.com'
+  - 'client-rapi-us-west.recombee.com'
+  - 'rapi-ca-east.recombee.com'
+  - 'client-rapi-ca-east.recombee.com'
+  - 'rapi-eu-west.recombee.com'
+  - 'client-rapi-eu-west.recombee.com'
+  - 'rapi-ap-se.recombee.com'
+  - 'client-rapi-ap-se.recombee.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
