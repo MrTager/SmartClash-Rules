@@ -3139,6 +3139,11 @@ payload:
   # CrunchJunkie - German AI visibility and reporting website, app and REST API (verified exact hosts only)
   - 'crunchjunkie.io'
   - 'app.crunchjunkie.io'
+  # GEO Tool and Prompt Monitoring - German AI visibility service and official redirects (exact hosts)
+  - 'geo-tool.com'
+  - 'www.geo-tool.com'
+  - 'prompt-monitoring.com'
+  - 'www.prompt-monitoring.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
