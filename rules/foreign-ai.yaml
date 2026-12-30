@@ -2481,6 +2481,11 @@ payload:
   - 'saveyourwardrobe.com'
   - 'www.saveyourwardrobe.com'
   - 'b2b.saveyourwardrobe.com'
+  # Datamaran AI-powered non-financial regulatory monitoring (official sites, support and login)
+  - 'datamaran.com'
+  - 'www.datamaran.com'
+  - 'help.datamaran.com'
+  - 'login.datamaran.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
