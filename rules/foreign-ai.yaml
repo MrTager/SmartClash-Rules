@@ -2516,6 +2516,9 @@ payload:
   - 'studio.ablo.ai'
   - 'developer.ablo.ai'
   - 'api.ablo.ai'
+  # Modelia - official AI fashion Studio website and documented API host
+  - 'modelia.ai'
+  - 'www.modelia.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
