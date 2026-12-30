@@ -3074,6 +3074,13 @@ payload:
   # Fokal (official AI visibility and SEO application)
   - 'www.fokal.com'
   - 'app.fokal.com'
+  # Rank Prompt (official site, dashboard, REST API, MCP, help)
+  - 'rankprompt.com'
+  - 'www.rankprompt.com'
+  - 'app.rankprompt.com'
+  - 'api.rankprompt.com'
+  - 'mcp.rankprompt.com'
+  - 'help.rankprompt.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
