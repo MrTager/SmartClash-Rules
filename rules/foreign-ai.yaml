@@ -2422,6 +2422,8 @@ payload:
   # TraceGains: official AI Formulation and enterprise help; no customer tenant expansion.
   - 'tracegains.com'
   - 'enterprise-support.tracegains.com'
+  # Unpac: official AI-first packaging data and compliance product website only.
+  - 'www.getunpac.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
