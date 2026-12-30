@@ -2405,6 +2405,8 @@ payload:
   - 'mcp.foodics.com'
   # SynergySuite: official AI demand forecasting and suggestive ordering product website only.
   - 'www.synergysuite.com'
+  # MarketMan: official AI inventory and recipe-management product website only.
+  - 'www.marketman.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
