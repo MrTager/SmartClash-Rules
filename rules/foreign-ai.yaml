@@ -2783,6 +2783,9 @@ payload:
   - 'help.rebuyengine.com'
   # Wiser AI ecommerce search and recommendations (official product website)
   - 'www.getwiser.ai'
+  # Experro AI product discovery (official website and documentation)
+  - 'www.experro.com'
+  - 'help.experro.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
