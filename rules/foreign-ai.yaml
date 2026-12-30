@@ -2876,6 +2876,14 @@ payload:
   - 'www.frase.io'
   - 'next.frase.io'
   - 'app.frase.io'
+  # Aivolut (Singapore) - official AI product suite, active apps and help center
+  - 'aivolut.com'
+  - 'wordhero.aivolut.com'
+  - 'flow.aivolut.com'
+  - 'books.aivolut.com'
+  - 'drawthis.aivolut.com'
+  - 'drawthis.ai'
+  - 'help.aivolut.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
