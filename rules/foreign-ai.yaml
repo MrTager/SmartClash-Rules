@@ -2309,6 +2309,10 @@ payload:
   - 'winnowsolutions.com'
   - 'www.winnowsolutions.com'
   - 'hub.winnowsolutions.com'
+  # Orbisk AI food waste monitoring and Culinary Advisor (official website and dashboard)
+  - 'orbisk.com'
+  - 'www.orbisk.com'
+  - 'app.orbisk.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
