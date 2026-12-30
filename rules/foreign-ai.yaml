@@ -2716,6 +2716,10 @@ payload:
   # Searchanise — official AI personalization and Gemini style analyzer documentation
   - 'searchanise.io'
   - 'docs.searchanise.io'
+  # Boost Commerce (Clearer.io) — official AI search, support and product updates
+  - 'boostcommerce.net'
+  - 'support.boostcommerce.net'
+  - 'updates.boostcommerce.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
