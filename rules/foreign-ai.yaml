@@ -2407,6 +2407,9 @@ payload:
   - 'www.synergysuite.com'
   # MarketMan: official AI inventory and recipe-management product website only.
   - 'www.marketman.com'
+  # meez: official AI recipe import and production web application; MCP host not public.
+  - 'www.getmeez.com'
+  - 'app.getmeez.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
