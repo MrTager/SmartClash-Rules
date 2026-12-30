@@ -3349,6 +3349,9 @@ payload:
   - 'www.adverity.com'
   - 'docs.adverity.com'
   - 'mcp.eu.adverity.com'
+  # TapClicks TapAI (US AI marketing intelligence; customer instances excluded)
+  - 'www.tapclicks.com'
+  - 'support.tapclicks.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
