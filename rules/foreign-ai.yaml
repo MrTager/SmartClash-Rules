@@ -2510,6 +2510,12 @@ payload:
   - 'streamoid.com'
   - 'app.streamoid.com'
   - 'artifax.streamoid.com'
+  # Ablo (Space Runners) - official AI implementation, Studio and documented API hosts
+  - 'ablo.ai'
+  - 'www.ablo.ai'
+  - 'studio.ablo.ai'
+  - 'developer.ablo.ai'
+  - 'api.ablo.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
