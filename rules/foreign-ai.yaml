@@ -2776,6 +2776,11 @@ payload:
   - 'searchv7.expertrec.com'
   # Barilliance AI Product Expert (official website; unverified embedded service hosts excluded)
   - 'www.barilliance.com'
+  # Rebuy AI product recommendations (official website, documentation, support and API)
+  - 'www.rebuyengine.com'
+  - 'rebuyengine.com'
+  - 'developers.rebuyengine.com'
+  - 'help.rebuyengine.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
