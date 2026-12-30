@@ -3469,6 +3469,11 @@ payload:
   - 'www.ruleranalytics.com'
   - 'app2.ruleranalytics.com'
   - 'help.ruleranalytics.com'
+  # Phonexa Call Logic AI Call Agents (US; exact official site, help and central login)
+  - 'phonexa.com'
+  - 'support.phonexa.com'
+  - 'openid.phonexa.com'
+  - 'main.phonexa.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
