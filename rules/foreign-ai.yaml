@@ -2433,6 +2433,11 @@ payload:
   - 'www.carbonfact.com'
   # Greenly EcoPilot AI (official product site only)
   - 'greenly.earth'
+  # Climatiq Mapping Agent GA API and MCP (official documented hosts)
+  - 'www.climatiq.io'
+  - 'app.climatiq.io'
+  - 'api.climatiq.io'
+  - 'mcp.climatiq.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
