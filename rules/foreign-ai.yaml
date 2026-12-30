@@ -3506,6 +3506,10 @@ payload:
   - 'mcp.cal.com'
   - 'site.cal.com'
   - 'website.cal.com'
+  # Acuity Scheduling AI Booking Assistant (Squarespace US; exact product/help/forum; excludes booking tenants)
+  - 'www.acuityscheduling.com'
+  - 'help.acuityscheduling.com'
+  - 'forum.acuityscheduling.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
