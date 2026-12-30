@@ -2630,6 +2630,10 @@ payload:
   - 'www.dash.app'
   - 'help.dash.app'
   - 'mcp.dash.app'
+  # Pics.io AI DAM and MCP (official product/login/help/MCP; exact hosts only)
+  - 'pics.io'
+  - 'help.pics.io'
+  - 'mcp.pics.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
