@@ -2390,6 +2390,9 @@ payload:
   - 'foodpairing.com'
   - 'www.foodpairing.com'
   - 'inspire.foodpairing.com'
+  # FoodDocs: official AI food safety management product and production application.
+  - 'www.fooddocs.com'
+  - 'app.fooddocs.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
