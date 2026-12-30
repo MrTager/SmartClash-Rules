@@ -3129,6 +3129,8 @@ payload:
   # Veesie - Belgian AI visibility monitoring website, login and support (verified exact hosts only)
   - 'veesie.com'
   - 'www.veesie.com'
+  # Nennbar - German AI visibility monitoring website and MCP API (verified exact host only)
+  - 'nennbar.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
