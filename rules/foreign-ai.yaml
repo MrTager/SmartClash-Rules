@@ -3203,6 +3203,14 @@ payload:
   - 'apidocs.mangools.com'
   - 'api.mangools.com'
   - 'mcp.mangools.com'
+  # SE Ranking / SE Visible official AI search and API/MCP hosts
+  - 'seranking.com'
+  - 'www.seranking.com'
+  - 'online.seranking.com'
+  - 'help.seranking.com'
+  - 'api.seranking.com'
+  - 'visible.seranking.com'
+  - 'visibleapp.seranking.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
