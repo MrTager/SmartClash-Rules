@@ -2747,6 +2747,14 @@ payload:
   - 'api.addsearch.com'
   - 'api-eu.addsearch.com'
   - 'api-us.addsearch.com'
+  # Cludo AI search and chat (official website, support, management and regional API)
+  - 'cludo.com'
+  - 'docs.cludo.com'
+  - 'help.cludo.com'
+  - 'my.cludo.com'
+  - 'api.cludo.com'
+  - 'api-eu1.cludo.com'
+  - 'api-us1.cludo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
