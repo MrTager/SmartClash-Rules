@@ -2573,6 +2573,10 @@ payload:
   - 'help.akeneo.com'
   - 'api.akeneo.com'
   - 'server.mcp.akeneo.cloud'
+  # Inriver (Sweden Inspire AI product enrichment)
+  - 'www.inriver.com'
+  - 'community.inriver.com'
+  - 'inriver.productmarketingcloud.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
