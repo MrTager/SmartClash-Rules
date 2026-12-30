@@ -2297,6 +2297,14 @@ payload:
   - 'portal.logmeal.com'
   - 'docs.logmeal.com'
   - 'api.logmeal.com'
+  # Passio Nutrition AI and EasyAI (official web, API, account, demo and docs)
+  - 'passio.ai'
+  - 'www.passio.ai'
+  - 'accounts.passiolife.com'
+  - 'demo.passiolife.com'
+  - 'easyai.passiolife.com'
+  - 'api.passiolife.com'
+  - 'passio.gitbook.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
