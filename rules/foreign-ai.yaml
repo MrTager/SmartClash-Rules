@@ -2822,6 +2822,10 @@ payload:
   - 'app.aqurate.ai'
   - 'help.aqurate.ai'
   - 'api.aqurate.ai'
+  # Shopbox AI ecommerce search and personalization (Shopbox AI Limited, Ireland; official site, docs and API)
+  - 'www.shopbox.ai'
+  - 'docs.shopbox.ai'
+  - 'api.shopbox.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
