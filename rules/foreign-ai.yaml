@@ -3261,6 +3261,13 @@ payload:
   - 'contentassistant.us.siteimprove.com'
   - 'ap.us.siteimprove.com'
   - 'contentassistant.siteimprove.com'
+  # Ahrefs official Brand Radar AI visibility, support, API and MCP
+  - 'ahrefs.com'
+  - 'www.ahrefs.com'
+  - 'app.ahrefs.com'
+  - 'docs.ahrefs.com'
+  - 'help.ahrefs.com'
+  - 'api.ahrefs.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
