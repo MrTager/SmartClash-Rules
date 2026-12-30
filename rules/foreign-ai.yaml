@@ -2675,6 +2675,11 @@ payload:
   - 'help.clerk.io'
   - 'docs.clerk.io'
   - 'trust.clerk.io'
+  # Athos Commerce — official AI product discovery, documentation, support and console
+  - 'athoscommerce.com'
+  - 'help.athoscommerce.com'
+  - 'docs.athoscommerce.com'
+  - 'console.athoscommerce.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
