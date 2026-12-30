@@ -2359,6 +2359,10 @@ payload:
   - 'support.gotenzo.com'
   - 'auth.gotenzo.com'
   - 'api.gotenzo.com'
+  # ClearCOGS AI restaurant forecasting official web, FAQ and Wrapped feature: https://www.clearcogs.com/ and https://hs.clearcogs.com/en-us/faq/what-is-clearcogs
+  - 'www.clearcogs.com'
+  - 'hs.clearcogs.com'
+  - 'wrapped.clearcogs.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
