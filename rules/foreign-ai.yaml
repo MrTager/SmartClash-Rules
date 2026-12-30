@@ -2260,6 +2260,8 @@ payload:
   - 'mcp.edamam.com'
   # spoonacular food intelligence API (official exact host; MCP runs locally)
   - 'api.spoonacular.com'
+  # BitePal AI nutrition tracker (official exact host)
+  - 'bitepal.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
