@@ -3055,6 +3055,13 @@ payload:
   - 'platform.bluefishai.com'
   - 'auth.bluefishai.com'
   - 'docs.bluefishai.com'
+  # Evertune (official AI visibility platform, app/auth/MCP/help)
+  - 'evertune.ai'
+  - 'www.evertune.ai'
+  - 'app.evertune.ai'
+  - 'auth.evertune.ai'
+  - 'mcp.evertune.ai'
+  - 'docs.evertune.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
