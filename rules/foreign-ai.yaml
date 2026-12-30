@@ -2339,6 +2339,11 @@ payload:
   - 'www.orderly.io'
   # RELEX specialized and generative AI forecasting official web: https://www.relexsolutions.com/relex-forecasting-and-replenishment-rfp/
   - 'www.relexsolutions.com'
+  # Upshop food-retail AI forecasting official web, help and PlatformX: https://upshop.com/ai-forecasting/ and https://support.upshop.com/hc/en-us
+  - 'upshop.com'
+  - 'www.upshop.com'
+  - 'support.upshop.com'
+  - 'px.upshop.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
