@@ -3484,6 +3484,11 @@ payload:
   - 'fire.chilipiper.com'
   - 'help.chilipiper.com'
   - 'trust.chilipiper.com'
+  # LeanData AI Assistant / Inference Node (US; exact official site, app, help and MCP)
+  - 'www.leandata.com'
+  - 'support.leandata.com'
+  - 'app.leandata.com'
+  - 'mcp.leandata.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
