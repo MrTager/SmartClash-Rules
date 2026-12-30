@@ -2969,6 +2969,12 @@ payload:
   - 'gingersoftware.com'
   - 'www.gingersoftware.com'
   - 'help.gingersoftware.com'
+  # Novelcrafter AI writing (official site, workspace, accounts and status)
+  - 'novelcrafter.com'
+  - 'www.novelcrafter.com'
+  - 'app.novelcrafter.com'
+  - 'accounts.novelcrafter.com'
+  - 'status.novelcrafter.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
