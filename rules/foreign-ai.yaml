@@ -2438,6 +2438,11 @@ payload:
   - 'app.climatiq.io'
   - 'api.climatiq.io'
   - 'mcp.climatiq.io'
+  # One Click LCA AI Import Mapper and AI documentation (official hosts)
+  - 'oneclicklca.com'
+  - 'help.oneclicklca.com'
+  - 'oneclicklcaapp.com'
+  - 'id.oneclicklcaapp.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
