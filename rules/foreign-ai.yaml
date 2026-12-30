@@ -3144,6 +3144,12 @@ payload:
   - 'www.geo-tool.com'
   - 'prompt-monitoring.com'
   - 'www.prompt-monitoring.com'
+  # scaile - German AI visibility platform, official regional sites and app (verified exact hosts only)
+  - 'scaile.tech'
+  - 'www.scaile.tech'
+  - 'app.scaile.to'
+  - 'scaile.es'
+  - 'scaile.ae'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
