@@ -2940,6 +2940,12 @@ payload:
   - 'www.copy.ai'
   - 'app.copy.ai'
   - 'api.copy.ai'
+  # Blaze AI (US; official current/legacy workspaces, MCP and support)
+  - 'blaze.ai'
+  - 'www.blaze.ai'
+  - 'dfy.blaze.ai'
+  - 'app.blaze.ai'
+  - 'help.blaze.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
