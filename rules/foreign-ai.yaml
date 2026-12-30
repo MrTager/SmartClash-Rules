@@ -2758,6 +2758,9 @@ payload:
   # Lucidworks AI search and orchestration (official website and documentation)
   - 'lucidworks.com'
   - 'doc.lucidworks.com'
+  # SearchBlox SearchAI (official site and documentation; customer server hosts excluded)
+  - 'www.searchblox.com'
+  - 'developer.searchblox.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
