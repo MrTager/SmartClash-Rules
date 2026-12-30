@@ -2537,6 +2537,9 @@ payload:
   - 'docs.nightjar.so'
   - 'api.nightjar.so'
   - 'mcp.nightjar.so'
+  # Caspa AI - official product photography website and editor hosts
+  - 'www.caspa.ai'
+  - 'editor.caspa.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
