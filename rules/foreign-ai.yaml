@@ -3401,6 +3401,13 @@ payload:
   - 'api.opteo.com'
   - 'changelog.opteo.com'
   - 'status.opteo.com'
+  # Madgicx AI (Israel): official product, app, MCP and product updates
+  - 'madgicx.com'
+  - 'www.madgicx.com'
+  - 'app.madgicx.com'
+  - 'mcp.madgicx.com'
+  - 'mcp-google-ads.madgicx.com'
+  - 'roadmap.madgicx.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
