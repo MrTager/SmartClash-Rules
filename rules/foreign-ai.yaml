@@ -3120,6 +3120,12 @@ payload:
   # Visibly AI (official site and web dashboard)
   - 'getvisibly.ai'
   - 'visiblyai.app'
+  # Rankshift (official site, dashboard, REST API and MCP)
+  - 'rankshift.ai'
+  - 'www.rankshift.ai'
+  - 'dashboard.rankshift.ai'
+  - 'api.rankshift.ai'
+  - 'mcp.rankshift.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
