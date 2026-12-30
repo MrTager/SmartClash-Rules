@@ -2613,6 +2613,8 @@ payload:
   - 'www.canto.com'
   - 'ai.canto.com'
   - 'support.canto.com'
+  # Pimly Product Intelligence (official AI product site; Salesforce tenants excluded)
+  - 'www.pimly.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
