@@ -3374,6 +3374,10 @@ payload:
   - 'dashthis.com'
   - 'help.dashthis.com'
   - 'mcp.dashthis.com'
+  # ReportGarden AI (USA): official reporting, app/MCP and help
+  - 'reportgarden.com'
+  - 'app.reportgarden.com'
+  - 'support.reportgarden.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
