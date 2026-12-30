@@ -3448,6 +3448,11 @@ payload:
   - 'training.ctm.com'
   - 'status.calltrackingmetrics.com'
   - 'postman.calltrackingmetrics.com'
+  # Marchex Engage / Marketing Edge AI conversation intelligence (US; exact official site, app and API)
+  - 'www.marchex.com'
+  - 'edge.marchex.io'
+  - 'developer.marchex.io'
+  - 'edgeapi.marchex.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
