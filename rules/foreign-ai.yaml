@@ -2254,6 +2254,10 @@ payload:
   - 'platform.fatsecret.com'
   - 'mcp.fatsecret.com'
   - 'oauth.fatsecret.com'
+  # Edamam AI nutrition analysis, developer API and MCP (official exact hosts)
+  - 'developer.edamam.com'
+  - 'api.edamam.com'
+  - 'mcp.edamam.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
