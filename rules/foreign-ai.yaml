@@ -2644,6 +2644,12 @@ payload:
   - 'api.air.inc'
   - 'auth.air.inc'
   - 'mcp.air.inc'
+  # Nosto Huginn and AI Search (official product/help/docs/admin/search API; beta MCP excluded)
+  - 'www.nosto.com'
+  - 'help.nosto.com'
+  - 'docs.nosto.com'
+  - 'my.nosto.com'
+  - 'search.nosto.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
