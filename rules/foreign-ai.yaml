@@ -2344,6 +2344,9 @@ payload:
   - 'www.upshop.com'
   - 'support.upshop.com'
   - 'px.upshop.com'
+  # invent.ai Remi and AI retail forecasting official web: https://www.invent.ai/forecasting and https://www.invent.ai/privacy-policy
+  - 'invent.ai'
+  - 'www.invent.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
