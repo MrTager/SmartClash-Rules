@@ -2568,6 +2568,11 @@ payload:
   - 'pimberly.com'
   - 'app.pimberly.com'
   - 'help.pimberly.com'
+  # Akeneo (France AI product enrichment and MCP)
+  - 'www.akeneo.com'
+  - 'help.akeneo.com'
+  - 'api.akeneo.com'
+  - 'server.mcp.akeneo.cloud'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
