@@ -2217,6 +2217,11 @@ payload:
   # Foodvisor (official AI meal recognition and coach website)
   - 'foodvisor.io'
   - 'www.foodvisor.io'
+  # Lifesum (official AI nutrition tracking, account, onboarding and help)
+  - 'lifesum.com'
+  - 'help.lifesum.com'
+  - 'account.lifesum.com'
+  - 'fit.lifesum.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
