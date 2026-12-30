@@ -2577,6 +2577,15 @@ payload:
   - 'www.inriver.com'
   - 'community.inriver.com'
   - 'inriver.productmarketingcloud.com'
+  # Bluestone PIM (Norway AI agent and production MCP)
+  - 'www.bluestonepim.com'
+  - 'help.bluestonepim.com'
+  - 'app.bluestonepim.com'
+  - 'app-us.bluestonepim.com'
+  - 'docs.api.bluestonepim.com'
+  - 'docs.api-us.bluestonepim.com'
+  - 'mcp-core-public.bluestonepim.com'
+  - 'mcp-core-public-us.bluestonepim.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
