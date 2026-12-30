@@ -2313,6 +2313,11 @@ payload:
   - 'orbisk.com'
   - 'www.orbisk.com'
   - 'app.orbisk.com'
+  # Leanpath AI food waste platform (official web, analytics and product resources)
+  - 'www.leanpath.com'
+  - 'online.leanpath.com'
+  - 'blog.leanpath.com'
+  - 'info.leanpath.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
