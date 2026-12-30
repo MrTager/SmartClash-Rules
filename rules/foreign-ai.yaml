@@ -3460,6 +3460,11 @@ payload:
   - 'api.nimbata.com'
   - 'developers.nimbata.com'
   - 'mcp.nimbata.com'
+  # Infinity Tracking AI Conversation Analytics (UK; exact official web, Hub, knowledge and API)
+  - 'www.infinity.co'
+  - 'hub.infinity.co'
+  - 'kb.infinity.co'
+  - 'api.infinitycloud.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
