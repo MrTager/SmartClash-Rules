@@ -3465,6 +3465,10 @@ payload:
   - 'hub.infinity.co'
   - 'kb.infinity.co'
   - 'api.infinitycloud.com'
+  # Ruler Analytics AI Analyst / Media Planner (UK; exact official site, app and help)
+  - 'www.ruleranalytics.com'
+  - 'app2.ruleranalytics.com'
+  - 'help.ruleranalytics.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
