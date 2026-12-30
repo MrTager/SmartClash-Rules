@@ -3222,6 +3222,11 @@ payload:
   - 'mcp.brightedge.com'
   - 'mcp2.brightedge.com'
   - 'mcp2-sse.brightedge.com'
+  # seoClarity official Clarity ArcAI site, API and knowledge base
+  - 'seoclarity.net'
+  - 'www.seoclarity.net'
+  - 'api.seoclarity.net'
+  - 'kb.seoclarity.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
