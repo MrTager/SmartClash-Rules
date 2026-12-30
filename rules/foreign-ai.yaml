@@ -3197,6 +3197,12 @@ payload:
   - 'www.sistrix.fr'
   - 'app.sistrix.com'
   - 'api.sistrix.com'
+  # Mangools AI Search Watcher - Slovak AI visibility website, support, REST API and MCP exact hosts
+  - 'mangools.com'
+  - 'help.mangools.com'
+  - 'apidocs.mangools.com'
+  - 'api.mangools.com'
+  - 'mcp.mangools.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
