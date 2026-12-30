@@ -3091,6 +3091,11 @@ payload:
   - 'getbrandgeo.com'
   - 'www.getbrandgeo.com'
   - 'app.getbrandgeo.com'
+  # Promptwatch (official site, dashboard, REST API and MCP)
+  - 'promptwatch.com'
+  - 'www.promptwatch.com'
+  - 'app.promptwatch.com'
+  - 'server.promptwatch.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
