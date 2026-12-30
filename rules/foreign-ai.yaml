@@ -3062,6 +3062,8 @@ payload:
   - 'auth.evertune.ai'
   - 'mcp.evertune.ai'
   - 'docs.evertune.ai'
+  # LLMrefs (official AI search analytics site/dashboard/API documentation)
+  - 'llmrefs.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
