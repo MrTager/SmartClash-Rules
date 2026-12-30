@@ -2399,6 +2399,10 @@ payload:
   - 'ai-gateway.tastewise.io'
   # Fresco AI Cooking Companion: official product website only; no appliance-control hosts.
   - 'frescocooks.com'
+  # Foodics: dedicated AI analytics, official help and documented MCP; no payment or POS hosts.
+  - 'bi.foodics.com'
+  - 'help.foodics.com'
+  - 'mcp.foodics.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
