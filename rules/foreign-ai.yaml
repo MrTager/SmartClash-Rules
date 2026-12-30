@@ -3499,6 +3499,9 @@ payload:
   - 'app.qualified.com'
   - 'university.qualified.com'
   - 'api.qualified.com'
+  # Calendly AI Notetaker / Callie (US; exact MCP and developer docs; excludes generic booking host)
+  - 'mcp.calendly.com'
+  - 'developer.calendly.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
