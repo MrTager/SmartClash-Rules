@@ -3474,6 +3474,10 @@ payload:
   - 'support.phonexa.com'
   - 'openid.phonexa.com'
   - 'main.phonexa.com'
+  # Revenue.io Conversation AI (US; exact official site, app and help; excludes voice transport)
+  - 'www.revenue.io'
+  - 'app.revenue.io'
+  - 'support.revenue.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
