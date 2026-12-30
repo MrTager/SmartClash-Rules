@@ -3064,6 +3064,10 @@ payload:
   - 'docs.evertune.ai'
   # LLMrefs (official AI search analytics site/dashboard/API documentation)
   - 'llmrefs.com'
+  # Rankscale (official AI visibility platform/dashboard/REST API/MCP/help)
+  - 'rankscale.ai'
+  - 'mcp.rankscale.ai'
+  - 'help.rankscale.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
