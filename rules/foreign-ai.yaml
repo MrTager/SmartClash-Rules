@@ -2918,6 +2918,12 @@ payload:
   - 'www.wordtune.com'
   - 'app.wordtune.com'
   - 'support.wordtune.com'
+  # LanguageTool (Learneo; AI editing, official public/premium API and documentation)
+  - 'languagetool.org'
+  - 'api.languagetool.org'
+  - 'api.languagetoolplus.com'
+  - 'help.languagetool.org'
+  - 'dev.languagetool.org'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
