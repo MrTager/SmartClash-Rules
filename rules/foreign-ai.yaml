@@ -3408,6 +3408,12 @@ payload:
   - 'mcp.madgicx.com'
   - 'mcp-google-ads.madgicx.com'
   - 'roadmap.madgicx.com'
+  # Smartly AI Studio (Finland): official product, app, knowledge base and login
+  - 'www.smartly.io'
+  - 'app.smartly.io'
+  - 'docs.smartly.io'
+  - 'login.smartly.io'
+  - 'sso.smartly.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
