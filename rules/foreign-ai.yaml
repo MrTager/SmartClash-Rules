@@ -2351,6 +2351,8 @@ payload:
   - 'gocrisp.com'
   - 'www.gocrisp.com'
   - 'platform.gocrisp.com'
+  # Martee AI fresh-food forecasting and ordering official web/demo: https://www.martee.ai/ and https://www.martee.ai/privacy-policy
+  - 'www.martee.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
