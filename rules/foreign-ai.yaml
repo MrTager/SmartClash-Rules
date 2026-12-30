@@ -2410,6 +2410,10 @@ payload:
   # meez: official AI recipe import and production web application; MCP host not public.
   - 'www.getmeez.com'
   - 'app.getmeez.com'
+  # Choco: official AI OrderAgent product, help center and production web tool.
+  - 'choco.com'
+  - 'help.choco.com'
+  - 'web.choco.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
