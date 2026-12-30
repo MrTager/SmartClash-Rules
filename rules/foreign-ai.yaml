@@ -2493,6 +2493,10 @@ payload:
   - 'raspberry.ai'
   - 'www.raspberry.ai'
   - 'trust.raspberry.ai'
+  # Fashable generative fashion design (official site and linked platform)
+  - 'fashable.ai'
+  - 'www.fashable.ai'
+  - 'playground.fashable.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
