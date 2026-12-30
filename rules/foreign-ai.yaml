@@ -2946,6 +2946,12 @@ payload:
   - 'dfy.blaze.ai'
   - 'app.blaze.ai'
   - 'help.blaze.ai'
+  # Anyword AI (official website, workspace, MCP and support)
+  - 'anyword.com'
+  - 'www.anyword.com'
+  - 'go.anyword.com'
+  - 'mcp.anyword.com'
+  - 'support.anyword.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
