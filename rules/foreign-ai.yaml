@@ -3173,6 +3173,11 @@ payload:
   - 'www.accuranker.com'
   - 'app.accuranker.com'
   - 'connect.accuranker.com'
+  # Advanced Web Ranking - Romanian AI Search platform, new app and REST/MCP API (verified exact hosts)
+  - 'advancedwebranking.com'
+  - 'www.advancedwebranking.com'
+  - 'app.advancedwebranking.com'
+  - 'api.advancedwebranking.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
