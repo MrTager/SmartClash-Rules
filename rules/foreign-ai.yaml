@@ -2383,6 +2383,9 @@ payload:
   - 'app.au1.apicbase.com'
   - 'mcp.apicbase.com'
   - 'mcp.au1.apicbase.com'
+  # Restaurant365 AI Dashboards: official product and documentation only; no customer tenants.
+  - 'www.restaurant365.com'
+  - 'docs.restaurant365.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
