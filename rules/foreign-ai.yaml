@@ -2448,6 +2448,9 @@ payload:
   - 'app.sweep.net'
   # Packhelp AI Packaging Assistant (dedicated brief host only)
   - 'brief.packhelp.com'
+  # TrusTrace AI Assistant (official product and web application)
+  - 'trustrace.com'
+  - 'app.trustrace.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
