@@ -2992,6 +2992,12 @@ payload:
   # Wordflow AI (official AI search visibility platform and workspace)
   - 'wordflow.ai'
   - 'app.wordflow.ai'
+  # OtterlyAI (official site, dashboard, docs, help and API/MCP)
+  - 'otterly.ai'
+  - 'app.otterly.ai'
+  - 'docs.otterly.ai'
+  - 'help.otterly.ai'
+  - 'data.otterly.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
