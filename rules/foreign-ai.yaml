@@ -2807,6 +2807,10 @@ payload:
   # SearchTap machine-learning ecommerce search (Green Apple Solutions Pvt. Ltd., India; official websites only)
   - 'searchtap.io'
   - 'www.searchtap.io'
+  # PureClarity AI ecommerce recommendations (PJC Commerce Limited, UK; official website, docs and administration)
+  - 'www.pureclarity.com'
+  - 'docs.pureclarity.com'
+  - 'admin.pureclarity.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
