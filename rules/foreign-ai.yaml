@@ -2322,6 +2322,9 @@ payload:
   - 'kitro.ch'
   - 'www.kitro.ch'
   - 'my.kitro.ch'
+  # Kikleo AI food waste recognition (official website and legacy redirect)
+  - 'kikleo.com'
+  - 'kikleo.fr'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
