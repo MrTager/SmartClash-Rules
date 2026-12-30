@@ -2742,6 +2742,11 @@ payload:
   - 'docs.zoovu.com'
   - 'data.zoovu.com'
   - 'mcp.data.zoovu.com'
+  # AddSearch AI site search and conversations (official website and REST API region hosts)
+  - 'www.addsearch.com'
+  - 'api.addsearch.com'
+  - 'api-eu.addsearch.com'
+  - 'api-us.addsearch.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
