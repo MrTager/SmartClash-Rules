@@ -3030,6 +3030,11 @@ payload:
   - 'answers.athenahq.ai'
   - 'trust.athenahq.ai'
   - 'status.athenahq.ai'
+  # Goodie AI (official AI visibility platform, app/MCP/status)
+  - 'higoodie.com'
+  - 'app.higoodie.com'
+  - 'mcp.higoodie.com'
+  - 'status.higoodie.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
