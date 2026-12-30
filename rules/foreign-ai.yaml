@@ -3160,6 +3160,14 @@ payload:
   - 'api.nightwatch.io'
   - 'sg.nightwatch.io'
   - 'mcp.nightwatch.io'
+  # SEOmonitor - Romanian AI search analytics and content agent, official app, help, API and MCP hosts
+  - 'seomonitor.com'
+  - 'www.seomonitor.com'
+  - 'app.seomonitor.com'
+  - 'help.seomonitor.com'
+  - 'api-docs.seomonitor.com'
+  - 'apigw.seomonitor.com'
+  - 'mcp.seomonitor.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
