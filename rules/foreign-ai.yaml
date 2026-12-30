@@ -2998,6 +2998,14 @@ payload:
   - 'docs.otterly.ai'
   - 'help.otterly.ai'
   - 'data.otterly.ai'
+  # Peec AI (official AI visibility platform, app/backend/API/MCP/docs/help)
+  - 'peec.ai'
+  - 'www.peec.ai'
+  - 'app.peec.ai'
+  - 'backend.peec.ai'
+  - 'api.peec.ai'
+  - 'docs.peec.ai'
+  - 'help.peec.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
