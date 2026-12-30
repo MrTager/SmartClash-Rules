@@ -2609,6 +2609,10 @@ payload:
   # Kontainer AI (official DAM/PIM AI and help; exact hosts only)
   - 'kontainer.com'
   - 'helpdesk.kontainer.com'
+  # Canto AI Global Assistant (official product, AI site and help; no tenant expansion)
+  - 'www.canto.com'
+  - 'ai.canto.com'
+  - 'support.canto.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
