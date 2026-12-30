@@ -2799,6 +2799,11 @@ payload:
   # Adeptmind retail AI product discovery (Toronto, Canada; official website only, no customer tenants)
   - 'adeptmind.ai'
   - 'www.adeptmind.ai'
+  # LupaSearch AI product discovery and GenAI chat (UAB LupaSearch, Lithuania; public websites, console and production API)
+  - 'www.lupasearch.lt'
+  - 'www.lupasearch.com'
+  - 'console.lupasearch.com'
+  - 'api.lupasearch.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
