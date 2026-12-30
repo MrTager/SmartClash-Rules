@@ -2521,6 +2521,11 @@ payload:
   - 'www.modelia.ai'
   # OnModel.io (Illustrative AS, Norway) - official AI fashion photography host
   - 'onmodel.io'
+  # FASHN - official fashion AI Agent, web app, docs and API/MCP host
+  - 'fashn.ai'
+  - 'app.fashn.ai'
+  - 'docs.fashn.ai'
+  - 'api.fashn.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
