@@ -2451,6 +2451,9 @@ payload:
   # TrusTrace AI Assistant (official product and web application)
   - 'trustrace.com'
   - 'app.trustrace.com'
+  # Retraced Tracing AI (official platform and login hosts)
+  - 'www.retraced.com'
+  - 'dashboard.retraced.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
