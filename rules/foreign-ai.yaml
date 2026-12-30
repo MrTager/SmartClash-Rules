@@ -2764,6 +2764,11 @@ payload:
   # Algonomy (ADA) AI retail search and personalization (official website and documentation)
   - 'algonomy.com'
   - 'developer.algonomy.com'
+  # Monetate AI personalized search (official website, documentation and search API)
+  - 'monetate.com'
+  - 'docs.monetate.com'
+  - 'developer.monetate.com'
+  - 'engine.monetate.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
