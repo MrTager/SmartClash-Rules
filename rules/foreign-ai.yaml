@@ -2506,6 +2506,10 @@ payload:
   - 'help.browzwear.com'
   # tpack AI apparel tech pack builder (official web application)
   - 'tpack.io'
+  # Streamoid Artifax AI fashion design (official site and linked app hosts)
+  - 'streamoid.com'
+  - 'app.streamoid.com'
+  - 'artifax.streamoid.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
