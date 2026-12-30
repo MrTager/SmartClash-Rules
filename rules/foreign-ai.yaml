@@ -2826,6 +2826,9 @@ payload:
   - 'www.shopbox.ai'
   - 'docs.shopbox.ai'
   - 'api.shopbox.ai'
+  # Fredhopper AI product discovery (Fredhopper B.V., Rezolve AI; dedicated official website and developer extranet)
+  - 'www.fredhopper.com'
+  - 'extranet.fredhopper.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
