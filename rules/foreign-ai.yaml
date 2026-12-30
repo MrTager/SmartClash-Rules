@@ -3021,6 +3021,15 @@ payload:
   - 'developers.scrunch.com'
   - 'app.scrunchai.com'
   - 'api.scrunchai.com'
+  # AthenaHQ (official AI visibility platform, app/API/MCP/docs/answers/trust/status)
+  - 'athenahq.ai'
+  - 'www.athenahq.ai'
+  - 'app.athenahq.ai'
+  - 'api.athenahq.ai'
+  - 'docs.athenahq.ai'
+  - 'answers.athenahq.ai'
+  - 'trust.athenahq.ai'
+  - 'status.athenahq.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
