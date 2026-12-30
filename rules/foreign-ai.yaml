@@ -2205,6 +2205,12 @@ payload:
   - 'www.aaptiv.com'
   - 'my.aaptiv.com'
   - 'support.aaptiv.com'
+  # MacroFactor (official Nutrition and Workouts AI features and help)
+  - 'macrofactor.com'
+  - 'www.macrofactor.com'
+  - 'macrofactorapp.com'
+  - 'help.macrofactor.com'
+  - 'help.macrofactorapp.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
