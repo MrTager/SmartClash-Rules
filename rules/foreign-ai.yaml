@@ -2935,6 +2935,11 @@ payload:
   - 'mcp.writesonic.com'
   - 'mcp.platform.writesonic.com'
   - 'status.writesonic.com'
+  # Copy.ai (Fullcast; dedicated AI writing/workflow platform and documented API)
+  - 'copy.ai'
+  - 'www.copy.ai'
+  - 'app.copy.ai'
+  - 'api.copy.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
