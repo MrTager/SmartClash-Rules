@@ -3096,6 +3096,11 @@ payload:
   - 'www.promptwatch.com'
   - 'app.promptwatch.com'
   - 'server.promptwatch.com'
+  # igeo.ai (official site, application, REST API and MCP)
+  - 'igeo.ai'
+  - 'www.igeo.ai'
+  - 'app.igeo.ai'
+  - 'api.igeo.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
