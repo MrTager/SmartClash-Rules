@@ -2602,6 +2602,10 @@ payload:
   - 'www.pimworks.io'
   - 'app.pimworks.io'
   - 'help.pimworks.io'
+  # Frontify (Switzerland AI brand assistant and MCP)
+  - 'www.frontify.com'
+  - 'help.frontify.com'
+  - 'mcp.frontify-integrations.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
