@@ -2262,6 +2262,11 @@ payload:
   - 'api.spoonacular.com'
   # BitePal AI nutrition tracker (official exact host)
   - 'bitepal.app'
+  # Foodnoms AI nutrition logging and current/legacy MCP (official exact hosts)
+  - 'foodnoms.com'
+  - 'www.foodnoms.com'
+  - 'mcp.foodnoms.com'
+  - 'cloud.foodnoms.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
