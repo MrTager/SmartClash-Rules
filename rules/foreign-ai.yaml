@@ -2347,6 +2347,10 @@ payload:
   # invent.ai Remi and AI retail forecasting official web: https://www.invent.ai/forecasting and https://www.invent.ai/privacy-policy
   - 'invent.ai'
   - 'www.invent.ai'
+  # Crisp Halo retail AI official web and platform login: https://www.gocrisp.com/our-platform and https://www.gocrisp.com/agents
+  - 'gocrisp.com'
+  - 'www.gocrisp.com'
+  - 'platform.gocrisp.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
