@@ -2868,6 +2868,9 @@ payload:
   - 'api.neuroflash.com'
   - 'helpcenter-en.neuroflash.com'
   - 'helpcenter.neuroflash.com'
+  # WriterZen (Singapore) - official AI writing assistant and content editor
+  - 'writerzen.net'
+  - 'app.writerzen.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
