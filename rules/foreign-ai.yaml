@@ -2586,6 +2586,10 @@ payload:
   - 'docs.api-us.bluestonepim.com'
   - 'mcp-core-public.bluestonepim.com'
   - 'mcp-core-public-us.bluestonepim.com'
+  # Salsify (US Angie AI and Intelligence Suite)
+  - 'www.salsify.com'
+  - 'app.salsify.com'
+  - 'help.salsify.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
