@@ -3489,6 +3489,11 @@ payload:
   - 'support.leandata.com'
   - 'app.leandata.com'
   - 'mcp.leandata.com'
+  # Default (Tomo HQ) AI workflow infrastructure (US; exact official site and MCP hosts)
+  - 'default.com'
+  - 'www.default.com'
+  - 'docs.os.default.com'
+  - 'mcp.default.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
