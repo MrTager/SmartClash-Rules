@@ -3131,6 +3131,8 @@ payload:
   - 'www.veesie.com'
   # Nennbar - German AI visibility monitoring website and MCP API (verified exact host only)
   - 'nennbar.com'
+  # GEO Tracker AI - Czech AI visibility monitoring website, documentation and MCP (verified exact host only)
+  - 'geotrackerai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
