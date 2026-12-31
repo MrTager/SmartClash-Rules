@@ -4240,6 +4240,11 @@ payload:
   - 'www.sentisum.com'
   - 'help.sentisum.com'
   - 'app.sentisum.com'
+  # Netigate Insights (Lumoa) official AI portal, support and production API
+  - 'support.netigate.net'
+  - 'app.netigate.net'
+  - 'api.lumoa.me'
+  - 'feedback-api.lumoa.me'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
