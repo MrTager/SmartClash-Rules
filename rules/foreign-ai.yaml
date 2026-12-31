@@ -4660,6 +4660,9 @@ payload:
   # KT Token Factory AI Gateway (official product and inference API)
   - 'tokenfactory.kt.com'
   - 'api.tokenfactory.kt.com'
+  # LG AI Research EXAONE API Platform (official portal and inference API)
+  - 'docs.exaone.ai'
+  - 'api.exaone.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
