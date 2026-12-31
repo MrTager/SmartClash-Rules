@@ -3547,6 +3547,12 @@ payload:
   - 'web.morgen.so'
   - 'platform.morgen.so'
   - 'mcp.morgen.so'
+  # Ellie Planner (USA) AI assistant and planner
+  - 'ellieplanner.com'
+  - 'app.ellieplanner.com'
+  - 'guide.ellieplanner.com'
+  - 'feedback.ellieplanner.com'
+  - 'download.ellieplanner.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
