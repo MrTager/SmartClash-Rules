@@ -4376,6 +4376,12 @@ payload:
   - 'lookback.io'
   - 'help.lookback.io'
   - 'mcp.lookback.io'
+  # Userlytics AI Insights client platform and official MCP: https://www.userlytics.com/helpcenter/clients/connect-userlytics-mcp-claude-chatgpt-gemini/
+  - 'userlytics.com'
+  - 'www.userlytics.com'
+  - 'dashboard.userlytics.com'
+  - 'api.userlytics.com'
+  - 'mcp.userlytics.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
