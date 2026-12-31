@@ -3528,6 +3528,10 @@ payload:
   - 'www.timehero.com'
   - 'app.timehero.com'
   - 'help.timehero.com'
+  # Trevor AI (Europe) agentic calendar and task planning
+  - 'www.trevorai.com'
+  - 'docs.trevorai.com'
+  - 'app.trevorai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
