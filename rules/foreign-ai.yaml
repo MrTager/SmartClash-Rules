@@ -3715,6 +3715,10 @@ payload:
   # Dozuki Forge AI (DZKICorp Inc., US; official AI and portal privacy documentation)
   - 'www.dozuki.com'
   - 'portal.dozuki.com'
+  # Poka Industrial AI (Poka Inc., Canada; official AI platform and trust center)
+  - 'poka.io'
+  - 'www.poka.io'
+  - 'trust.poka.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
