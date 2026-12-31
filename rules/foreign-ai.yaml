@@ -4333,6 +4333,12 @@ payload:
   - 'docs.dovetail.com'
   - 'auth.dovetail.com'
   - 'trust.dovetail.com'
+  # Condens AI research (official app and regional API/MCP)
+  - 'condens.io'
+  - 'app.condens.io'
+  - 'apidocs.condens.io'
+  - 'api.condens.io'
+  - 'api-us.condens.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
