@@ -4821,6 +4821,10 @@ payload:
   - 'files.deutschlandgpt.de'
   - 'status.deutschlandgpt.de'
   - 'dgpt-assets-prod.nbg1.your-objectstorage.com'
+  # aibox Swiss AI platform: https://aibox.swiss/de/agb and https://aibox.swiss/de/datenschutz
+  - 'aibox.swiss'
+  - 'www.aibox.swiss'
+  - 'support.aibox.swiss'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
