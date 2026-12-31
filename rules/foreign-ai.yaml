@@ -4784,6 +4784,10 @@ payload:
   - 'docs.getmaia.ai'
   - 'app.getmaia.ai'
   - 'api.getmaia.ai'
+  # 9brains official German AI platform and documentation: https://docs.9brains.de/en/chat
+  - '9brains.de'
+  - 'docs.9brains.de'
+  - 'chat.9brains.de'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
