@@ -3668,6 +3668,12 @@ payload:
   - 'secure.waybook.com'
   - 'help.waybook.com'
   - 'mcp.waybook.com'
+  # Spekit AI Sidekick, Hub and documented MCP (exact official hosts)
+  - 'www.spekit.com'
+  - 'app.spekit.com'
+  - 'app.spekit.co'
+  - 'help.spekit.com'
+  - 'mcp.spekit.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
