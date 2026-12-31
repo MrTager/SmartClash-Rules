@@ -4714,6 +4714,10 @@ payload:
   - 'api.apiario.dev'
   # Intedge Brazil AI API: https://intedge.ia.br/perguntas-frequentes.php
   - 'intedge.ia.br'
+  # Tokia Brazil AI gateway: https://www.usetokia.com/docs
+  - 'www.usetokia.com'
+  - 'api.usetokia.com'
+  - 'apideiadoc.usetokia.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
