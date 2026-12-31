@@ -4127,6 +4127,15 @@ payload:
   # Maven AGI (official AI agent product and trust center; exact hosts only)
   - 'www.mavenagi.com'
   - 'trust.mavenagi.com'
+  # Capacity AI (official product, support, trust, console, auth, API and helpdesk; exact hosts only)
+  - 'capacity.com'
+  - 'www.capacity.com'
+  - 'support.capacity.com'
+  - 'trust.capacity.com'
+  - 'webui.capacity.com'
+  - 'auth.capacity.com'
+  - 'api.capacity.com'
+  - 'helpdesk.capacity.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
