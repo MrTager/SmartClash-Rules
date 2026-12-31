@@ -3846,6 +3846,10 @@ payload:
   - 'go.kayako.com'
   - 'kayako-supportdesk.kayako.com'
   - 'status.kayako.com'
+  # Re:amaze AI Agent (official site and AI/developer documentation)
+  - 'reamaze.com'
+  - 'www.reamaze.com'
+  - 'support.reamaze.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
