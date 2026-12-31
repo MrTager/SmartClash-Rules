@@ -4280,6 +4280,12 @@ payload:
   - 'hellocustomer.help'
   - 'hs.hellocustomer.help'
   - 'api-v4.hellocustomer.com'
+  # Birdie AI experience intelligence (official app, docs, MCP and ingestion API)
+  - 'birdie.ai'
+  - 'app.birdie.ai'
+  - 'ask.birdie.ai'
+  - 'app-api.birdie.ai'
+  - 'api.birdie.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
