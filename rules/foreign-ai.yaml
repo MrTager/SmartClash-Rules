@@ -3985,6 +3985,9 @@ payload:
   - 'branchly.io'
   - 'platform.branchly.io'
   - 'api.branchly.io'
+  # botario AI (Germany, NFON): official product websites
+  - 'botario.com'
+  - 'www.botario.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
