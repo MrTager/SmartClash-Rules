@@ -3920,6 +3920,11 @@ payload:
   - 'www.chatwoot.com'
   - 'app.chatwoot.com'
   - 'status.chatwoot.com'
+  # tawk.to Apollo AI Assist official website, dashboard and support
+  - 'www.tawk.to'
+  - 'help.tawk.to'
+  - 'dashboard.tawk.to'
+  - 'community.tawk.to'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
