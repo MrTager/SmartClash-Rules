@@ -3634,6 +3634,18 @@ payload:
   - 'developer.getguru.com'
   - 'api.getguru.com'
   - 'mcp.api.getguru.com'
+  # Document360 Eddy AI, regional portal, identity and documented MCP/API (exact first-party hosts)
+  - 'document360.com'
+  - 'docs.document360.com'
+  - 'apidocs.document360.com'
+  - 'apihub.document360.io'
+  - 'portal.document360.io'
+  - 'portal.us.document360.io'
+  - 'identity.document360.io'
+  - 'identity.us.document360.io'
+  - 'mcp.document360.io'
+  - 'mcp.us.document360.io'
+  - 'mcp.ca.document360.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
