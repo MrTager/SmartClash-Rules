@@ -4825,6 +4825,10 @@ payload:
   - 'aibox.swiss'
   - 'www.aibox.swiss'
   - 'support.aibox.swiss'
+  # Nectos Swiss AI workspace: https://nectos.ch/en and https://nectos.ch/fr/legal/privacy
+  - 'nectos.ch'
+  - 'nectos.ai'
+  - 'chat.nectos.ch'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
