@@ -4665,6 +4665,10 @@ payload:
   - 'api.exaone.ai'
   # AI3 BizRouter (official AI gateway API)
   - 'api.bizrouter.ai'
+  # ai& Japan hosted inference (official product, docs and inference API)
+  - 'docs.aiand.com'
+  - 'api.aiand.com'
+  - 'www.aiand.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
