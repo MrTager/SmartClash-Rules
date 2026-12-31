@@ -4136,6 +4136,9 @@ payload:
   - 'auth.capacity.com'
   - 'api.capacity.com'
   - 'helpdesk.capacity.com'
+  # Lucy AI knowledge search (Capacity) - verified hosted app and support
+  - 'ask.lucy.ai'
+  - 'support.lucy.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
