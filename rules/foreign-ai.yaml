@@ -4057,6 +4057,11 @@ payload:
   - 'www.hellotars.com'
   - 'dashboard.hellotars.com'
   - 'us.api.hellotars.com'
+  # Engageware Aivo AI (US/Argentina) - exact official web, platform login and help hosts
+  - 'www.aivo.co'
+  - 'engageware.com'
+  - 'my.aivo.co'
+  - 'helpaivo.aivo.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
