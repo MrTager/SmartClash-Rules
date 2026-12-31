@@ -4014,6 +4014,10 @@ payload:
   - 'dev.landbot.io'
   - 'api.landbot.io'
   - 'mcp.landbot.io'
+  # WotNot AI Agents (India) - exact official web, app and API hosts
+  - 'wotnot.io'
+  - 'app.wotnot.io'
+  - 'api.wotnot.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
