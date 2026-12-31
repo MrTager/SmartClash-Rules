@@ -3925,6 +3925,10 @@ payload:
   - 'help.tawk.to'
   - 'dashboard.tawk.to'
   - 'community.tawk.to'
+  # HelpCrunch AI Agents official website, documentation and REST API
+  - 'helpcrunch.com'
+  - 'docs.helpcrunch.com'
+  - 'api.helpcrunch.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
