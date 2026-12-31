@@ -3798,6 +3798,12 @@ payload:
   - 'app.cloud.redocly.com'
   - 'app.cloud.eu.redocly.com'
   - 'status.redocly.com'
+  # Bump.sh AI agent and MCP platform (official app/API, docs, developer MCP, agent runtime, status)
+  - 'bump.sh'
+  - 'docs.bump.sh'
+  - 'developers.bump.sh'
+  - 'run.bump.sh'
+  - 'status.bump.sh'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
