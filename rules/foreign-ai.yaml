@@ -4527,6 +4527,11 @@ payload:
   - 'www.formsite.com'
   - 'fs1.formsite.com'
   - 'support.formsite.com'
+  # OpnForm AI form builder and MCP (official exact hosts)
+  - 'opnform.com'
+  - 'api.opnform.com'
+  - 'docs.opnform.com'
+  - 'help.opnform.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
