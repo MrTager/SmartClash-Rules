@@ -4322,6 +4322,11 @@ payload:
   - 'www.zappi.io'
   - 'learn.zappi.io'
   - 'trust.zappi.io'
+  # Listen Labs AI research (official app, API documentation and media storage)
+  - 'listenlabs.ai'
+  - 'docs.listenlabs.com'
+  - 'trust.listenlabs.ai'
+  - 'storage.listenlabs.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
