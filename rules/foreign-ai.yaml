@@ -4517,6 +4517,12 @@ payload:
   - 'stepper.io'
   - 'app.stepper.io'
   - 'api.paperform.app'
+  # Zite AI app builder (official exact hosts)
+  - 'zite.com'
+  - 'www.zite.com'
+  - 'app.zite.com'
+  - 'developers.zite.com'
+  - 'auth.zite.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
