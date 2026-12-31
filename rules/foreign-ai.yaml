@@ -3607,6 +3607,15 @@ payload:
   # Joplin (official Joplin Cloud AI and documentation)
   - 'joplinapp.org'
   - 'joplincloud.com'
+  # Evernote (official AI Assistant, MCP and core network hosts)
+  - 'evernote.com'
+  - 'www.evernote.com'
+  - 'help.evernote.com'
+  - 'dev.evernote.com'
+  - 'mcp.evernote.com'
+  - 'accounts.evernote.com'
+  - 'api.evernote.com'
+  - 'websocket.evernote.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
