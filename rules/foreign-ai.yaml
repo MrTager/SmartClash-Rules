@@ -3578,6 +3578,11 @@ payload:
   - 'app.any.do'
   - 'support.any.do'
   - 'mcp.any.do'
+  # Supernotes (official AI Superpowers and web app)
+  - 'supernotes.app'
+  - 'my.supernotes.app'
+  - 'help.supernotes.app'
+  - 'developer.supernotes.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
