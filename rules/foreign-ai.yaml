@@ -4734,6 +4734,11 @@ payload:
   - 'meingpt.com'
   - 'app.meingpt.com'
   - 'docs.meingpt.com'
+  # Logicc Germany AI workspace and API: https://help.logicc.com/docs/api/4-technisches-setup-und-authentifizierung?lang=en
+  - 'www.logicc.com'
+  - 'app.logicc.com'
+  - 'api.logicc.com'
+  - 'help.logicc.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
