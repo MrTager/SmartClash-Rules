@@ -4081,6 +4081,14 @@ payload:
   - 'www.sentione.com'
   - 'automate.help.sentione.com'
   - 'gateway.app.chatbots.sentione.com'
+  # DigitalGenius AI (official product, docs, chat, regional dashboard/MCP; exact hosts only)
+  - 'www.digitalgenius.com'
+  - 'docs.digitalgenius.com'
+  - 'chat.digitalgenius.com'
+  - 'eu.digitalgenius.com'
+  - 'us.digitalgenius.com'
+  - 'flow-server.eu.dgdeepai.com'
+  - 'flow-server.us.dgdeepai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
