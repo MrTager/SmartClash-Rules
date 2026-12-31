@@ -4106,6 +4106,10 @@ payload:
   # Yuma AI (official support AI product and dashboard; exact hosts only)
   - 'yuma.ai'
   - 'app.yuma.ai'
+  # Siena AI (official product, app and MCP; exact hosts only)
+  - 'www.siena.cx'
+  - 'app.siena.cx'
+  - 'mcp.siena.cx'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
