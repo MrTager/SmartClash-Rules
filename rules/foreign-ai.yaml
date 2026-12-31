@@ -4112,6 +4112,14 @@ payload:
   - 'mcp.siena.cx'
   # Kim AI (official AI support product and sign-in; exact host only)
   - 'kim.cc'
+  # Zowie AI agents (official product, docs, API and regional MCP sign-in; exact hosts only)
+  - 'getzowie.com'
+  - 'docs.zowie.ai'
+  - 'eu1.api.getzowie.com'
+  - 'eu1-mcp.api.getzowie.com'
+  - 'us1-mcp.api.getzowie.com'
+  - 'eu1.app.getzowie.com'
+  - 'us1.app.getzowie.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
