@@ -4755,6 +4755,10 @@ payload:
   - 'prod.klartprompts.com'
   # Chatly French hosted AI assistant: https://chatly.fr/legal/cgu
   - 'chatly.fr'
+  # Orb Cadensys official AI assistant website and workspace: https://www.getorb.ai/terms
+  - 'getorb.ai'
+  - 'www.getorb.ai'
+  - 'app.getorb.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
