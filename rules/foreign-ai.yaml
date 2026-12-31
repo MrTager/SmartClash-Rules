@@ -4419,6 +4419,12 @@ payload:
   - 'support.voxpopme.com'
   - 'developer.voxpopme.com'
   - 'mcp.voxpopme.com'
+  # Sprig AI research agents and official MCP: https://sprig.com/integrations/chatgpt
+  - 'sprig.com'
+  - 'www.sprig.com'
+  - 'app.sprig.com'
+  - 'docs.sprig.com'
+  - 'mcp.sprig.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
