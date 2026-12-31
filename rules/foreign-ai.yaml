@@ -4621,6 +4621,12 @@ payload:
   - 'polarisoffice.com'
   - 'link.polarisoffice.com'
   - 'pcofficewebview.polarisoffice.com'
+  # Hancom Office Cloud AI / Hancom Docs AI official product and support hosts
+  - 'www.hancomdocs.com'
+  - 'cloud.hancomoffice.com'
+  - 'support.hancom.com'
+  - 'support.cloud.hancomoffice.com'
+  - 'www.hancom.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
