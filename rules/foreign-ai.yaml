@@ -4778,6 +4778,12 @@ payload:
   - 'app.nele.ai'
   - 'chat.nele.ai'
   - 'manage.nele.ai'
+  # Prodlane MAIA official AI knowledge platform and answer API: https://docs.getmaia.ai/en/platform/api/
+  - 'getmaia.ai'
+  - 'www.getmaia.ai'
+  - 'docs.getmaia.ai'
+  - 'app.getmaia.ai'
+  - 'api.getmaia.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
