@@ -4103,6 +4103,9 @@ payload:
   - 'dev.dixa.io'
   - 'messenger.dixa.io'
   - 'status.dixa.io'
+  # Yuma AI (official support AI product and dashboard; exact hosts only)
+  - 'yuma.ai'
+  - 'app.yuma.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
