@@ -4409,6 +4409,11 @@ payload:
   - 'app.ballparkhq.com'
   - 'help.ballparkhq.com'
   - 'edge.ballparkhq.com'
+  # Great Question AI research and official MCP: https://greatquestion.co/blog/introducing-great-question-ai
+  - 'greatquestion.co'
+  - 'api.greatquestion.co'
+  - 'developer.greatquestion.co'
+  - 'trust.greatquestion.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
