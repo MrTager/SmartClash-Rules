@@ -4327,6 +4327,12 @@ payload:
   - 'docs.listenlabs.com'
   - 'trust.listenlabs.ai'
   - 'storage.listenlabs.ai'
+  # Dovetail AI Agents and hosted MCP (official platform, docs and OAuth)
+  - 'dovetail.com'
+  - 'developers.dovetail.com'
+  - 'docs.dovetail.com'
+  - 'auth.dovetail.com'
+  - 'trust.dovetail.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
