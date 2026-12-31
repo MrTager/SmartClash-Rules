@@ -3892,6 +3892,11 @@ payload:
   # Deskpro Cloud managed AI product and official support
   - 'www.deskpro.com'
   - 'support.deskpro.com'
+  # TeamSupport AI customer support and official login/support/status
+  - 'www.teamsupport.com'
+  - 'support.teamsupport.com'
+  - 'login.teamsupport.com'
+  - 'status.teamsupport.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
