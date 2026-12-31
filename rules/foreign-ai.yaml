@@ -4568,6 +4568,10 @@ payload:
   - 'app.formclick.io'
   # Smallpdf AI PDF Assistant
   - 'smallpdf.com'
+  # iLovePDF AI tools and hosted MCP
+  - 'www.ilovepdf.com'
+  - 'mcp.ilovepdf.com'
+  - 'openai-app.ilovepdf.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
