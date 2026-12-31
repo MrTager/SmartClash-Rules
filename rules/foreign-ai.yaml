@@ -3901,6 +3901,11 @@ payload:
   - 'www.liveagent.com'
   - 'support.liveagent.com'
   - 'faq.liveagent.com'
+  # FlowHunt AI Studio official website, app and API
+  - 'flowhunt.io'
+  - 'www.flowhunt.io'
+  - 'app.flowhunt.io'
+  - 'api.flowhunt.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
