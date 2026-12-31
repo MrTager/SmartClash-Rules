@@ -4464,6 +4464,13 @@ payload:
   - 'api.typeform.com'
   - 'api.eu.typeform.com'
   - 'api.typeform.eu'
+  # Jotform AI Agents and MCP (official exact workspace, API and auth hosts)
+  - 'www.jotform.com'
+  - 'api.jotform.com'
+  - 'eu-api.jotform.com'
+  - 'hipaa-api.jotform.com'
+  - 'mcp.jotform.com'
+  - 'oauth2.jotform.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
