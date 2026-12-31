@@ -4438,6 +4438,11 @@ payload:
   - 'developers.survicate.com'
   - 'mcp.survicate.com'
   - 'data-api.survicate.com'
+  # Zonka Feedback AI Co-Pilot and MCP (official exact hosts)
+  - 'www.zonkafeedback.com'
+  - 'platform.zonkafeedback.com'
+  - 'help.zonkafeedback.com'
+  - 'mcp.zonkafeedback.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
