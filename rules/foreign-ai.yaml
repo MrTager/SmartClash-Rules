@@ -4214,6 +4214,11 @@ payload:
   - 'admin.eu.five9.net'
   - 'admin.uk.five9.net'
   - 'webswing.prod.us.five9.net'
+  # UJET Virtual Agents and Spiral AI (official product and app login)
+  - 'ujet.cx'
+  - 'info.ujet.co'
+  - 'spiralup.co'
+  - 'app.spiralup.co'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
