@@ -3558,6 +3558,10 @@ payload:
   - 'app.routine.co'
   - 'help.routine.co'
   - 'feedback.routine.co'
+  # Structured (Germany) AI planner and hosted MCP; web AI not yet available
+  - 'structured.app'
+  - 'help.structured.app'
+  - 'mcp.structured.app'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
