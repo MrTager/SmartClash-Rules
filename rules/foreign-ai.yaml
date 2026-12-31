@@ -4508,6 +4508,11 @@ payload:
   - 'admin.formstack.com'
   - 'help.formstack.com'
   - 'developers.formstack.com'
+  # Paperform AI Form Creation and Insights (official exact hosts)
+  - 'paperform.co'
+  - 'paperform.com'
+  - 'api.paperform.co'
+  - 'paperform.readme.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
