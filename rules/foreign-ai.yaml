@@ -4045,6 +4045,13 @@ payload:
   - 'gateway.prod.us-east4.gcp.chatlayer.ai'
   - 'gateway.prod.sa-east1.gcp.chatlayer.ai'
   - 'gateway.prod.asia-south1.gcp.chatlayer.ai'
+  # Gist Emma AI (US) - exact official web, app, help, developer, API and MCP hosts
+  - 'getgist.com'
+  - 'app.getgist.com'
+  - 'docs.getgist.com'
+  - 'developers.getgist.com'
+  - 'api.getgist.com'
+  - 'mcp.getgist.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
