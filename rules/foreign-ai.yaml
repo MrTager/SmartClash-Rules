@@ -3825,6 +3825,13 @@ payload:
   - 'happyfox.com'
   - 'www.happyfox.com'
   - 'support.happyfox.com'
+  # Pylon AI support agents (official site, app, support, API and US/EU MCP)
+  - 'www.usepylon.com'
+  - 'app.usepylon.com'
+  - 'support.usepylon.com'
+  - 'api.usepylon.com'
+  - 'mcp.usepylon.com'
+  - 'mcp.eu.usepylon.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
