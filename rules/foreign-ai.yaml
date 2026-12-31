@@ -4443,6 +4443,19 @@ payload:
   - 'platform.zonkafeedback.com'
   - 'help.zonkafeedback.com'
   - 'mcp.zonkafeedback.com'
+  # SurveySparrow AI Wings and Echo (official exact workspace and regional API hosts)
+  - 'surveysparrow.com'
+  - 'app.surveysparrow.com'
+  - 'support.surveysparrow.com'
+  - 'developers.surveysparrow.com'
+  - 'api.surveysparrow.com'
+  - 'eu-api.surveysparrow.com'
+  - 'ap-api.surveysparrow.com'
+  - 'me-api.surveysparrow.com'
+  - 'eu-ln-api.surveysparrow.com'
+  - 'ap-sy-app.surveysparrow.com'
+  - 'ap-sy-api.surveysparrow.com'
+  - 'ca-api.surveysparrow.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
