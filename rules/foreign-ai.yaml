@@ -4275,6 +4275,11 @@ payload:
   - 'mcp.kapiche.com'
   - 'api-us.kapiche.com'
   - 'api-au.kapiche.com'
+  # Hello Customer ISAAC AI (official product, docs and common API)
+  - 'www.hellocustomer.com'
+  - 'hellocustomer.help'
+  - 'hs.hellocustomer.help'
+  - 'api-v4.hellocustomer.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
