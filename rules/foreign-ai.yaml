@@ -4395,6 +4395,10 @@ payload:
   # Yabble Gen AI research and official login linked from https://www.yabble.com/
   - 'www.yabble.com'
   - 'yabblezone.net'
+  # Strella AI research platform and official API/MCP: https://app.strella.io/docs/product/mcp/connect
+  - 'strella.io'
+  - 'www.strella.io'
+  - 'app.strella.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
