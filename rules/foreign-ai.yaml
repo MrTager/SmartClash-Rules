@@ -4679,6 +4679,9 @@ payload:
   - 'indos.tech'
   - 'api.indos.tech'
   - 'in.indos.tech'
+  # Core42 Compass and Compass Signature (official inference API hosts)
+  - 'api.core42.ai'
+  - 'compass-api.core42.cloud'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
