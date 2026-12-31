@@ -4687,6 +4687,9 @@ payload:
   - 'api.sadu.cloud'
   # Vaenex XToken (official AI gateway and API host)
   - 'www.vaenex.com'
+  # Qalam Arabic AI writing assistant (official product and documentation)
+  - 'qalam.ai'
+  - 'docs.qalam.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
