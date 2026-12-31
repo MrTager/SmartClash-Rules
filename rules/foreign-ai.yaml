@@ -4616,6 +4616,11 @@ payload:
   - 'www.softmaker.com'
   - 'softmaker.com'
   - 'help.softmaker.com'
+  # Polaris Office NOVA AI official product, web app and client webview hosts
+  - 'www.polarisoffice.com'
+  - 'polarisoffice.com'
+  - 'link.polarisoffice.com'
+  - 'pcofficewebview.polarisoffice.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
