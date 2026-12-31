@@ -3674,6 +3674,10 @@ payload:
   - 'app.spekit.co'
   - 'help.spekit.com'
   - 'mcp.spekit.co'
+  # KnowledgeOwl Owl Intelligence AI chatbot and documented API (exact official hosts)
+  - 'www.knowledgeowl.com'
+  - 'support.knowledgeowl.com'
+  - 'app.knowledgeowl.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
