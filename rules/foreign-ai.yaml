@@ -3616,6 +3616,9 @@ payload:
   - 'accounts.evernote.com'
   - 'api.evernote.com'
   - 'websocket.evernote.com'
+  # AppFlowy (official hosted AI workspace and documentation)
+  - 'appflowy.com'
+  - 'docs.appflowy.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
