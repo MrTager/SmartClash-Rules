@@ -4581,6 +4581,9 @@ payload:
   - 'www.luminpdf.com'
   - 'help.luminpdf.com'
   - 'mcp.luminpdf.com'
+  # Soda PDF Online AI document tools
+  - 'www.sodapdf.com'
+  - 'tools.sodapdf.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
