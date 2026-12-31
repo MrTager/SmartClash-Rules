@@ -4769,6 +4769,10 @@ payload:
   - 'hirekai.ai'
   - 'web.hirekai.ai'
   - 'mcp.hirekai.ai'
+  # AKAIA official German AI platform: https://akaia-platform.de/en/privacy
+  - 'akaia-platform.de'
+  - 'akaia-platform.com'
+  - 'app.alphos-services.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
