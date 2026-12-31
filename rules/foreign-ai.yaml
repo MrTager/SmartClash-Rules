@@ -4120,6 +4120,10 @@ payload:
   - 'us1-mcp.api.getzowie.com'
   - 'eu1.app.getzowie.com'
   - 'us1.app.getzowie.com'
+  # Netomi agentic CX (official product, Studio and documented US Agent Assist API; exact hosts only)
+  - 'www.netomi.com'
+  - 'studio.netomi.com'
+  - 'agenty-us.netomi.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
