@@ -3916,6 +3916,10 @@ payload:
   - 'hugo.ai'
   - 'www.hugo.ai'
   - 'app.hugo.ai'
+  # Chatwoot Captain AI official website, cloud app and status
+  - 'www.chatwoot.com'
+  - 'app.chatwoot.com'
+  - 'status.chatwoot.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
