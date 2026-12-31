@@ -4646,6 +4646,8 @@ payload:
   # TrustedTokens German sovereign inference official API and documentation hosts
   - 'trustedtokens.eu'
   - 'api.trustedtokens.eu'
+  # Fenja AI Compute Denmark official LLM API product host
+  - 'fenja.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
