@@ -4236,6 +4236,10 @@ payload:
   - 'mcp.client.getthematic.com'
   - 'mcp.client.anz.getthematic.com'
   - 'mcp.client.eu.getthematic.com'
+  # SentiSum Kyo AI feedback intelligence (official product and dashboard)
+  - 'www.sentisum.com'
+  - 'help.sentisum.com'
+  - 'app.sentisum.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
