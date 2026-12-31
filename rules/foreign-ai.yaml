@@ -3702,6 +3702,16 @@ payload:
   - 'mcp.tango.us'
   - 'screenshots.tango.us'
   - 'images.tango.us'
+  # Scribe Workflow AI and MCP (exact documented first-party network hosts)
+  - 'scribe.com'
+  - 'scribehow.com'
+  - 'support.scribehow.com'
+  - 'mcp.scribe.com'
+  - 'cortex.scribehow.com'
+  - 'image-service.scribehow.com'
+  - 'scribe-api-suggestions.scribehow.com'
+  - 'scribe-api-background-capture.scribehow.com'
+  - 'scribe-api.scribehow.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
