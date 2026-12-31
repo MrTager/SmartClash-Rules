@@ -4833,6 +4833,9 @@ payload:
   - 'mind-verse.de'
   - 'www.mind-verse.de'
   - 'workspace.mind-verse.de'
+  # Loes Dutch AI assistant: https://loes.ai/gratis-ai-chatbot and https://loes.ai/voorwaarden
+  - 'loes.ai'
+  - 'chat.loes.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
