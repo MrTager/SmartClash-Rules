@@ -3583,6 +3583,13 @@ payload:
   - 'my.supernotes.app'
   - 'help.supernotes.app'
   - 'developer.supernotes.app'
+  # Craft Docs (official AI Assistant, MCP and network requirements)
+  - 'www.craft.do'
+  - 'docs.craft.do'
+  - 'support.craft.do'
+  - 'mcp.craft.do'
+  - 'api.craft.do'
+  - 'res.craft.do'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
