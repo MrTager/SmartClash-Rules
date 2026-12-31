@@ -4031,6 +4031,11 @@ payload:
   - 'flowxo.com'
   - 'support.flowxo.com'
   - 'api.flowxo.com'
+  # UChat AI Agents (Australia) - exact official web, app and help hosts
+  - 'uchat.au'
+  - 'www.uchat.com.au'
+  - 'docs.uchat.com.au'
+  - 'uchat.atlassian.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
