@@ -3628,6 +3628,12 @@ payload:
   - 'tettra.com'
   - 'app.tettra.co'
   - 'support.tettra.com'
+  # Guru (official Knowledge Agents API and MCP)
+  - 'www.getguru.com'
+  - 'app.getguru.com'
+  - 'developer.getguru.com'
+  - 'api.getguru.com'
+  - 'mcp.api.getguru.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
