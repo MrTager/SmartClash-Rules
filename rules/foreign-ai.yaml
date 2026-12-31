@@ -3727,6 +3727,12 @@ payload:
   - 'media.screensteps.com'
   - 'media2.screensteps.com'
   - 'reports.screensteps.com'
+  # Paligo Nexus Answers and AI Assistant (Paligo AB, Sweden; official product, docs and privacy)
+  - 'paligo.net'
+  - 'www.paligo.net'
+  - 'paligoapp.com'
+  - 'www.help.paligo.net'
+  - 'docs.paligo.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
