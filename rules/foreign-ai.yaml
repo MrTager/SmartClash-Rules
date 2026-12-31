@@ -4655,6 +4655,8 @@ payload:
   # Siili Finland sovereign LLM-as-a-Service official product hosts
   - 'www.siili.com'
   - 'campaign.siili.com'
+  # STACKIT AI Model Serving (official inference API)
+  - 'api.openai-compat.model-serving.eu01.onstackit.cloud'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
