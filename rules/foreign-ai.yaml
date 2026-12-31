@@ -4178,6 +4178,9 @@ payload:
   - 'app.denimsocial.com'
   - 'support.denimsocial.com'
   - 'denimsocial.capacity.com'
+  # CallMiner conversation intelligence AI - verified product and community
+  - 'callminer.com'
+  - 'community.callminer.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
