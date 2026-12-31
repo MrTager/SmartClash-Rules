@@ -4068,6 +4068,10 @@ payload:
   - 'app.botsify.com'
   - 'api.botsify.com'
   - 'status.botsify.com'
+  # Chatfuel Fuely AI (official product, dashboard/API, MCP; exact hosts only)
+  - 'chatfuel.com'
+  - 'panel.chatfuel.com'
+  - 'mcp.chatfuel.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
