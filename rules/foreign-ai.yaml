@@ -3968,6 +3968,11 @@ payload:
   # ReplyScout AI (Singapore): official website and hosted app/MCP
   - 'www.replyscout.com'
   - 'app.replyscout.com'
+  # Supportbench AI Copilot (Canada): official web, account login, help and API reference
+  - 'www.supportbench.com'
+  - 'account.supportbench.net'
+  - 'support.supportbench.net'
+  - 'supportbench.readme.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
