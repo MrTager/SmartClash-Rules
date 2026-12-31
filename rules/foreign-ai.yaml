@@ -4482,6 +4482,11 @@ payload:
   - 'api.alchemer-ca.com'
   - 'api.au.alchemer.com'
   - 'fourfour.ai'
+  # QuestionPro QxBot and MCP (official exact commercial hosts)
+  - 'www.questionpro.com'
+  - 'api.questionpro.com'
+  - 'api.questionpro.eu'
+  - 'mcp.questionpro.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
