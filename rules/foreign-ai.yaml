@@ -4072,6 +4072,10 @@ payload:
   - 'chatfuel.com'
   - 'panel.chatfuel.com'
   - 'mcp.chatfuel.com'
+  # Botcopy AI agent gateway (official product, portal and AI-first live chat; exact hosts only)
+  - 'www.botcopy.com'
+  - 'portal.botcopy.com'
+  - 'livechat.botcopy.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
