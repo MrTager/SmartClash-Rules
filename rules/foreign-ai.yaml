@@ -3740,6 +3740,12 @@ payload:
   - 'eu.app.archbee.com'
   - 'api.archbee.com'
   - 'eu.api.archbee.com'
+  # ReadMe AI and first-party MCP (US; official AI docs and API upgrade guide)
+  - 'readme.com'
+  - 'www.readme.com'
+  - 'docs.readme.com'
+  - 'dash.readme.com'
+  - 'api.readme.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
