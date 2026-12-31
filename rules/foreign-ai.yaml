@@ -4299,6 +4299,9 @@ payload:
   - 'live.remesh.chat'
   - 'videos.remesh.chat'
   - 'content.remesh.chat'
+  # Discuss Intelligence and AI-moderated research (official product and sign-in)
+  - 'www.discuss.io'
+  - 'app.discuss.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
