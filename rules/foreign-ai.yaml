@@ -4790,6 +4790,10 @@ payload:
   - 'chat.9brains.de'
   # OMVIN official German AI platform website: https://omvin.ai/en/
   - 'omvin.ai'
+  # onAI Swiss AI workspace: https://onaihq.com/terms and https://onaihq.com/privacy
+  - 'onaihq.com'
+  - 'www.onaihq.com'
+  - 'app.onaihq.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
