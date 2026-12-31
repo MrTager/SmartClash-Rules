@@ -4158,6 +4158,9 @@ payload:
   # Lang AI conversation intelligence (Capacity) - verified help and API docs
   - 'help.lang.ai'
   - 'docs.lang.ai'
+  # Creovai conversation intelligence (Capacity) - verified support and API docs
+  - 'support.creovai.com'
+  - 'creovai.capacity.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
