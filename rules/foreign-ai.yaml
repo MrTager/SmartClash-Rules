@@ -3954,6 +3954,13 @@ payload:
   - 'faq.lime-connect.com'
   - 'app.lime-connect.com'
   - 'app.userlike.com'
+  # Text AI Agent / LiveChat (Poland): official web/app, platform docs, MCP and API
+  - 'www.livechat.com'
+  - 'text.com'
+  - 'www.text.com'
+  - 'platform.text.com'
+  - 'mcp.text.com'
+  - 'api.livechatinc.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
