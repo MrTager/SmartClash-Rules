@@ -3948,6 +3948,12 @@ payload:
   # DelightChat AI Assistant (US/India): official website and hosted AI support inbox
   - 'www.delightchat.io'
   - 'app.delightchat.io'
+  # Lime Connect AI (Germany; formerly Userlike): official web, docs, FAQ, app and retained login redirect
+  - 'connect.lime-technologies.com'
+  - 'docs.lime-connect.com'
+  - 'faq.lime-connect.com'
+  - 'app.lime-connect.com'
+  - 'app.userlike.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
