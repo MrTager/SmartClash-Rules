@@ -4753,6 +4753,8 @@ payload:
   - 'www.klartai.com'
   - 'admin.klartai.com'
   - 'prod.klartprompts.com'
+  # Chatly French hosted AI assistant: https://chatly.fr/legal/cgu
+  - 'chatly.fr'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
