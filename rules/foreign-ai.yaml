@@ -4293,6 +4293,12 @@ payload:
   - 'australiaeast.displayr.com'
   - 'canadacentral.displayr.com'
   - 'westeurope.displayr.com'
+  # Remesh AI research and Remy agent (official product and network requirements)
+  - 'www.remesh.ai'
+  - 'help.remesh.ai'
+  - 'live.remesh.chat'
+  - 'videos.remesh.chat'
+  - 'content.remesh.chat'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
