@@ -3719,6 +3719,14 @@ payload:
   - 'poka.io'
   - 'www.poka.io'
   - 'trust.poka.io'
+  # ScreenSteps AI (US; official AI platform and exact KB/Admin Center allowlist)
+  - 'www.screensteps.com'
+  - 'help.screensteps.com'
+  - 'assets.screensteps.com'
+  - 'assets2.screensteps.com'
+  - 'media.screensteps.com'
+  - 'media2.screensteps.com'
+  - 'reports.screensteps.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
