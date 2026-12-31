@@ -3793,6 +3793,11 @@ payload:
   - 'docs.theneo.io'
   - 'app.theneo.io'
   - 'api.theneo.io'
+  # Redocly AI assistant, Agent and MCP (official site, US/EU production and status)
+  - 'redocly.com'
+  - 'app.cloud.redocly.com'
+  - 'app.cloud.eu.redocly.com'
+  - 'status.redocly.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
