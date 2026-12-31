@@ -3869,6 +3869,12 @@ payload:
   - 'app.frontapp.com'
   - 'api2.frontapp.com'
   - 'mcp.frontapp.com'
+  # Tidio Lyro AI customer support, developer and documented API hosts
+  - 'www.tidio.com'
+  - 'help.tidio.com'
+  - 'developers.tidio.com'
+  - 'api.tidio.com'
+  - 'taa.data.tidio.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
