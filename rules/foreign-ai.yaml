@@ -3897,6 +3897,10 @@ payload:
   - 'support.teamsupport.com'
   - 'login.teamsupport.com'
   - 'status.teamsupport.com'
+  # LiveAgent AI agents/chatbot and official support (tenant MCP excluded)
+  - 'www.liveagent.com'
+  - 'support.liveagent.com'
+  - 'faq.liveagent.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
