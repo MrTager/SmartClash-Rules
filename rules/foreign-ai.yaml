@@ -4773,6 +4773,11 @@ payload:
   - 'akaia-platform.de'
   - 'akaia-platform.com'
   - 'app.alphos-services.com'
+  # GAL Digital nele.ai official AI web chat and administration: https://www.nele.ai/en
+  - 'www.nele.ai'
+  - 'app.nele.ai'
+  - 'chat.nele.ai'
+  - 'manage.nele.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
