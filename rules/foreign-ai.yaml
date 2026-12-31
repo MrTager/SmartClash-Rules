@@ -3875,6 +3875,14 @@ payload:
   - 'developers.tidio.com'
   - 'api.tidio.com'
   - 'taa.data.tidio.com'
+  # Helply AI helpdesk (formerly Groove), official login, API and legacy redirect/support
+  - 'helply.com'
+  - 'help.helply.com'
+  - 'agents.helply.com'
+  - 'next.helply.com'
+  - 'app.helply.com'
+  - 'groovehq.com'
+  - 'help.groovehq.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
