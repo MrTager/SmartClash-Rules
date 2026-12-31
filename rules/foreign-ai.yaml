@@ -4730,6 +4730,10 @@ payload:
   # SofiaBot UK AI assistant: https://www.sofiabot.ai/
   - 'www.sofiabot.ai'
   - 'app.sofiabot.ai'
+  # MeinGPT Germany AI workspace and API: https://meingpt.com/en/docs/api
+  - 'meingpt.com'
+  - 'app.meingpt.com'
+  - 'docs.meingpt.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
