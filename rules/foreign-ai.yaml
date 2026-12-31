@@ -3973,6 +3973,11 @@ payload:
   - 'account.supportbench.net'
   - 'support.supportbench.net'
   - 'supportbench.readme.io'
+  # Customerly Aura AI (Ireland): official website, app, help and REST API
+  - 'www.customerly.io'
+  - 'app.customerly.io'
+  - 'docs.customerly.io'
+  - 'api.customerly.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
