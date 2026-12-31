@@ -4788,6 +4788,8 @@ payload:
   - '9brains.de'
   - 'docs.9brains.de'
   - 'chat.9brains.de'
+  # OMVIN official German AI platform website: https://omvin.ai/en/
+  - 'omvin.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
