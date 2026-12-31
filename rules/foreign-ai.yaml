@@ -4749,6 +4749,10 @@ payload:
   - 'www.chatlab.com'
   - 'app.chatlab.com'
   - 'api.chatlab.com'
+  # Klart AI official French AI assistant platform and chat API: https://www.klartai.com/docs/getting-started
+  - 'www.klartai.com'
+  - 'admin.klartai.com'
+  - 'prod.klartprompts.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
