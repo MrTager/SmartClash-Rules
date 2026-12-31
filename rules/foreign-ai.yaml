@@ -4633,6 +4633,10 @@ payload:
   # plusserver plusAI managed private inference official product hosts
   - 'www.plusserver.com'
   - 'hub.plusserver.com'
+  # Exoscale Concrete AI on-demand inference Vienna public preview and official docs
+  - 'inference.at-vie-2.exoscale-cloud.com'
+  - 'community.exoscale.com'
+  - 'www.exoscale.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
