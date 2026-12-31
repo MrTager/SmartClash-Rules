@@ -3514,6 +3514,12 @@ payload:
   - 'simplybook.me'
   - 'help.simplybook.me'
   - 'news.simplybook.me'
+  # meetergo (Germany) Mira AI assistant / scheduling and documentation MCP
+  - 'meetergo.com'
+  - 'help.meetergo.com'
+  - 'developer.meetergo.com'
+  - 'mcp.meetergo.com'
+  - 'my.meetergo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
