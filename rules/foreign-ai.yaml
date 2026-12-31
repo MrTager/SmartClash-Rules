@@ -4538,6 +4538,13 @@ payload:
   - 'help.youform.com'
   # Cognito Forms AI form generation (official exact host)
   - 'www.cognitoforms.com'
+  # Formester AI form builder and MCP (official exact hosts)
+  - 'formester.com'
+  - 'www.formester.com'
+  - 'app.formester.com'
+  - 'help.formester.com'
+  - 'docs.formester.com'
+  - 'status.formester.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
