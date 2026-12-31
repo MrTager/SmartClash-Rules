@@ -4207,6 +4207,13 @@ payload:
   - 'studio.docs.ai.vonage.com'
   - 'studio-api-eu.ai.vonage.com'
   - 'studio-api-us.ai.vonage.com'
+  # Five9 AI Agents and IVA Studio (official AI documentation and admin access)
+  - 'documentation.five9.com'
+  - 'admin.us.five9.net'
+  - 'admin.ca.five9.net'
+  - 'admin.eu.five9.net'
+  - 'admin.uk.five9.net'
+  - 'webswing.prod.us.five9.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
