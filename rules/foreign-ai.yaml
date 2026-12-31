@@ -4001,6 +4001,12 @@ payload:
   - 'app.watermelon.ai'
   - 'signup.watermelon.ai'
   - 'public.watermelon.ai'
+  # Chatling AI Agents (Canada) - exact official web, app, docs, API v3 and MCP hosts
+  - 'chatling.ai'
+  - 'app.chatling.ai'
+  - 'docs.chatling.ai'
+  - 'api.chatling.ai'
+  - 'mcp.chatling.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
