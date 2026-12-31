@@ -4181,6 +4181,16 @@ payload:
   # CallMiner conversation intelligence AI - verified product and community
   - 'callminer.com'
   - 'community.callminer.com'
+  # Calabrio ONE AI agent assist - verified documentation and regional login
+  - 'help.calabrio.com'
+  - 'login.calabriocloud.com'
+  - 'login-eu.calabriocloud.com'
+  - 'login-aus.calabriocloud.com'
+  - 'login-ca.calabriocloud.com'
+  - 'login-uk.calabriocloud.com'
+  - 'login-sgp.calabriocloud.com'
+  - 'ae1.calabriocloud.com'
+  - 'in1.calabriocloud.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
