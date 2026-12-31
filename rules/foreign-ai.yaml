@@ -4093,6 +4093,16 @@ payload:
   - 'certainly.io'
   - 'app.certainly.io'
   - 'support.certainly.io'
+  # Dixa Mim AI (official product, login, developer API, messenger and status; exact hosts only)
+  - 'dixa.com'
+  - 'www.dixa.com'
+  - 'app.dixa.com'
+  - 'accounts.dixa.com'
+  - 'trust.dixa.com'
+  - 'docs.dixa.io'
+  - 'dev.dixa.io'
+  - 'messenger.dixa.io'
+  - 'status.dixa.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
