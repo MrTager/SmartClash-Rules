@@ -4343,6 +4343,15 @@ payload:
   - 'www.looppanel.com'
   - 'app.looppanel.com'
   - 'help.looppanel.com'
+  # Marvin AI research and regional API/MCP (official app and docs)
+  - 'heymarvin.com'
+  - 'app.heymarvin.com'
+  - 'app.eu.heymarvin.com'
+  - 'docs.heymarvin.com'
+  - 'help.heymarvin.com'
+  - 'mcp.heymarvin.com'
+  - 'mcp-eu.heymarvin.com'
+  - 'trust.heymarvin.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
