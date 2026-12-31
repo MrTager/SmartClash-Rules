@@ -4765,6 +4765,10 @@ payload:
   # Busymate AI official hosted assistant and API/MCP documentation: https://busymate.ai/docs/guides/mcp-clients
   - 'busymate.ai'
   - 'chat.busymate.ai'
+  # Morgen Kai official AI assistant website, web app and MCP: https://hirekai.ai/hire
+  - 'hirekai.ai'
+  - 'web.hirekai.ai'
+  - 'mcp.hirekai.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
