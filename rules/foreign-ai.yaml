@@ -3832,6 +3832,15 @@ payload:
   - 'api.usepylon.com'
   - 'mcp.usepylon.com'
   - 'mcp.eu.usepylon.com'
+  # Help Scout Envoy/Scout AI (official site, support, developer, app, APIs, MCP and status)
+  - 'www.helpscout.com'
+  - 'docs.helpscout.com'
+  - 'developer.helpscout.com'
+  - 'secure.helpscout.net'
+  - 'api.helpscout.net'
+  - 'docsapi.helpscout.net'
+  - 'mcp.helpscout.net'
+  - 'status.helpscout.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
