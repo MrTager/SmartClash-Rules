@@ -4630,6 +4630,9 @@ payload:
   # ONLYOFFICE Apps cloud AI assistants official product and help hosts
   - 'www.onlyoffice.com'
   - 'helpcenter.onlyoffice.com'
+  # plusserver plusAI managed private inference official product hosts
+  - 'www.plusserver.com'
+  - 'hub.plusserver.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
