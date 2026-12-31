@@ -4502,6 +4502,12 @@ payload:
   - 'support.fillout.com'
   - 'api.fillout.com'
   - 'eu-api.fillout.com'
+  # Formstack AI form creation (official exact workspace and API hosts)
+  - 'formstack.com'
+  - 'www.formstack.com'
+  - 'admin.formstack.com'
+  - 'help.formstack.com'
+  - 'developers.formstack.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
