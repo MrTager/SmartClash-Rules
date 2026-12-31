@@ -4685,6 +4685,8 @@ payload:
   # Sadu sovereign AI gateway (official portal and inference API)
   - 'sadu.cloud'
   - 'api.sadu.cloud'
+  # Vaenex XToken (official AI gateway and API host)
+  - 'www.vaenex.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
