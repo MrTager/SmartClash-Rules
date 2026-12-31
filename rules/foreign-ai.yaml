@@ -4161,6 +4161,11 @@ payload:
   # Creovai conversation intelligence (Capacity) - verified support and API docs
   - 'support.creovai.com'
   - 'creovai.capacity.com'
+  # Starmind AI knowledge engine (Capacity) - verified help and regional auth
+  - 'help.starmind.com'
+  - 'auth.starmind.com'
+  - 'auth-eu.starmind.com'
+  - 'auth-us.starmind.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
