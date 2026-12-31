@@ -4203,6 +4203,10 @@ payload:
   - 'developer.cyara.com'
   - 'status.cyara.com'
   - 'help-botium.cyara.com'
+  # Vonage AI Studio (official documentation and regional HTTP agent API)
+  - 'studio.docs.ai.vonage.com'
+  - 'studio-api-eu.ai.vonage.com'
+  - 'studio-api-us.ai.vonage.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
