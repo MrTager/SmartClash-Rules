@@ -4690,6 +4690,10 @@ payload:
   # Qalam Arabic AI writing assistant (official product and documentation)
   - 'qalam.ai'
   - 'docs.qalam.ai'
+  # Lelapa AI Vulavula: https://docs.lelapa.ai/overview/introduction
+  - 'lelapa.ai'
+  - 'docs.lelapa.ai'
+  - 'api.lelapa.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
