@@ -4151,6 +4151,8 @@ payload:
   - 'us.speechcenter.verbio.com'
   # CereProc neural speech AI (Capacity) - verified cloud and web app
   - 'app.cereproc.com'
+  # Envision Click2Coach AI agent coaching (Capacity) - verified cloud portal
+  - 'cloud.click2coach.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
