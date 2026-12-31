@@ -3929,6 +3929,11 @@ payload:
   - 'helpcrunch.com'
   - 'docs.helpcrunch.com'
   - 'api.helpcrunch.com'
+  # Smartsupp Mira AI (Czechia): official website, dashboard, help and developer docs
+  - 'www.smartsupp.com'
+  - 'app.smartsupp.com'
+  - 'help.smartsupp.com'
+  - 'docs.smartsupp.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
