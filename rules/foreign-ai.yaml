@@ -4245,6 +4245,14 @@ payload:
   - 'app.netigate.net'
   - 'api.lumoa.me'
   - 'feedback-api.lumoa.me'
+  # unitQ AI CX platform (official product logins and MCP)
+  - 'www.unitq.com'
+  - 'app.unitq.com'
+  - 'support.unitq.com'
+  - 'research.unitq.com'
+  - 'social.unitq.com'
+  - 'compete.unitq.com'
+  - 'mcp.unitq.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
