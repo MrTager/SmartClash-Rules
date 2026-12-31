@@ -4227,6 +4227,15 @@ payload:
   - 'app-us.chattermill.com'
   - 'api.chattermill.com'
   - 'api-us.chattermill.com'
+  # Thematic AI feedback analytics (official client and regional MCP hosts)
+  - 'getthematic.com'
+  - 'www.getthematic.com'
+  - 'help.getthematic.com'
+  - 'client.getthematic.com'
+  - 'anz.client.getthematic.com'
+  - 'mcp.client.getthematic.com'
+  - 'mcp.client.anz.getthematic.com'
+  - 'mcp.client.eu.getthematic.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
