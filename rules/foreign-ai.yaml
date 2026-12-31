@@ -3978,6 +3978,9 @@ payload:
   - 'app.customerly.io'
   - 'docs.customerly.io'
   - 'api.customerly.io'
+  # Desku EVA AI (USA): official website/docs and hosted console
+  - 'desku.io'
+  - 'console.desku.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
