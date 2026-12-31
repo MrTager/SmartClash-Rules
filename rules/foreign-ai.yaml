@@ -4804,6 +4804,14 @@ payload:
   - 'connect.omnifact.ai'
   - 'docs.omnifact.ai'
   - 'trust.omnifact.ai'
+  # nuwacom AI workspace: https://nuwacom.com/en and https://docs.nuwacom.ai/de/sso-and-usersync
+  - 'nuwacom.ai'
+  - 'nuwacom.com'
+  - 'app.nuwacom.ai'
+  - 'app-de.nuwacom.ai'
+  - 'docs.nuwacom.ai'
+  - 'trust.nuwacom.ai'
+  - 'status.nuwacom.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
