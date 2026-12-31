@@ -3568,6 +3568,11 @@ payload:
   # Amplenote (USA) Ample Agent Pro; desktop MCP stays local
   - 'www.amplenote.com'
   - 'assets.amplenote.com'
+  # Todoist (USA) Todoist Assist and hosted MCP services
+  - 'www.todoist.com'
+  - 'app.todoist.com'
+  - 'developer.todoist.com'
+  - 'ai.todoist.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
