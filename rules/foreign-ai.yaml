@@ -4701,6 +4701,9 @@ payload:
   - 'api.sea-lion.ai'
   # GreenNode Vietnam MaaS: https://greennode.ai/en/blog/greennode-maas-self-hosted-models
   - 'maas-llm-aiplatform-hcm.api.vngcloud.vn'
+  # Kinfri Korea AI gateway: https://www.kinfri.ai/docs
+  - 'www.kinfri.ai'
+  - 'api.kinfri.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
