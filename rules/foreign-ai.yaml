@@ -4311,6 +4311,13 @@ payload:
   - 'trust.dscout.com'
   # quantilope quinn AI research partner (official product and login portal)
   - 'www.quantilope.com'
+  # Attest Compass and Explore AI research (official platform, API and MCP)
+  - 'www.askattest.com'
+  - 'dashboard.askattest.com'
+  - 'help.askattest.com'
+  - 'developers.askattest.com'
+  - 'api.askattest.com'
+  - 'mcp.askattest.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
