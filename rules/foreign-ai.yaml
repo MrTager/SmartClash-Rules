@@ -4124,6 +4124,9 @@ payload:
   - 'www.netomi.com'
   - 'studio.netomi.com'
   - 'agenty-us.netomi.com'
+  # Maven AGI (official AI agent product and trust center; exact hosts only)
+  - 'www.mavenagi.com'
+  - 'trust.mavenagi.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
