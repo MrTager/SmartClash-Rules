@@ -3542,6 +3542,11 @@ payload:
   - 'app.sunsama.com'
   - 'help.sunsama.com'
   - 'api.sunsama.com'
+  # Morgen (Switzerland) AI planner and hosted MCP
+  - 'www.morgen.so'
+  - 'web.morgen.so'
+  - 'platform.morgen.so'
+  - 'mcp.morgen.so'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
