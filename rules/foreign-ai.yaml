@@ -4657,6 +4657,9 @@ payload:
   - 'campaign.siili.com'
   # STACKIT AI Model Serving (official inference API)
   - 'api.openai-compat.model-serving.eu01.onstackit.cloud'
+  # KT Token Factory AI Gateway (official product and inference API)
+  - 'tokenfactory.kt.com'
+  - 'api.tokenfactory.kt.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
