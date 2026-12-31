@@ -4089,6 +4089,10 @@ payload:
   - 'us.digitalgenius.com'
   - 'flow-server.eu.dgdeepai.com'
   - 'flow-server.us.dgdeepai.com'
+  # Certainly AI agents (official product, chat/API and support; exact hosts only)
+  - 'certainly.io'
+  - 'app.certainly.io'
+  - 'support.certainly.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
