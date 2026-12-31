@@ -3945,6 +3945,9 @@ payload:
   - 'missiveapp.com'
   - 'mail.missiveapp.com'
   - 'public.missiveapp.com'
+  # DelightChat AI Assistant (US/India): official website and hosted AI support inbox
+  - 'www.delightchat.io'
+  - 'app.delightchat.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
