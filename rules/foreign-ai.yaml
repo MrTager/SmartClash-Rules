@@ -4456,6 +4456,14 @@ payload:
   - 'ap-sy-app.surveysparrow.com'
   - 'ap-sy-api.surveysparrow.com'
   - 'ca-api.surveysparrow.com'
+  # Typeform AI and MCP (official exact workspace and regional endpoints)
+  - 'www.typeform.com'
+  - 'admin.typeform.com'
+  - 'help.typeform.com'
+  - 'developer.typeform.com'
+  - 'api.typeform.com'
+  - 'api.eu.typeform.com'
+  - 'api.typeform.eu'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
