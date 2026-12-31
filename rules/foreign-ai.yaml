@@ -4261,6 +4261,13 @@ payload:
   - 'wisdom-api.enterpret.com'
   - 'api.enterpret.com'
   - 'enterpret-prod.auth.us-east-2.amazoncognito.com'
+  # Unwrap AI feedback intelligence (official app, docs, MCP and production API)
+  - 'www.unwrap.ai'
+  - 'app.unwrap.ai'
+  - 'docs.unwrap.ai'
+  - 'nlp.api.production.unwrap.ai'
+  - 'data.api.production.unwrap.ai'
+  - 'surveys.api.production.unwrap.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
