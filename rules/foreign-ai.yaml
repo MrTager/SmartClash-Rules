@@ -3573,6 +3573,11 @@ payload:
   - 'app.todoist.com'
   - 'developer.todoist.com'
   - 'ai.todoist.net'
+  # Any.do (official AI agent integration and MCP)
+  - 'www.any.do'
+  - 'app.any.do'
+  - 'support.any.do'
+  - 'mcp.any.do'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
