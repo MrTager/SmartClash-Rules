@@ -3733,6 +3733,13 @@ payload:
   - 'paligoapp.com'
   - 'www.help.paligo.net'
   - 'docs.paligo.net'
+  # Archbee AI (AiurLabs Inc., US; official AI and US/EU app and API documentation)
+  - 'www.archbee.com'
+  - 'docs.archbee.com'
+  - 'app.archbee.com'
+  - 'eu.app.archbee.com'
+  - 'api.archbee.com'
+  - 'eu.api.archbee.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
