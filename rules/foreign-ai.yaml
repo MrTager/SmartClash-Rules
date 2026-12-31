@@ -4062,6 +4062,12 @@ payload:
   - 'engageware.com'
   - 'my.aivo.co'
   - 'helpaivo.aivo.co'
+  # Botsify AI agent platform (official product, app, API and status; exact hosts only)
+  - 'botsify.com'
+  - 'landing.botsify.com'
+  - 'app.botsify.com'
+  - 'api.botsify.com'
+  - 'status.botsify.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
