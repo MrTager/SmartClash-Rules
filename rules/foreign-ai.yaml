@@ -3520,6 +3520,10 @@ payload:
   - 'developer.meetergo.com'
   - 'mcp.meetergo.com'
   - 'my.meetergo.com'
+  # SkedPal (UAE) AI-powered task scheduling
+  - 'www.skedpal.com'
+  - 'docs.skedpal.com'
+  - 'app.skedpal.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
