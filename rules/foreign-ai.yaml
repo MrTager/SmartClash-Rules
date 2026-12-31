@@ -3988,6 +3988,13 @@ payload:
   # botario AI (Germany, NFON): official product websites
   - 'botario.com'
   - 'www.botario.com'
+  # Tiledesk AI Operating System (Italy) - exact official web, panel, help, developer and API hosts
+  - 'tiledesk.com'
+  - 'www.tiledesk.com'
+  - 'panel.tiledesk.com'
+  - 'guide.tiledesk.com'
+  - 'developer.tiledesk.com'
+  - 'api.tiledesk.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
