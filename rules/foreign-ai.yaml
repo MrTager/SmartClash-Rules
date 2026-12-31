@@ -4382,6 +4382,13 @@ payload:
   - 'dashboard.userlytics.com'
   - 'api.userlytics.com'
   - 'mcp.userlytics.com'
+  # UserTesting Insights Discovery and official MCP: https://help.usertesting.com/hc/en-us/articles/38351574748573-Introducing-the-UserTesting-MCP-Open-beta
+  - 'www.usertesting.com'
+  - 'app.usertesting.com'
+  - 'auth.app.usertesting.com'
+  - 'help.usertesting.com'
+  - 'ai.usertesting.com'
+  - 'videos.usertesting.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
