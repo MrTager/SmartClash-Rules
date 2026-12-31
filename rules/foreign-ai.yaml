@@ -4497,6 +4497,11 @@ payload:
   - 'tally.so'
   - 'api.tally.so'
   - 'developers.tally.so'
+  # Fillout Form Agent (official exact workspace and regional API hosts)
+  - 'www.fillout.com'
+  - 'support.fillout.com'
+  - 'api.fillout.com'
+  - 'eu-api.fillout.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
