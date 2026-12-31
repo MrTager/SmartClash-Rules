@@ -3694,6 +3694,14 @@ payload:
   - 'login.process.st'
   - 'public-api.process.st'
   - 'mcp.process.st'
+  # Tango AI Agent, application and documented MCP network hosts (exact official hosts)
+  - 'tango.ai'
+  - 'www.tango.ai'
+  - 'help.tango.ai'
+  - 'app.tango.us'
+  - 'mcp.tango.us'
+  - 'screenshots.tango.us'
+  - 'images.tango.us'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
