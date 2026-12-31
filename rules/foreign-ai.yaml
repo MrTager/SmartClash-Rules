@@ -3906,6 +3906,16 @@ payload:
   - 'www.flowhunt.io'
   - 'app.flowhunt.io'
   - 'api.flowhunt.io'
+  # Crisp Hugo AI customer support, official app, API/MCP, docs and status
+  - 'crisp.chat'
+  - 'app.crisp.chat'
+  - 'help.crisp.chat'
+  - 'docs.crisp.chat'
+  - 'api.crisp.chat'
+  - 'status.crisp.chat'
+  - 'hugo.ai'
+  - 'www.hugo.ai'
+  - 'app.hugo.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
