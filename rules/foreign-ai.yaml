@@ -4487,6 +4487,12 @@ payload:
   - 'api.questionpro.com'
   - 'api.questionpro.eu'
   - 'mcp.questionpro.com'
+  # SurveyMonkey AI Analysis Suite (official exact workspace and regional API hosts)
+  - 'www.surveymonkey.com'
+  - 'help.surveymonkey.com'
+  - 'api.surveymonkey.com'
+  - 'api.eu.surveymonkey.com'
+  - 'api.surveymonkey.ca'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
