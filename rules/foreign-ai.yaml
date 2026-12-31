@@ -4431,6 +4431,13 @@ payload:
   - 'auth.globalwebindex.com'
   - 'help.globalwebindex.com'
   - 'developer.globalwebindex.com'
+  # Survicate AI research and survey workspace (official exact hosts)
+  - 'survicate.com'
+  - 'panel.survicate.com'
+  - 'help.survicate.com'
+  - 'developers.survicate.com'
+  - 'mcp.survicate.com'
+  - 'data-api.survicate.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
