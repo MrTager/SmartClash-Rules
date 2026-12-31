@@ -4399,6 +4399,11 @@ payload:
   - 'strella.io'
   - 'www.strella.io'
   - 'app.strella.io'
+  # Voicepanel AI research and official MCP: https://www.voicepanel.com/docs/mcp
+  - 'voicepanel.com'
+  - 'www.voicepanel.com'
+  - 'app.voicepanel.co'
+  - 'trust.voicepanel.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
