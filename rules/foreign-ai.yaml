@@ -4036,6 +4036,15 @@ payload:
   - 'www.uchat.com.au'
   - 'docs.uchat.com.au'
   - 'uchat.atlassian.net'
+  # Sinch Chatlayer AI (Belgium/Sweden) - exact official docs, regional app and API gateway hosts
+  - 'docs.chatlayer.ai'
+  - 'app.chatlayer.ai'
+  - 'app.us-east4.gcp.chatlayer.ai'
+  - 'app.prod.asia-south1.gcp.chatlayer.ai'
+  - 'gateway.prod.europe-west1.gc.chatlayer.ai'
+  - 'gateway.prod.us-east4.gcp.chatlayer.ai'
+  - 'gateway.prod.sa-east1.gcp.chatlayer.ai'
+  - 'gateway.prod.asia-south1.gcp.chatlayer.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
