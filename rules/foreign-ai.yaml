@@ -3841,6 +3841,11 @@ payload:
   - 'docsapi.helpscout.net'
   - 'mcp.helpscout.net'
   - 'status.helpscout.net'
+  # Kayako One and Kay AI support agent (official site, service portal, support and status)
+  - 'kayako.com'
+  - 'go.kayako.com'
+  - 'kayako-supportdesk.kayako.com'
+  - 'status.kayako.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
