@@ -4425,6 +4425,12 @@ payload:
   - 'app.sprig.com'
   - 'docs.sprig.com'
   - 'mcp.sprig.com'
+  # GWI Agent Spark 2.0 MCP and API: https://help.globalwebindex.com/en/articles/18176015-how-to-migrate-to-spark-mcp-2-0
+  - 'www.gwi.com'
+  - 'api.globalwebindex.com'
+  - 'auth.globalwebindex.com'
+  - 'help.globalwebindex.com'
+  - 'developer.globalwebindex.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
