@@ -4694,6 +4694,11 @@ payload:
   - 'lelapa.ai'
   - 'docs.lelapa.ai'
   - 'api.lelapa.ai'
+  # SEA-LION AI Singapore: https://docs.sea-lion.ai/guides/inferencing/api
+  - 'sea-lion.ai'
+  - 'playground.sea-lion.ai'
+  - 'docs.sea-lion.ai'
+  - 'api.sea-lion.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
