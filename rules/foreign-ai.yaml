@@ -4493,6 +4493,10 @@ payload:
   - 'api.surveymonkey.com'
   - 'api.eu.surveymonkey.com'
   - 'api.surveymonkey.ca'
+  # Tally AI form builder and MCP (official exact hosts)
+  - 'tally.so'
+  - 'api.tally.so'
+  - 'developers.tally.so'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
