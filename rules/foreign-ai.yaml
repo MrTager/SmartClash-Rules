@@ -4471,6 +4471,17 @@ payload:
   - 'hipaa-api.jotform.com'
   - 'mcp.jotform.com'
   - 'oauth2.jotform.com'
+  # Alchemer AI Survey Builder and Voice MCP (official exact hosts)
+  - 'www.alchemer.com'
+  - 'app.alchemer.com'
+  - 'login.alchemer.com'
+  - 'help.alchemer.com'
+  - 'apihelp.alchemer.com'
+  - 'api.alchemer.com'
+  - 'api.alchemer.eu'
+  - 'api.alchemer-ca.com'
+  - 'api.au.alchemer.com'
+  - 'fourfour.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
