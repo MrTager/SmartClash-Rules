@@ -3775,6 +3775,12 @@ payload:
   - 'api.gitbook.com'
   - 'mcp.gitbook.com'
   - 'policies.gitbook.com'
+  # Fern Ask Fern and Agent (Birch Solutions Inc., US; official AI and private MCP hosts)
+  - 'buildwithfern.com'
+  - 'www.buildwithfern.com'
+  - 'site.buildwithfern.com'
+  - 'dashboard.buildwithfern.com'
+  - 'fai.buildwithfern.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
