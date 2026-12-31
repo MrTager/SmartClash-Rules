@@ -4637,6 +4637,10 @@ payload:
   - 'inference.at-vie-2.exoscale-cloud.com'
   - 'community.exoscale.com'
   - 'www.exoscale.com'
+  # PHOENIQS Swiss AI Model Service official production inference and documentation
+  - 'maas.phoeniqs.com'
+  - 'documentation.phoeniqs.com'
+  - 'phoeniqs.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
