@@ -4577,6 +4577,10 @@ payload:
   - 'www.dochub.com'
   - 'help.dochub.com'
   - 'ai-pdf-summarizer.dochub.com'
+  # Lumin AI PDF and hosted MCP
+  - 'www.luminpdf.com'
+  - 'help.luminpdf.com'
+  - 'mcp.luminpdf.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
