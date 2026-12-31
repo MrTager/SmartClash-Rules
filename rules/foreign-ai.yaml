@@ -3889,6 +3889,9 @@ payload:
   - 'developers.edesk.com'
   - 'api.edesk.com'
   - 'mcp.edesk.com'
+  # Deskpro Cloud managed AI product and official support
+  - 'www.deskpro.com'
+  - 'support.deskpro.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
