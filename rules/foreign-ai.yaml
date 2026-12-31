@@ -3816,6 +3816,11 @@ payload:
   - 'www.speakeasy.com'
   - 'ai.speakeasy.com'
   - 'app.getgram.ai'
+  # Zuplo AI Gateway and first-party MCP (official site, portal, developer API/MCP, trust)
+  - 'zuplo.com'
+  - 'portal.zuplo.com'
+  - 'dev.zuplo.com'
+  - 'trust.zuplo.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
