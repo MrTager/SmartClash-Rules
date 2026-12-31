@@ -3781,6 +3781,12 @@ payload:
   - 'site.buildwithfern.com'
   - 'dashboard.buildwithfern.com'
   - 'fai.buildwithfern.com'
+  # Scalar Ask AI and Agent (API Documentation Inc., Canada; official agent, MCP and registry)
+  - 'scalar.com'
+  - 'dashboard.scalar.com'
+  - 'agent.scalar.com'
+  - 'mcp.scalar.com'
+  - 'registry.scalar.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
