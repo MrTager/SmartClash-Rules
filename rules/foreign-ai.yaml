@@ -3687,6 +3687,13 @@ payload:
   - 'www.stackfield.com'
   - 'stackfield.com'
   - 'stackfield.de'
+  # Process Street Process AI, app, authentication, API and MCP (exact official hosts)
+  - 'www.process.st'
+  - 'app.process.st'
+  - 'api.process.st'
+  - 'login.process.st'
+  - 'public-api.process.st'
+  - 'mcp.process.st'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
