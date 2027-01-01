@@ -4842,6 +4842,10 @@ payload:
   # DentroChat European AI assistant: https://dentro.chat/terms and https://dentro.chat/docs/getting-started/welcome
   - 'dentro.chat'
   - 'app.dentro.chat'
+  # Odincore Danish inference API and official legacy website redirect: https://odincore.ai/
+  - 'odincore.ai'
+  - 'api.odincore.ai'
+  - 'www.ordbogen.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
