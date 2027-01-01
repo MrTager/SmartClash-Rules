@@ -4900,6 +4900,8 @@ payload:
   - 'work.cronumstudio.com'
   # Komplyt Zero (Germany): official hosted AI memory graph MCP endpoint.
   - 'kg.kompl.yt'
+  # Recall (Netherlands): official hosted personal AI knowledge MCP endpoint.
+  - 'backend.recall.it'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
