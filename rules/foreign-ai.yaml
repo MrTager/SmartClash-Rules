@@ -4839,6 +4839,9 @@ payload:
   # Summa Dutch AI assistant: https://summalabs.ai/terms and https://summalabs.ai/help/phone-and-computer
   - 'summalabs.ai'
   - 'chat.summalabs.ai'
+  # DentroChat European AI assistant: https://dentro.chat/terms and https://dentro.chat/docs/getting-started/welcome
+  - 'dentro.chat'
+  - 'app.dentro.chat'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
