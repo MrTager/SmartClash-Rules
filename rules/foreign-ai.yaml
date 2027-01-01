@@ -4943,6 +4943,9 @@ payload:
   - 'git2docs.com'
   # TestStory AI by TestQuality (US): documented AI test-generation app and REST API.
   - 'teststory.ai'
+  # Testmode (Netherlands): official AI web-testing app and documented REST/MCP host.
+  - 'app.testmode.ai'
+  - 'api.testmode.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
