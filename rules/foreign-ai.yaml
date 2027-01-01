@@ -4929,6 +4929,8 @@ payload:
   - 'api.mementoagi.com'
   # AgentPrizm hosted AI memory MCP (US; official integration and terms)
   - 'agentprizm.com'
+  # Assisters AI inference API (US; official API docs and terms)
+  - 'api.assisters.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
