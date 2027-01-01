@@ -4898,6 +4898,8 @@ payload:
   - 'abo.tools'
   # Cronum Work (Spain): official AI agent workspace and MCP host.
   - 'work.cronumstudio.com'
+  # Komplyt Zero (Germany): official hosted AI memory graph MCP endpoint.
+  - 'kg.kompl.yt'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
