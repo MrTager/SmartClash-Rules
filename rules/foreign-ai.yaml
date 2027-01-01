@@ -4919,6 +4919,8 @@ payload:
   - 'mcp.ctxstore.ai'
   # UltraMemory (United States): official hosted AI agent memory API and MCP endpoint.
   - 'api.ultramemory.us'
+  # Fidelius AI (United States): official hosted AI personal memory MCP endpoint.
+  - 'mcp.fidelius.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
