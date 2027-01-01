@@ -4854,6 +4854,9 @@ payload:
   # Málstaður (Iceland): official AI language tools and API
   - 'malstadur.mideind.is'
   - 'api.malstadur.is'
+  # ChytroChat (Czech Republic): official AI assistant site and app
+  - 'www.chytrochat.cz'
+  - 'app.chytrochat.cz'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
