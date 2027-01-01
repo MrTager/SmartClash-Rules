@@ -4889,6 +4889,9 @@ payload:
   # i18n-keyless (France): official hosted AI localization and documentation.
   - 'i18n-keyless.com'
   - 'docs.i18n-keyless.com'
+  # Localize Your App (Pamgoo Japan): official AI localization web hosts.
+  - 'localizeyourapp.com'
+  - 'www.localizeyourapp.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
