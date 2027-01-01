@@ -4849,6 +4849,8 @@ payload:
   # Replyful (Sweden): official AI support platform and web app
   - 'replyful.com'
   - 'app.replyful.com'
+  # Inovia AI (Sweden): official enterprise AI platform website
+  - 'inoviaai.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
