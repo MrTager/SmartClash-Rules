@@ -4937,6 +4937,8 @@ payload:
   - 'app.docuwriter.ai'
   # Docny Guardian AI (UK): official application and account MCP; exclude customer documentation hosts.
   - 'app.docny.io'
+  # Ferndesk (US): documented workspace AI MCP only; exclude customer help-center hosts.
+  - 'mcp.ferndesk.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
