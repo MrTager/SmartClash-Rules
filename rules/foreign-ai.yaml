@@ -4860,6 +4860,12 @@ payload:
   # Chatlys (Czech Republic): official AI knowledge and chatbot platform
   - 'www.chatlys.com'
   - 'app.chatlys.com'
+  # Amio (Czech Republic): official AI chatbot site, app, docs, status and MCP
+  - 'www.amio.io'
+  - 'docs.amio.io'
+  - 'status.amio.io'
+  - 'automate.amio.io'
+  - 'chatbot-engine.amio.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
