@@ -4880,6 +4880,9 @@ payload:
   - 'web.fairtranslate.eu'
   # ownvia (Germany): official AI translation platform and help center.
   - 'ownvia.com'
+  # Across (Germany): official AI translation product and documentation hosts.
+  - 'www.across.net'
+  - 'help.across.net'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
