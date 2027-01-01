@@ -4896,6 +4896,8 @@ payload:
   - 'l10n.preferredai.jp'
   # abo (Abo Labs Korea): official AI game localization workspace and API.
   - 'abo.tools'
+  # Cronum Work (Spain): official AI agent workspace and MCP host.
+  - 'work.cronumstudio.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
