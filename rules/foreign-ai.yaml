@@ -4939,6 +4939,8 @@ payload:
   - 'app.docny.io'
   # Ferndesk (US): documented workspace AI MCP only; exclude customer help-center hosts.
   - 'mcp.ferndesk.com'
+  # Git2Docs (US): official AI documentation application; exact apex only.
+  - 'git2docs.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
