@@ -4868,6 +4868,8 @@ payload:
   - 'chatbot-engine.amio.io'
   # InstaText (Slovenia) AI text editing - exact official service host
   - 'instatext.io'
+  # Korekthor (Czechia) AI proofreading - exact official web service
+  - 'korekthor.cz'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
