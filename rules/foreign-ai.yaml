@@ -4948,6 +4948,8 @@ payload:
   - 'api.testmode.ai'
   # qtrl (Netherlands): official AI browser-testing sign-in/application host only.
   - 'www.qtrl.ai'
+  # AlwaysQA (Poland): official AI post-deploy QA application only.
+  - 'app.alwaysqa.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
