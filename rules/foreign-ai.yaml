@@ -4972,6 +4972,10 @@ payload:
   - 'buildful.ai'
   # MergeShield AI code governance (official dashboard and docs; exact host)
   - 'mergeshield.dev'
+  # Squire AI coding reviews (official web, app and docs; exact hosts)
+  - 'www.squire.ai'
+  - 'app.squire.ai'
+  - 'docs.squire.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
