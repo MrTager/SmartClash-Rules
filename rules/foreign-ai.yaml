@@ -4913,6 +4913,8 @@ payload:
   - 'memory.studiomeyer.io'
   # Memco (US and Europe): official hosted AI agent memory MCP endpoint.
   - 'spark.memco.ai'
+  # Bilinc (United States): official hosted AI agent memory MCP endpoint.
+  - 'mcp.bilinc.space'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
