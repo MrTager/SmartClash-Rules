@@ -4923,6 +4923,8 @@ payload:
   - 'mcp.fidelius.ai'
   # memsprout (United States): official hosted AI agent memory MCP endpoint.
   - 'mcp.memsprout.com'
+  # Meko by Yugabyte (United States): official hosted AI context MCP endpoint.
+  - 'mcp.mekodata.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
