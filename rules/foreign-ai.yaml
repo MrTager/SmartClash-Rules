@@ -4911,6 +4911,8 @@ payload:
   - 'core.mnemoverse.com'
   # StudioMeyer Memory (Spain): official hosted AI memory MCP endpoint.
   - 'memory.studiomeyer.io'
+  # Memco (US and Europe): official hosted AI agent memory MCP endpoint.
+  - 'spark.memco.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
