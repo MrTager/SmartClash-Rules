@@ -4952,6 +4952,8 @@ payload:
   - 'app.alwaysqa.com'
   # Qate AI (Belgium): official AI quality assurance application only.
   - 'app.qate.ai'
+  # Qanary (France): official AI automated testing application only.
+  - 'app.qanary.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
