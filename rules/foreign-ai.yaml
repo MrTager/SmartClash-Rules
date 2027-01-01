@@ -4941,6 +4941,8 @@ payload:
   - 'mcp.ferndesk.com'
   # Git2Docs (US): official AI documentation application; exact apex only.
   - 'git2docs.com'
+  # TestStory AI by TestQuality (US): documented AI test-generation app and REST API.
+  - 'teststory.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
