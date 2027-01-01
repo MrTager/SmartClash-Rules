@@ -4978,6 +4978,10 @@ payload:
   - 'docs.squire.ai'
   # Bool AI app builder (official service host only; no hosted tenant domains)
   - 'bool.com'
+  # Tembo AI coding agents (official web, app and docs; exact hosts)
+  - 'www.tembo.io'
+  - 'app.tembo.io'
+  - 'docs.tembo.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
