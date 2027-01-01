@@ -4950,6 +4950,8 @@ payload:
   - 'www.qtrl.ai'
   # AlwaysQA (Poland): official AI post-deploy QA application only.
   - 'app.alwaysqa.com'
+  # Qate AI (Belgium): official AI quality assurance application only.
+  - 'app.qate.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
