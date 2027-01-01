@@ -4902,6 +4902,8 @@ payload:
   - 'kg.kompl.yt'
   # Recall (Netherlands): official hosted personal AI knowledge MCP endpoint.
   - 'backend.recall.it'
+  # SmartMemory (United States): official hosted AI memory MCP endpoint.
+  - 'mcp.smartmemory.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
