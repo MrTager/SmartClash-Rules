@@ -4873,6 +4873,8 @@ payload:
   # iScribo (UK) AI Spanish writing/editor - exact official hosts
   - 'iscribo.com'
   - 'app.iscribo.com'
+  # ProofedAI (US) AI proofreading and documented API/MCP - exact service host
+  - 'proofed.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
