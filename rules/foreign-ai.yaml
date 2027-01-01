@@ -4917,6 +4917,8 @@ payload:
   - 'mcp.bilinc.space'
   # ctxstore.ai (United States): official hosted AI agent memory MCP endpoint.
   - 'mcp.ctxstore.ai'
+  # UltraMemory (United States): official hosted AI agent memory API and MCP endpoint.
+  - 'api.ultramemory.us'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
