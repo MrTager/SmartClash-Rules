@@ -4883,6 +4883,9 @@ payload:
   # Across (Germany): official AI translation product and documentation hosts.
   - 'www.across.net'
   - 'help.across.net'
+  # L10n.dev (Uzbekistan): official AI localization workspace and API.
+  - 'l10n.dev'
+  - 'api.l10n.dev'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
