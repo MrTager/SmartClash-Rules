@@ -4904,6 +4904,8 @@ payload:
   - 'backend.recall.it'
   # SmartMemory (United States): official hosted AI memory MCP endpoint.
   - 'mcp.smartmemory.ai'
+  # MemorySync (United States): official hosted AI memory API endpoint.
+  - 'api.memorysync.io'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
