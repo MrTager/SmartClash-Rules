@@ -4946,6 +4946,8 @@ payload:
   # Testmode (Netherlands): official AI web-testing app and documented REST/MCP host.
   - 'app.testmode.ai'
   - 'api.testmode.ai'
+  # qtrl (Netherlands): official AI browser-testing sign-in/application host only.
+  - 'www.qtrl.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
