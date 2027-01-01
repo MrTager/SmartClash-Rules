@@ -4960,6 +4960,10 @@ payload:
   - 'app.persona.qa'
   # Req2QA (Australia): official AI test coverage application host only.
   - 'req2qa.com'
+  # TestDriver (United States): official stable AI compatibility testing console, API and MCP.
+  - 'console.testdriver.ai'
+  - 'api.testdriver.ai'
+  - 'mcp.testdriver.ai'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
