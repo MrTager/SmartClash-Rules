@@ -4878,6 +4878,8 @@ payload:
   # fairtranslate (fairkom Austria): official AI machine translation web hosts.
   - 'fairtranslate.eu'
   - 'web.fairtranslate.eu'
+  # ownvia (Germany): official AI translation platform and help center.
+  - 'ownvia.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
