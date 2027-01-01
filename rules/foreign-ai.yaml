@@ -4925,6 +4925,8 @@ payload:
   - 'mcp.memsprout.com'
   # Meko by Yugabyte (United States): official hosted AI context MCP endpoint.
   - 'mcp.mekodata.ai'
+  # Memento hosted AI coding-assistant memory MCP (US; official setup and privacy)
+  - 'api.mementoagi.com'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
