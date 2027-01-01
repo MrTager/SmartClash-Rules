@@ -4875,6 +4875,9 @@ payload:
   - 'app.iscribo.com'
   # ProofedAI (US) AI proofreading and documented API/MCP - exact service host
   - 'proofed.ai'
+  # fairtranslate (fairkom Austria): official AI machine translation web hosts.
+  - 'fairtranslate.eu'
+  - 'web.fairtranslate.eu'
   # Tavily search API (https://docs.tavily.com/documentation/best-practices/company-data)
   - 'api.tavily.com'
   # Tavily hosted MCP (https://docs.tavily.com/documentation/mcp)
